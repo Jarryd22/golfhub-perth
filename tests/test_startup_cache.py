@@ -90,6 +90,14 @@ class CachedStartupTests(unittest.TestCase):
         self.assertEqual(self.path.read_bytes(), original)
         self.assertNotIn("SAVED CACHE", self.window.header_status.text())
 
+    def test_invalid_course_identity_does_not_interrupt_startup_recovery(self):
+        for identity in ([], {}):
+            with self.subTest(identity=identity):
+                self.assert_startup_recovers(self.snapshot(
+                    self.result(decorated_rows=[{"time": "8:00 am", "minutes": 480, "spots": 4}]),
+                    self.result(site_name=identity),
+                ))
+
     def test_valid_shared_data_wins_over_saved_or_missing_data_when_write_fails(self):
         self.window.players.setCurrentText("4")
         previous = self.snapshot(self.result(decorated_rows=[{"time": "8:00 am", "minutes": 480, "spots": 2}]))

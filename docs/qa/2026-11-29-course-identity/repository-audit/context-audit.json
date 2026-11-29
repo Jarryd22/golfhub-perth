@@ -1,0 +1,123 @@
+{
+  "schema_version": 1,
+  "status": "complete",
+  "recorded_at_utc": "2026-11-29T00:18:51.861534+00:00",
+  "scope": "Fresh read-only repository/branch/PR/issue/update-release metadata, unchanged immutable-source audit reuse, narrow weather coverage inspection and known-worktree preservation. No tests, app/ZIP-module execution, provider/cache-health/CI calls or remote mutations. Evidence writes only under this scratch directory.",
+  "source_observed_at_utc": "2026-11-29T00:16:31.974Z",
+  "main": "25de15b65af6f9dcad4a4d13788fb87ab976df31",
+  "branch_count": 39,
+  "non_data_source_ref_count": 37,
+  "open_pr_count": 32,
+  "open_drafts": 32,
+  "open_non_pr_issues": 0,
+  "pr34": {
+    "number": 34,
+    "state": "open",
+    "draft": true,
+    "merged": false,
+    "head": "0966d186d70a70313697293174010ebb58eff789",
+    "base": "4fe841359f1d0b3e4a261649c286f04d0bfbac54"
+  },
+  "comparison_to_nov28": {
+    "new_branches": [],
+    "removed_branches": [],
+    "changed_branch_heads": [
+      {
+        "name": "cache",
+        "before": "dbbfed4cac90f918335d2cb9abef7cf6884089b4",
+        "after": "e1647f03f0382d7337a8899205e2c98c0f27dbb1"
+      },
+      {
+        "name": "news",
+        "before": "3e3fedef3a21c981bd6c24972c55f1ed7777cda3",
+        "after": "c72c969e855e8802da82856fd706208430fd99a3"
+      }
+    ],
+    "changed_non_data_source_heads": [],
+    "changed_pr_head_base_draft_state_title": [],
+    "new_matching_age_coverage_validation_integration": false,
+    "interpretation": "All37 source heads and32 drafts unchanged; only cache/news data heads moved, without any health inference."
+  },
+  "source_reuse": {
+    "prior_audit": "/workspace/golfhub-20261128/docs/qa/2026-11-28-bundle-parity/repository-audit/context-audit.json",
+    "prior_audit_sha256": "fdd7d4f0a84aa244bdc95df9090e37c723f978ece979252cf3022bcec2d85a4f",
+    "source_duplicate_comparison": "37source refs/74Qt-cacheblobs inspectedNov27, unchanged heads reverifiedNov28 and today; exhaustive audit not repeated.",
+    "known_integration_status": "No new executable desktop per-course age/coverage/subset integration or validation adaptation found. Existing verified archival helper and source/schema differences remain prior work, not a new fix."
+  },
+  "weather_repair_coverage": {
+    "evidence": "weather-coverage.json",
+    "sha256": "4ae9f5e55f87f30feb07aa578b46c4906f535f700addce2845e40e3b52126a50",
+    "heads_inspected": [
+      "main",
+      "PR4",
+      "PR6",
+      "PR8",
+      "PR34"
+    ],
+    "source_only": true,
+    "PR4": "Bounded shared-preparation timeout retries; not horizon wording.",
+    "PR6": "Original forecast age, one-hour reuse/expiry, cooldown and cached labels; includes midnight state coverage but no horizon-specific UI label.",
+    "PR8": "Incomplete-day omission instead of falsezero;genuinezero retained;usesexistingunavailableUI.",
+    "finding": "PR34 requests16forecastdays; missingdate/noquery/error becomesNone; WeatherBadge hasno selecteddate/absence reason andshowsForecast unavailable. RelevantPR6/8widgetmissingbranch remainsgeneric.",
+    "limits": "No provider response/window guarantees inferred from forecast_days16. Beyond-range versus in-range-missing andPerth-boundary UI behavior require parent-owned safe fixtures; no new confirmeddefect or justifiedfix declared by this audit."
+  },
+  "update_repositories": {
+    "evidence": "update-repos.json",
+    "sha256": "2b2c898e1c17171bfbc22931a9db1b6f2173b00a26714e3e9aeded271a2b671c",
+    "observation_end_utc": "2026-11-29T00:16:48.366Z",
+    "result": "Zero changes in bothmainheads,README-onlytrees/contentidentities,repositorymetadata,designatedlatestand11release records/order. Windows5.1.17;Android0.1.19;older0.1.8 firstlistedonly.",
+    "scope": "Metadata reads; pinnedREADMEcontent reused afteridentityverification; noasset/provider/devicechecks."
+  },
+  "local_preservation": {
+    "evidence": "local-preservation.json",
+    "sha256": "c450b09685de5e66ca6adc7737140fd564d7df06bce97a109cf4a6ae330eaeec",
+    "original_head_status_matches": true,
+    "original14dirty_untracked_hashes_match": true,
+    "Nov28_QA_commit": "35b35d797c24d37174f272870209f4efbbdd5eac",
+    "Nov28_QA_head_preserved": true,
+    "Nov28_QA_clean": true,
+    "bundle_archive_unchanged": true,
+    "all5workflows_matchPR34": true,
+    "bundle_member_checks": "ReuseNov28exact16manifestmemberhash agreement afterunchangedwholearchivefingerprint; noexecution/extraction."
+  },
+  "prior_results_not_rerun": [
+    "Nov27actual-main10journeys117assertions102pass15fail and85existingtests",
+    "Nov28purebundle27diagnosticmethods7validators4disagreements;4premergeddesktopcases86assertions82pass4knownwarningfail;11datedhandoffs"
+  ],
+  "remaining_gaps": [
+    "HistoricalWindows3450207 desktopintegration/tests unavailable withinknownsearchedpaths; canonical integration unresolved.",
+    "Publicschema1 response andrawdesktop schema1snapshot remain distinct; wholevalidatorreplacement would alterPR19 null/nested-row contracts.",
+    "Archivedhelper presence/puretestpass doesnot establish desktoplive-save wiring, per-course agepresentation orproviderfreshness.",
+    "Weather horizon/absence wording must be assessed separately fromexistingweatherresilience/incomplete-data repairs.",
+    "HistoricalWindowscache_close remains unresolved; no repeatLinuxdiagnosis."
+  ],
+  "instructions": "Namedskill prerequisite explicitlyresolvedNov27 andnot reopened; unchangedsource-tree instructioninventory reused.",
+  "restrictions_respected": [
+    "No deniedproductionhistory,manifestasset,restrictedtempdirectory,optionalencodedbranchor docs-onlyPR routes retried/rerouted",
+    "No provider/cachehealthwatch/livebooking/browser/alertdelivery effect",
+    "No source/test/workflowedits,testsor processprobes",
+    "No remote mutation,merge/deploy/release/dispatch/securitycredentials/forcepush/spend/outreach"
+  ],
+  "pagination": {
+    "per_page": 100,
+    "branches_returned": 39,
+    "pulls_returned": 32,
+    "issues_including_prs_returned": 32,
+    "each_page_below_limit": true
+  },
+  "failed_actions": [],
+  "denials": [],
+  "blockers": [],
+  "followup_candidate_duplicate_audit": {
+    "evidence": "identity-validator-duplicates.json",
+    "sha256": "b0b725ea48199f004319da87965a71c5a27c2084a45e2706ed468ea1cdf17ca2",
+    "current_source_refs": 37,
+    "known_local_files": 28,
+    "read_parse_errors": 0,
+    "desktop_identity_guard_found": false,
+    "archived_existing_guard_found": true,
+    "scope": "Read-only validate_snapshot function comparison requested after initial inventory; no runtime reproduction or app change by auditor.",
+    "conclusion": "Exact archived string site_name guard is available to reuse; no competing desktop guard in inspected sources. PR19 row validation, PR30 persistence and PR34 age fallback are distinct.",
+    "compatibility": "Preserve current missing/null decorated_rows and nested-row object checks. Requiring string site_name changes current missing/null-name acceptance; explicitly test/document that identity contract. No wholesale archive-validator port."
+  }
+}

@@ -1,0 +1,247 @@
+{
+  "source_commit": "0966d186d70a70313697293174010ebb58eff789",
+  "scope": "Read-only AST audit of explicit site_name dictionary entries and call keyword arguments in every existing PR34 tests/**/*.py. Dynamic values are identified, not executed; this is not proof of every runtime fixture. No bundled module imported or executed.",
+  "counts": {
+    "computed expression": 22,
+    "literal string": 17
+  },
+  "entries": [
+    {
+      "file": "tests/test_booking_context.py",
+      "line": 47,
+      "classification": "computed expression",
+      "expression": "name"
+    },
+    {
+      "file": "tests/test_booking_context.py",
+      "line": 221,
+      "classification": "literal string",
+      "expression": "\"Araluen\""
+    },
+    {
+      "file": "tests/test_booking_ui_integration.py",
+      "line": 35,
+      "classification": "literal string",
+      "expression": "\"Araluen\""
+    },
+    {
+      "file": "tests/test_cache_pipeline.py",
+      "line": 256,
+      "classification": "computed expression",
+      "expression": "site.name"
+    },
+    {
+      "file": "tests/test_cache_pipeline.py",
+      "line": 260,
+      "classification": "computed expression",
+      "expression": "site.name"
+    },
+    {
+      "file": "tests/test_cache_pipeline.py",
+      "line": 224,
+      "classification": "computed expression",
+      "expression": "site.name"
+    },
+    {
+      "file": "tests/test_cache_provider_exceptions.py",
+      "line": 60,
+      "classification": "computed expression",
+      "expression": "site.name"
+    },
+    {
+      "file": "tests/test_cache_snapshot_shape.py",
+      "line": 27,
+      "classification": "literal string",
+      "expression": "\"Araluen\""
+    },
+    {
+      "file": "tests/test_cache_snapshot_shape.py",
+      "line": 131,
+      "classification": "literal string",
+      "expression": "\"Collier Park\""
+    },
+    {
+      "file": "tests/test_cache_snapshot_shape.py",
+      "line": 80,
+      "classification": "literal string",
+      "expression": "\"Araluen\""
+    },
+    {
+      "file": "tests/test_cache_snapshot_shape.py",
+      "line": 85,
+      "classification": "literal string",
+      "expression": "\"Wembley\""
+    },
+    {
+      "file": "tests/test_cache_snapshot_shape.py",
+      "line": 58,
+      "classification": "literal string",
+      "expression": "\"Wembley\""
+    },
+    {
+      "file": "tests/test_cache_transient_retry.py",
+      "line": 22,
+      "classification": "computed expression",
+      "expression": "site.name"
+    },
+    {
+      "file": "tests/test_collier_behavior.py",
+      "line": 108,
+      "classification": "literal string",
+      "expression": "'Collier Park'"
+    },
+    {
+      "file": "tests/test_empty_result_links.py",
+      "line": 68,
+      "classification": "computed expression",
+      "expression": "name"
+    },
+    {
+      "file": "tests/test_golfhub_v3.py",
+      "line": 210,
+      "classification": "computed expression",
+      "expression": "site.name"
+    },
+    {
+      "file": "tests/test_golfhub_v3.py",
+      "line": 145,
+      "classification": "literal string",
+      "expression": "\"Wembley\""
+    },
+    {
+      "file": "tests/test_golfhub_v3.py",
+      "line": 227,
+      "classification": "literal string",
+      "expression": "\"Test Course\""
+    },
+    {
+      "file": "tests/test_live_button_state.py",
+      "line": 221,
+      "classification": "computed expression",
+      "expression": "self.site.name"
+    },
+    {
+      "file": "tests/test_live_button_state.py",
+      "line": 275,
+      "classification": "computed expression",
+      "expression": "self.site.name"
+    },
+    {
+      "file": "tests/test_live_recovery_states.py",
+      "line": 108,
+      "classification": "literal string",
+      "expression": "\"Araluen\""
+    },
+    {
+      "file": "tests/test_midnight_rollover.py",
+      "line": 247,
+      "classification": "computed expression",
+      "expression": "site.name"
+    },
+    {
+      "file": "tests/test_multiday_cache_states.py",
+      "line": 65,
+      "classification": "computed expression",
+      "expression": "(site or self.site).name"
+    },
+    {
+      "file": "tests/test_multiday_ui.py",
+      "line": 312,
+      "classification": "computed expression",
+      "expression": "site.name"
+    },
+    {
+      "file": "tests/test_multiday_ui.py",
+      "line": 234,
+      "classification": "computed expression",
+      "expression": "site.name"
+    },
+    {
+      "file": "tests/test_multiday_ui.py",
+      "line": 346,
+      "classification": "computed expression",
+      "expression": "site.name"
+    },
+    {
+      "file": "tests/test_offline_course_links.py",
+      "line": 173,
+      "classification": "computed expression",
+      "expression": "self.live.name"
+    },
+    {
+      "file": "tests/test_offline_course_links.py",
+      "line": 205,
+      "classification": "computed expression",
+      "expression": "self.altone.name"
+    },
+    {
+      "file": "tests/test_provider_error_states.py",
+      "line": 68,
+      "classification": "computed expression",
+      "expression": "site.name"
+    },
+    {
+      "file": "tests/test_result_counts.py",
+      "line": 67,
+      "classification": "computed expression",
+      "expression": "site.name"
+    },
+    {
+      "file": "tests/test_retained_search_context.py",
+      "line": 86,
+      "classification": "literal string",
+      "expression": "\"Araluen\""
+    },
+    {
+      "file": "tests/test_search_race.py",
+      "line": 110,
+      "classification": "computed expression",
+      "expression": "site.name"
+    },
+    {
+      "file": "tests/test_startup_cache.py",
+      "line": 71,
+      "classification": "literal string",
+      "expression": "\"Araluen\""
+    },
+    {
+      "file": "tests/test_startup_cache.py",
+      "line": 270,
+      "classification": "literal string",
+      "expression": "\"Araluen\""
+    },
+    {
+      "file": "tests/test_startup_cache.py",
+      "line": 489,
+      "classification": "literal string",
+      "expression": "\"Araluen\""
+    },
+    {
+      "file": "tests/test_thread_lifecycle.py",
+      "line": 209,
+      "classification": "computed expression",
+      "expression": "site.name"
+    },
+    {
+      "file": "tests/test_v5_ui_requirements.py",
+      "line": 26,
+      "classification": "computed expression",
+      "expression": "name"
+    },
+    {
+      "file": "tests/test_v5_ui_requirements.py",
+      "line": 128,
+      "classification": "literal string",
+      "expression": "\"Wembley\""
+    },
+    {
+      "file": "tests/test_v5_ui_requirements.py",
+      "line": 175,
+      "classification": "literal string",
+      "expression": "\"Wembley\""
+    }
+  ],
+  "bundle_archive_sha256": "63d7b944607ff8ce29f293adb64d647cbb6636f227da63971c0c1a181cfdaf30",
+  "bundle_cache_schema_sha256": "8daa2ec70e1187936a14f2712c1eb72cad28d0562c10ebca978d1cddbc56ae10",
+  "bundle_contract_excerpt": "    for result in payload['results']:\n        if not isinstance(result, dict) or not isinstance(result.get('site_name'), str):\n            raise ValueError('Cache contains an invalid course result')\n        if not isinstance(result.get('decorated_rows', []), list):\n            raise ValueError('Cache contains invalid tee-time rows')"
+}

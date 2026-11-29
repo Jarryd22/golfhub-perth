@@ -1,0 +1,102 @@
+{
+  "observed_at_utc": "2026-11-29T00:18:16.039887+00:00",
+  "worktrees": [
+    {
+      "path": "/workspace/golfhub-perth",
+      "head": "55579cb135f360b114f7705516d3b21bbd8e1632",
+      "status": " M .github/workflows/test-desktop.yml\n M app/qt_golfhub_app.py\n?? docs/qa/2026-10-22-cache-availability/after/empty.png\n?? docs/qa/2026-10-22-cache-availability/after/matches.png\n?? docs/qa/2026-10-22-cache-availability/after/probe.json\n?? docs/qa/2026-10-22-cache-availability/after/probe.log\n?? docs/qa/2026-10-22-cache-availability/before/empty.png\n?? docs/qa/2026-10-22-cache-availability/before/matches.png\n?? docs/qa/2026-10-22-cache-availability/before/probe.json\n?? docs/qa/2026-10-22-cache-availability/context-audit.json\n?? docs/qa/2026-10-22-cache-availability/manifests.json\n?? docs/qa/2026-10-22-cache-availability/probe.py\n?? docs/qa/2026-10-22-cache-availability/run-focused.py\n?? tests/test_multiday_cache_states.py\n",
+      "source_sha256": {
+        "app/qt_golfhub_app.py": "66ea8e273a7071d469fa2b88d15ff1c8b07627339f79ef362fc79aaab10aeba4",
+        "app/shared_cache.py": "5d75e18a3301596dae72acee9dd2b205c61e942e8ef8043b8ab94720ff73be1f",
+        "app/golfhub_core.py": "70c5de9f1f5c9b5f81be5389d82a5a5a2729b0dab65d5802cdfabeeeea132cd2"
+      },
+      "bundle_sha256": "63d7b944607ff8ce29f293adb64d647cbb6636f227da63971c0c1a181cfdaf30"
+    },
+    {
+      "path": "/workspace/golfhub-20261121",
+      "head": "0966d186d70a70313697293174010ebb58eff789",
+      "status": "",
+      "source_sha256": {
+        "app/qt_golfhub_app.py": "bbf50a775cfbfbe8e126fac8b0fd958545d7455567fc76d72e9aac5ff0cc7403",
+        "app/shared_cache.py": "ca42e9054d611e8368556328266479b320baf96217c8a69d5997a198a448885d",
+        "app/golfhub_core.py": "9cf1a68e591357a5493f69e9df5ad7699c39b361e051531b4fda95a6d6c4ee41"
+      },
+      "bundle_sha256": "63d7b944607ff8ce29f293adb64d647cbb6636f227da63971c0c1a181cfdaf30"
+    },
+    {
+      "path": "/workspace/golfhub-20261127",
+      "head": "934ef94cd422616d12800be79e3539598b9404de",
+      "status": "",
+      "source_sha256": {
+        "app/qt_golfhub_app.py": "bbf50a775cfbfbe8e126fac8b0fd958545d7455567fc76d72e9aac5ff0cc7403",
+        "app/shared_cache.py": "ca42e9054d611e8368556328266479b320baf96217c8a69d5997a198a448885d",
+        "app/golfhub_core.py": "9cf1a68e591357a5493f69e9df5ad7699c39b361e051531b4fda95a6d6c4ee41"
+      },
+      "bundle_sha256": "63d7b944607ff8ce29f293adb64d647cbb6636f227da63971c0c1a181cfdaf30"
+    },
+    {
+      "path": "/workspace/golfhub-20261128",
+      "head": "35b35d797c24d37174f272870209f4efbbdd5eac",
+      "status": "",
+      "source_sha256": {
+        "app/qt_golfhub_app.py": "bbf50a775cfbfbe8e126fac8b0fd958545d7455567fc76d72e9aac5ff0cc7403",
+        "app/shared_cache.py": "ca42e9054d611e8368556328266479b320baf96217c8a69d5997a198a448885d",
+        "app/golfhub_core.py": "9cf1a68e591357a5493f69e9df5ad7699c39b361e051531b4fda95a6d6c4ee41"
+      },
+      "bundle_sha256": "63d7b944607ff8ce29f293adb64d647cbb6636f227da63971c0c1a181cfdaf30"
+    }
+  ],
+  "original_head_status_match": true,
+  "original14changed_untracked_file_hashes_match": {
+    ".github/workflows/test-desktop.yml": true,
+    "app/qt_golfhub_app.py": true,
+    "docs/qa/2026-10-22-cache-availability/after/empty.png": true,
+    "docs/qa/2026-10-22-cache-availability/after/matches.png": true,
+    "docs/qa/2026-10-22-cache-availability/after/probe.json": true,
+    "docs/qa/2026-10-22-cache-availability/after/probe.log": true,
+    "docs/qa/2026-10-22-cache-availability/before/empty.png": true,
+    "docs/qa/2026-10-22-cache-availability/before/matches.png": true,
+    "docs/qa/2026-10-22-cache-availability/before/probe.json": true,
+    "docs/qa/2026-10-22-cache-availability/context-audit.json": true,
+    "docs/qa/2026-10-22-cache-availability/manifests.json": true,
+    "docs/qa/2026-10-22-cache-availability/probe.py": true,
+    "docs/qa/2026-10-22-cache-availability/run-focused.py": true,
+    "tests/test_multiday_cache_states.py": true
+  },
+  "nov28_QA_head_preserved": true,
+  "nov28_QA_clean": true,
+  "workflows": [
+    {
+      "path": ".github/workflows/check-alerts.yml",
+      "sha256": "7506c924a7dff57b658c5fce283d7f1e797f6828dc406ebf2089887a21c1fe38",
+      "matches_PR34": true
+    },
+    {
+      "path": ".github/workflows/course-news.yml",
+      "sha256": "ac88359f6171de02b663706008ea7949efc35675996d69a98e7e36c40ee06a26",
+      "matches_PR34": true
+    },
+    {
+      "path": ".github/workflows/refresh-cache-10min.yml",
+      "sha256": "0882c7a48c22b5eb6199a85694c7abd209eff63abab2dd6d145cf41614594391",
+      "matches_PR34": true
+    },
+    {
+      "path": ".github/workflows/test-cache.yml",
+      "sha256": "319ff262f3859505efa88d7b9ddbcdf76f5fcef921de18c92d2b26ca6346eb7d",
+      "matches_PR34": true
+    },
+    {
+      "path": ".github/workflows/test-desktop.yml",
+      "sha256": "249034d9961e423cd1f9d5945c1972e3163a3b67da67ca9e53b60fdd2f7505ad",
+      "matches_PR34": true
+    }
+  ],
+  "bundle_archive_unchanged": true,
+  "prior_bundle_member_verification_reused": {
+    "path": "/workspace/golfhub-20261128/docs/qa/2026-11-28-bundle-parity/repository-audit/bundle-fingerprints.json",
+    "sha256": "aeccc1ce544f494d0dc9db461ff1cea07e73617d6bfbfd97e35a894f54e107ad",
+    "basis": "Entire archive bytes hash unchanged; reuse exact16member manifest agreement rather than repeat reads."
+  },
+  "scope": "Read-only known worktree/status/file hashes. No execution/import/extraction/tests or source edits."
+}

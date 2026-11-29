@@ -1,0 +1,61 @@
+{
+  "timestamp_utc": "2026-11-29T00:27:51.065570+00:00",
+  "checks": [
+    {
+      "command": [
+        "/workspace/golfhub-perth/.venv/bin/python",
+        "-m",
+        "py_compile",
+        "app/shared_cache.py",
+        "tests/test_cache_course_identity.py",
+        "tests/test_startup_cache.py"
+      ],
+      "exit_code": 0,
+      "stdout": "",
+      "stderr": ""
+    },
+    {
+      "command": [
+        "/workspace/scratch/actionlint-1.7.12/actionlint"
+      ],
+      "exit_code": 0,
+      "stdout": "",
+      "stderr": ""
+    },
+    {
+      "command": [
+        "git",
+        "-c",
+        "core.whitespace=cr-at-eol",
+        "diff",
+        "--check"
+      ],
+      "exit_code": 0,
+      "stdout": "",
+      "stderr": ""
+    }
+  ],
+  "packaging_check": {
+    "command": [
+      "git",
+      "-c",
+      "core.whitespace=cr-at-eol",
+      "diff",
+      "--cached",
+      "--check"
+    ],
+    "exit_code": 2,
+    "file": "regressions/baseline/tests.log",
+    "trailing_space_line_numbers": [
+      1,
+      4,
+      13,
+      21,
+      25,
+      32
+    ],
+    "resolution": "Preserve original bytes in tests.log.gz; no test changes",
+    "raw_log_sha256": "3826d6271a76f0e07c01787628bf6bb365c6e4125376ce60126f0aa18685b8e3",
+    "gzip_roundtrip_equal": true
+  }
+}

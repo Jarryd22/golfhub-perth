@@ -70,7 +70,7 @@ def validate_snapshot(payload: Any, date_str: str, hole_type: str) -> dict[str, 
     if not isinstance(payload.get("results"), list):
         raise ValueError("Cache response has no results list")
     for result in payload["results"]:
-        if not isinstance(result, dict):
+        if not isinstance(result, dict) or not isinstance(result.get("site_name"), str):
             raise ValueError("Cache response contains an invalid course result")
         rows = result.get("decorated_rows")
         if rows is not None and (
