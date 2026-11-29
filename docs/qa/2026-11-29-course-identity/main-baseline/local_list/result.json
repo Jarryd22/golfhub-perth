@@ -1,0 +1,91 @@
+{
+  "case": "local_list",
+  "checks": [
+    {
+      "name": "Startup schedules exactly one actual shared-cache request",
+      "passed": false,
+      "actual": []
+    },
+    {
+      "name": "Usable expected row displayed after completion",
+      "passed": false,
+      "actual": []
+    },
+    {
+      "name": "Expected data source shown",
+      "passed": false,
+      "actual": "41 COURSES  /  CACHE READY"
+    },
+    {
+      "name": "Healthy downloaded snapshot becomes valid saved cache",
+      "passed": false,
+      "actual": null
+    },
+    {
+      "name": "Workers release normal ownership",
+      "passed": true,
+      "actual": null
+    },
+    {
+      "name": "No external/booking boundary invoked",
+      "passed": true,
+      "actual": []
+    },
+    {
+      "name": "Qt callbacks remain exception-free through shutdown",
+      "passed": false,
+      "actual": [
+        "unhashable type: 'list'"
+      ]
+    }
+  ],
+  "callback_errors": [
+    "unhashable type: 'list'"
+  ],
+  "execution_errors": [],
+  "shared_requests": [],
+  "blocked_calls": [],
+  "completed": true,
+  "source_sha256": {
+    "app/shared_cache.py": "ca42e9054d611e8368556328266479b320baf96217c8a69d5997a198a448885d",
+    "app/qt_golfhub_app.py": "bbf50a775cfbfbe8e126fac8b0fd958545d7455567fc76d72e9aac5ff0cc7403"
+  },
+  "state": {
+    "header": "41 COURSES  /  CACHE READY",
+    "status": "Ready",
+    "labels": [
+      "Find a round that fits your day",
+      "Choose a date, round and courses to begin."
+    ],
+    "last_results": [],
+    "saved_after": {
+      "schema": 1,
+      "generated_at": "2026-11-28T22:20:59.780736+00:00",
+      "date": "2026-11-30",
+      "holes": "18",
+      "results": [
+        {
+          "site_name": "Araluen",
+          "url": "https://example.invalid/booking",
+          "hole_label": "18 holes",
+          "weather": null,
+          "error": null,
+          "decorated_rows": [
+            {
+              "time": "8:00 am",
+              "minutes": 480,
+              "spots": 4,
+              "source_url": "https://example.invalid/row"
+            }
+          ]
+        },
+        {
+          "site_name": [],
+          "decorated_rows": [],
+          "error": null
+        }
+      ]
+    }
+  },
+  "main_exit_code": 0
+}

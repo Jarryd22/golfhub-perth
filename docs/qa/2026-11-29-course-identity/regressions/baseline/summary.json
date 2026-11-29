@@ -1,0 +1,431 @@
+{
+  "started_at_utc": "2026-11-29T00:22:31.200568+00:00",
+  "source_root": "/workspace/golfhub-20261121",
+  "code_commit": "0966d186d70a70313697293174010ebb58eff789",
+  "status_before": "",
+  "runner_command": [
+    "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python",
+    "/workspace/scratch/golfhub-20261129-course-identity/regressions/run-regressions.py",
+    "--root",
+    "/workspace/golfhub-20261121",
+    "--test-file",
+    "/workspace/scratch/golfhub-20261129-course-identity/regressions/test_cache_course_identity.py",
+    "--output",
+    "/workspace/scratch/golfhub-20261129-course-identity/regressions/baseline"
+  ],
+  "runner_sha256": "68505cfc7bb1af0b02289f351171019d459be164db9b19574dabc98c75a8a288",
+  "test_file": "/workspace/scratch/golfhub-20261129-course-identity/regressions/test_cache_course_identity.py",
+  "test_sha256": "e31dc62bda83a03b209574363b23e8e49b2fd3838533148896192ba72c2b60ce",
+  "source_sha256": {
+    ".github/workflows/check-alerts.yml": "7506c924a7dff57b658c5fce283d7f1e797f6828dc406ebf2089887a21c1fe38",
+    ".github/workflows/course-news.yml": "ac88359f6171de02b663706008ea7949efc35675996d69a98e7e36c40ee06a26",
+    ".github/workflows/refresh-cache-10min.yml": "0882c7a48c22b5eb6199a85694c7abd209eff63abab2dd6d145cf41614594391",
+    ".github/workflows/test-cache.yml": "319ff262f3859505efa88d7b9ddbcdf76f5fcef921de18c92d2b26ca6346eb7d",
+    ".github/workflows/test-desktop.yml": "249034d9961e423cd1f9d5945c1972e3163a3b67da67ca9e53b60fdd2f7505ad",
+    "app/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "app/booking_assist.py": "47bd676f59e8015b43df2956c492398d395835e8a798fe7a8c5283124f90e531",
+    "app/booking_dialog.py": "675029201721f1efb8dad5e89b5b23f23b414dad26ef2956714afdd75e241c00",
+    "app/course_results.py": "b90a832dcdf83c03bdbf2932b5fc3bbae4f19bce8f62929863e3aba237d486fb",
+    "app/golfhub_core.py": "9cf1a68e591357a5493f69e9df5ad7699c39b361e051531b4fda95a6d6c4ee41",
+    "app/qt_golfhub_app.py": "bbf50a775cfbfbe8e126fac8b0fd958545d7455567fc76d72e9aac5ff0cc7403",
+    "app/shared_cache.py": "ca42e9054d611e8368556328266479b320baf96217c8a69d5997a198a448885d",
+    "scripts/audit_courses_live.py": "3ebe9f227c67a40e6b6553150925f63e33de565cb60048fbea6f934b19c275bd",
+    "scripts/build_cache_index.py": "5cb71df3f8dc8bdfa45b44ec0495c94b9b44dd6f1e6ca2cb2d993ab3ecd0b852",
+    "scripts/build_windows_icon.py": "a0ad37e3ea63d746daef86debaa41b607587816216f25c7c9e1f0b1fd49eff1f",
+    "scripts/cache_refresh_status.py": "f081c4edad7c1ee85dd48cb8001c276f6722c824a54d6cc89f73fc89928ebdb3",
+    "scripts/collect_course_news.py": "5b74400ab9ea99b82eea639b893ef525aee041f01ddaac3c639683a725aa64d6",
+    "scripts/configure_github_cache.py": "efc1954734805a844b61da38281e4b379ea4b3ec64ca1bb35a3b238f53d1e7b1",
+    "scripts/prepare_weather_cache.py": "0fc675960de523a7a91fbc9d2c106cc372354c5b2e35f46b4bdd84aefc55f751",
+    "scripts/publish_course_news.py": "4ee76d2e7eeac38d75c65611c430a69cbe338bb2765cc431f00fcbc9bf08f6ff",
+    "scripts/qa_desktop_smoke.py": "cbd92dbbefe60a177e7c4649023e2dc812cf41332625bceed832e36b3913aeb8",
+    "scripts/refresh_cache_shard.py": "1283da3245eb5053989646cbcd4c1322561d6d8d9837449f96762404c3ce83f9",
+    "scripts/render_ui_preview.py": "8aebeb97f598f0f94948b5d3b8b3fed91883114d35360c48d23cf4b16b2c26ec",
+    "scripts/validate_alerts_runtime.py": "0b8ee734b09c85addcbdfe9c4fed52bfa099351b61a874e7c9185e247a04d077",
+    "tests/qt_test_support.py": "006b07a5c372ee1bc738a1d5bee50696e8b52cbb4b67de800932cc1f905e2812",
+    "tests/test_booking_assist.py": "5181f9f04083a32d73f49e1e7e553f73e54958bcbe3895c12b99283959294b62",
+    "tests/test_booking_assist_guards.py": "24e167dc04747fc0a891cf44d5e9234141591c811bb40384328fd4115cba048b",
+    "tests/test_booking_assist_optin.py": "567cb2b848e0fb84468a7ff4f9a0bd0452db7b72e9860aa0b5851333e6f5e8da",
+    "tests/test_booking_context.py": "e0aa2858de8a0e5ab940d9003f78c8e23e4c3816cc6df71ab83f3a5ef63f7e2c",
+    "tests/test_booking_dialog.py": "6222d06cbcde97f28d00c8029062e9b2b8c4a2d365a6a571ccf6808bee3bfdaf",
+    "tests/test_booking_ui_integration.py": "befae58a33f3630aa1e5f1bbf06a6f3a8fd8eaa41c4f0ca27eccf7b1664e6262",
+    "tests/test_cache_alerts_runtime_integrity.py": "3ea544526a45cbc172514db8e970b3ee0811b0eee0610237ee19263f50d15946",
+    "tests/test_cache_pipeline.py": "a290c793876c63693d2895e6c6d1a951a11e4725eb1e97c73ab7d122c52cea5c",
+    "tests/test_cache_provider_exceptions.py": "06bcb967ef7e465c31ab9f1208db054f2fef739de4cee8bd48c95c8064204f21",
+    "tests/test_cache_refresh_status.py": "ad074682f9a3e0ab5c366632d48b81a64f0ca757279d8ab645dc0c7d1477b068",
+    "tests/test_cache_snapshot_shape.py": "3ec2aa79edccfa7cb58f9576a994d81166ed24b4f83136b15aa8e570c86d3cd2",
+    "tests/test_cache_transient_retry.py": "0173fe04d1fc5af15731ee1fffdef35f72e860a3f5ccac0d1d44c8f78e1d9ecf",
+    "tests/test_cache_weather_budget.py": "b4d0f0a63061693b05dc45f03edfcf29776b7de9b291f5eef61c03574b31be14",
+    "tests/test_calendar_keyboard.py": "ecb2557bcc65e3207d26f30482c9ba2e3d4ecccb78bc8241ea7b8d76fb9be229",
+    "tests/test_calendar_mouse.py": "e046b5511d05345be8dc197c7867b7872b9fd107b7570cc5f2569b5327b54530",
+    "tests/test_collier_behavior.py": "b13b97520afeb1a597d01650a4f1ad2bc72a3bb389c177f5993ea8210f69763f",
+    "tests/test_course_controls.py": "6198a2434f3121d26b89e2ba0dd30177f2834504f940826460316a4cb4bbd6de",
+    "tests/test_empty_result_links.py": "ee804b56a7fe4dd2e193b54652bd90455bd4b0858d735f2bb547b60b85d3463b",
+    "tests/test_golfhub_v3.py": "37be06fc8ec99f88c0c21765fafa794516e9eb47bb8f03d0a33eb1fd4219d3cd",
+    "tests/test_live_button_state.py": "2192ab164afc11a0d4747a1e35e835821edb7c9ad85c0a58d975cc31d780689b",
+    "tests/test_live_recovery_states.py": "66bafc8d3d54cf0e93d2c34a01a783918eb7b2c9099670213cb9ca78151cc3a0",
+    "tests/test_midnight_rollover.py": "4c783f5aebdd05ae60111a5d7572fed086d4894624f630d982cd58c14a07c73f",
+    "tests/test_multiday_cache_states.py": "85be195451c0463b71a3805d11c22741e37c6ec64b820d0137cedfe184f668c7",
+    "tests/test_multiday_ui.py": "a96fb70c52423e64ac89bf76076fc729f7b980c17f0eefa17f0cfea2b760289c",
+    "tests/test_offline_course_links.py": "abe56e19c09242cb2177ff20a41ef227e67914b44734a7179d89e130124f8f90",
+    "tests/test_perth_dates.py": "ef095d02e15b40a2d713f307bced0a06f160f7fc3856876ec9312221823c9c84",
+    "tests/test_provider_error_states.py": "31bc15c3eed75ed3aec731652a7bea6383605d7aa1b71c4df9005d2f5a5cf03e",
+    "tests/test_provider_exceptions.py": "38db58c7899a997440d836d58e83c29a0dcce013b3122b3fbabc5693ca5165e4",
+    "tests/test_responsive_grid.py": "97f91e4fe215c1e90c5c05578526ea7b4396aeb833091910e9ff5a2249ca965c",
+    "tests/test_result_counts.py": "76c8627c6bf4cc9854d96358a185ca0b54ec53b5d4484b9055d68d99c2ca2b24",
+    "tests/test_retained_search_context.py": "088d129c4b9dc998304a3d125d687fee83a4b3f6b9212889e80a8e64c7e33143",
+    "tests/test_search_race.py": "0e670430e4873fe90d384bb2fb7019dcd36539b1f713c8cad4b5cc242af414c1",
+    "tests/test_startup_cache.py": "80c7676bb983b558adcbc092c8edea7530e3b4be9862c68403d33a6b692e63cc",
+    "tests/test_thread_lifecycle.py": "6bc5e9c8c0d5c486173fab55be3c8429ee529637cfabf3cfd7da113586c2139d",
+    "tests/test_time_range_ui.py": "6a0fedd8659f5328f56d267f031fa1a3bca9f9dbf7c47a352135d4ab1df28e3c",
+    "tests/test_v5_ui_requirements.py": "009768ad191b9239b5df6f496ebea346abb3aeba4e422d8abf41bde73a805149"
+  },
+  "archive_sha256": "63d7b944607ff8ce29f293adb64d647cbb6636f227da63971c0c1a181cfdaf30",
+  "archived_cache_schema_sha256": "8daa2ec70e1187936a14f2712c1eb72cad28d0562c10ebca978d1cddbc56ae10",
+  "python": "3.12.14 (main, Aug 25 2026, 14:00:49) [Clang 22.1.3 ]",
+  "platform": "linux",
+  "module_timeout_seconds": 60,
+  "scope": "External synthetic cache-boundary unittest suite; actual desktop shared_cache module, isolated filesystem before imports, no UI/native device/provider/worker/booking/delivery tests. ZIP member read for provenance only, never imported or executed.",
+  "test_command": [
+    "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python",
+    "-B",
+    "-X",
+    "faulthandler",
+    "-c",
+    "import importlib.util, json, sys, unittest\nfrom unittest.mock import patch\nsys.dont_write_bytecode = True\nsys.path.insert(0, '.')\ndef blocked(*args, **kwargs): raise AssertionError('Nov29 identity regression: network/browser action blocked')\nclass RecordedResult(unittest.TextTestResult):\n    def __init__(self, *args, **kwargs):\n        super().__init__(*args, **kwargs)\n        self.successful_methods = []\n        self.subtests = []\n    def addSuccess(self, test):\n        self.successful_methods.append(test.id())\n        super().addSuccess(test)\n    def addSubTest(self, test, subtest, err):\n        self.subtests.append({'method': test.id(), 'subtest': str(subtest), 'passed': err is None})\n        super().addSubTest(test, subtest, err)\nwith patch('socket.create_connection', blocked), patch('socket.socket.connect', blocked), patch('socket.socket.connect_ex', blocked), patch('socket.getaddrinfo', blocked), patch('socket.gethostbyname', blocked), patch('webbrowser.open', blocked), patch('webbrowser.open_new', blocked), patch('webbrowser.open_new_tab', blocked), patch('urllib.request.urlopen', blocked):\n    spec = importlib.util.spec_from_file_location('test_cache_course_identity', sys.argv[1])\n    module = importlib.util.module_from_spec(spec)\n    spec.loader.exec_module(module)\n    suite = unittest.defaultTestLoader.loadTestsFromModule(module)\n    result = unittest.TextTestRunner(verbosity=2, resultclass=RecordedResult).run(suite)\n    print('QA_RESULT', json.dumps({'run': result.testsRun, 'failures': len(result.failures), 'errors': len(result.errors), 'skipped': len(result.skipped), 'successful_methods': result.successful_methods, 'subtests': result.subtests, 'failure_ids': [str(t) for t, _ in result.failures], 'error_ids': [str(t) for t, _ in result.errors], 'skip_reasons': [(str(t), reason) for t, reason in result.skipped]}), flush=True)\n    sys.exit(not result.wasSuccessful())\n",
+    "/workspace/scratch/golfhub-20261129-course-identity/regressions/test_cache_course_identity.py"
+  ],
+  "cwd": "/workspace/golfhub-20261121",
+  "environment_overrides": {
+    "QT_QPA_PLATFORM": "offscreen",
+    "LOCALAPPDATA": "/tmp/golfhub-nov29-identity-_9ebcqiw",
+    "XDG_CACHE_HOME": "/tmp/golfhub-nov29-identity-_9ebcqiw",
+    "TMP": "/tmp/golfhub-nov29-identity-_9ebcqiw",
+    "TEMP": "/tmp/golfhub-nov29-identity-_9ebcqiw",
+    "TMPDIR": "/tmp/golfhub-nov29-identity-_9ebcqiw",
+    "PYTHONUNBUFFERED": "1",
+    "PYTHONDONTWRITEBYTECODE": "1"
+  },
+  "exit_code": 1,
+  "run": 10,
+  "failures": 29,
+  "errors": 0,
+  "skipped": 0,
+  "successful_methods": [
+    "test_cache_course_identity.CacheCourseIdentityTests.test_known_unknown_and_empty_string_names_keep_optional_rows_and_metadata",
+    "test_cache_course_identity.CacheCourseIdentityTests.test_string_identity_does_not_weaken_nested_row_validation",
+    "test_cache_course_identity.CacheCourseIdentityTests.test_unknown_age_metadata_does_not_hide_valid_string_identity_rows",
+    "test_cache_course_identity.CacheCourseIdentityTests.test_valid_download_survives_save_failure_and_keeps_previous_file"
+  ],
+  "subtests": [
+    {
+      "method": "test_cache_course_identity.CacheCourseIdentityTests.test_invalid_download_does_not_create_a_saved_snapshot",
+      "subtest": "test_invalid_download_does_not_create_a_saved_snapshot (test_cache_course_identity.CacheCourseIdentityTests.test_invalid_download_does_not_create_a_saved_snapshot) (identity=[])",
+      "passed": false
+    },
+    {
+      "method": "test_cache_course_identity.CacheCourseIdentityTests.test_invalid_download_does_not_create_a_saved_snapshot",
+      "subtest": "test_invalid_download_does_not_create_a_saved_snapshot (test_cache_course_identity.CacheCourseIdentityTests.test_invalid_download_does_not_create_a_saved_snapshot) (identity={})",
+      "passed": false
+    },
+    {
+      "method": "test_cache_course_identity.CacheCourseIdentityTests.test_invalid_download_preserves_previous_usable_snapshot",
+      "subtest": "test_invalid_download_preserves_previous_usable_snapshot (test_cache_course_identity.CacheCourseIdentityTests.test_invalid_download_preserves_previous_usable_snapshot) (identity='missing')",
+      "passed": false
+    },
+    {
+      "method": "test_cache_course_identity.CacheCourseIdentityTests.test_invalid_download_preserves_previous_usable_snapshot",
+      "subtest": "test_invalid_download_preserves_previous_usable_snapshot (test_cache_course_identity.CacheCourseIdentityTests.test_invalid_download_preserves_previous_usable_snapshot) (identity='None')",
+      "passed": false
+    },
+    {
+      "method": "test_cache_course_identity.CacheCourseIdentityTests.test_invalid_download_preserves_previous_usable_snapshot",
+      "subtest": "test_invalid_download_preserves_previous_usable_snapshot (test_cache_course_identity.CacheCourseIdentityTests.test_invalid_download_preserves_previous_usable_snapshot) (identity='False')",
+      "passed": false
+    },
+    {
+      "method": "test_cache_course_identity.CacheCourseIdentityTests.test_invalid_download_preserves_previous_usable_snapshot",
+      "subtest": "test_invalid_download_preserves_previous_usable_snapshot (test_cache_course_identity.CacheCourseIdentityTests.test_invalid_download_preserves_previous_usable_snapshot) (identity='23')",
+      "passed": false
+    },
+    {
+      "method": "test_cache_course_identity.CacheCourseIdentityTests.test_invalid_download_preserves_previous_usable_snapshot",
+      "subtest": "test_invalid_download_preserves_previous_usable_snapshot (test_cache_course_identity.CacheCourseIdentityTests.test_invalid_download_preserves_previous_usable_snapshot) (identity='4.5')",
+      "passed": false
+    },
+    {
+      "method": "test_cache_course_identity.CacheCourseIdentityTests.test_invalid_download_preserves_previous_usable_snapshot",
+      "subtest": "test_invalid_download_preserves_previous_usable_snapshot (test_cache_course_identity.CacheCourseIdentityTests.test_invalid_download_preserves_previous_usable_snapshot) (identity='[]')",
+      "passed": false
+    },
+    {
+      "method": "test_cache_course_identity.CacheCourseIdentityTests.test_invalid_download_preserves_previous_usable_snapshot",
+      "subtest": "test_invalid_download_preserves_previous_usable_snapshot (test_cache_course_identity.CacheCourseIdentityTests.test_invalid_download_preserves_previous_usable_snapshot) (identity='{}')",
+      "passed": false
+    },
+    {
+      "method": "test_cache_course_identity.CacheCourseIdentityTests.test_known_unknown_and_empty_string_names_keep_optional_rows_and_metadata",
+      "subtest": "test_known_unknown_and_empty_string_names_keep_optional_rows_and_metadata (test_cache_course_identity.CacheCourseIdentityTests.test_known_unknown_and_empty_string_names_keep_optional_rows_and_metadata) (name='Araluen', rows={})",
+      "passed": true
+    },
+    {
+      "method": "test_cache_course_identity.CacheCourseIdentityTests.test_known_unknown_and_empty_string_names_keep_optional_rows_and_metadata",
+      "subtest": "test_known_unknown_and_empty_string_names_keep_optional_rows_and_metadata (test_cache_course_identity.CacheCourseIdentityTests.test_known_unknown_and_empty_string_names_keep_optional_rows_and_metadata) (name='Araluen', rows={'decorated_rows': None})",
+      "passed": true
+    },
+    {
+      "method": "test_cache_course_identity.CacheCourseIdentityTests.test_known_unknown_and_empty_string_names_keep_optional_rows_and_metadata",
+      "subtest": "test_known_unknown_and_empty_string_names_keep_optional_rows_and_metadata (test_cache_course_identity.CacheCourseIdentityTests.test_known_unknown_and_empty_string_names_keep_optional_rows_and_metadata) (name='Araluen', rows={'decorated_rows': []})",
+      "passed": true
+    },
+    {
+      "method": "test_cache_course_identity.CacheCourseIdentityTests.test_known_unknown_and_empty_string_names_keep_optional_rows_and_metadata",
+      "subtest": "test_known_unknown_and_empty_string_names_keep_optional_rows_and_metadata (test_cache_course_identity.CacheCourseIdentityTests.test_known_unknown_and_empty_string_names_keep_optional_rows_and_metadata) (name='Araluen', rows={'decorated_rows': [{'minutes': 540, 'spots': 4, 'custom': 'kept'}]})",
+      "passed": true
+    },
+    {
+      "method": "test_cache_course_identity.CacheCourseIdentityTests.test_known_unknown_and_empty_string_names_keep_optional_rows_and_metadata",
+      "subtest": "test_known_unknown_and_empty_string_names_keep_optional_rows_and_metadata (test_cache_course_identity.CacheCourseIdentityTests.test_known_unknown_and_empty_string_names_keep_optional_rows_and_metadata) (name='Unknown future course', rows={})",
+      "passed": true
+    },
+    {
+      "method": "test_cache_course_identity.CacheCourseIdentityTests.test_known_unknown_and_empty_string_names_keep_optional_rows_and_metadata",
+      "subtest": "test_known_unknown_and_empty_string_names_keep_optional_rows_and_metadata (test_cache_course_identity.CacheCourseIdentityTests.test_known_unknown_and_empty_string_names_keep_optional_rows_and_metadata) (name='Unknown future course', rows={'decorated_rows': None})",
+      "passed": true
+    },
+    {
+      "method": "test_cache_course_identity.CacheCourseIdentityTests.test_known_unknown_and_empty_string_names_keep_optional_rows_and_metadata",
+      "subtest": "test_known_unknown_and_empty_string_names_keep_optional_rows_and_metadata (test_cache_course_identity.CacheCourseIdentityTests.test_known_unknown_and_empty_string_names_keep_optional_rows_and_metadata) (name='Unknown future course', rows={'decorated_rows': []})",
+      "passed": true
+    },
+    {
+      "method": "test_cache_course_identity.CacheCourseIdentityTests.test_known_unknown_and_empty_string_names_keep_optional_rows_and_metadata",
+      "subtest": "test_known_unknown_and_empty_string_names_keep_optional_rows_and_metadata (test_cache_course_identity.CacheCourseIdentityTests.test_known_unknown_and_empty_string_names_keep_optional_rows_and_metadata) (name='Unknown future course', rows={'decorated_rows': [{'minutes': 540, 'spots': 4, 'custom': 'kept'}]})",
+      "passed": true
+    },
+    {
+      "method": "test_cache_course_identity.CacheCourseIdentityTests.test_known_unknown_and_empty_string_names_keep_optional_rows_and_metadata",
+      "subtest": "test_known_unknown_and_empty_string_names_keep_optional_rows_and_metadata (test_cache_course_identity.CacheCourseIdentityTests.test_known_unknown_and_empty_string_names_keep_optional_rows_and_metadata) (name='', rows={})",
+      "passed": true
+    },
+    {
+      "method": "test_cache_course_identity.CacheCourseIdentityTests.test_known_unknown_and_empty_string_names_keep_optional_rows_and_metadata",
+      "subtest": "test_known_unknown_and_empty_string_names_keep_optional_rows_and_metadata (test_cache_course_identity.CacheCourseIdentityTests.test_known_unknown_and_empty_string_names_keep_optional_rows_and_metadata) (name='', rows={'decorated_rows': None})",
+      "passed": true
+    },
+    {
+      "method": "test_cache_course_identity.CacheCourseIdentityTests.test_known_unknown_and_empty_string_names_keep_optional_rows_and_metadata",
+      "subtest": "test_known_unknown_and_empty_string_names_keep_optional_rows_and_metadata (test_cache_course_identity.CacheCourseIdentityTests.test_known_unknown_and_empty_string_names_keep_optional_rows_and_metadata) (name='', rows={'decorated_rows': []})",
+      "passed": true
+    },
+    {
+      "method": "test_cache_course_identity.CacheCourseIdentityTests.test_known_unknown_and_empty_string_names_keep_optional_rows_and_metadata",
+      "subtest": "test_known_unknown_and_empty_string_names_keep_optional_rows_and_metadata (test_cache_course_identity.CacheCourseIdentityTests.test_known_unknown_and_empty_string_names_keep_optional_rows_and_metadata) (name='', rows={'decorated_rows': [{'minutes': 540, 'spots': 4, 'custom': 'kept'}]})",
+      "passed": true
+    },
+    {
+      "method": "test_cache_course_identity.CacheCourseIdentityTests.test_local_invalid_identity_is_ignored_without_rewriting_saved_bytes",
+      "subtest": "test_local_invalid_identity_is_ignored_without_rewriting_saved_bytes (test_cache_course_identity.CacheCourseIdentityTests.test_local_invalid_identity_is_ignored_without_rewriting_saved_bytes) (identity='missing')",
+      "passed": false
+    },
+    {
+      "method": "test_cache_course_identity.CacheCourseIdentityTests.test_local_invalid_identity_is_ignored_without_rewriting_saved_bytes",
+      "subtest": "test_local_invalid_identity_is_ignored_without_rewriting_saved_bytes (test_cache_course_identity.CacheCourseIdentityTests.test_local_invalid_identity_is_ignored_without_rewriting_saved_bytes) (identity='None')",
+      "passed": false
+    },
+    {
+      "method": "test_cache_course_identity.CacheCourseIdentityTests.test_local_invalid_identity_is_ignored_without_rewriting_saved_bytes",
+      "subtest": "test_local_invalid_identity_is_ignored_without_rewriting_saved_bytes (test_cache_course_identity.CacheCourseIdentityTests.test_local_invalid_identity_is_ignored_without_rewriting_saved_bytes) (identity='False')",
+      "passed": false
+    },
+    {
+      "method": "test_cache_course_identity.CacheCourseIdentityTests.test_local_invalid_identity_is_ignored_without_rewriting_saved_bytes",
+      "subtest": "test_local_invalid_identity_is_ignored_without_rewriting_saved_bytes (test_cache_course_identity.CacheCourseIdentityTests.test_local_invalid_identity_is_ignored_without_rewriting_saved_bytes) (identity='23')",
+      "passed": false
+    },
+    {
+      "method": "test_cache_course_identity.CacheCourseIdentityTests.test_local_invalid_identity_is_ignored_without_rewriting_saved_bytes",
+      "subtest": "test_local_invalid_identity_is_ignored_without_rewriting_saved_bytes (test_cache_course_identity.CacheCourseIdentityTests.test_local_invalid_identity_is_ignored_without_rewriting_saved_bytes) (identity='4.5')",
+      "passed": false
+    },
+    {
+      "method": "test_cache_course_identity.CacheCourseIdentityTests.test_local_invalid_identity_is_ignored_without_rewriting_saved_bytes",
+      "subtest": "test_local_invalid_identity_is_ignored_without_rewriting_saved_bytes (test_cache_course_identity.CacheCourseIdentityTests.test_local_invalid_identity_is_ignored_without_rewriting_saved_bytes) (identity='[]')",
+      "passed": false
+    },
+    {
+      "method": "test_cache_course_identity.CacheCourseIdentityTests.test_local_invalid_identity_is_ignored_without_rewriting_saved_bytes",
+      "subtest": "test_local_invalid_identity_is_ignored_without_rewriting_saved_bytes (test_cache_course_identity.CacheCourseIdentityTests.test_local_invalid_identity_is_ignored_without_rewriting_saved_bytes) (identity='{}')",
+      "passed": false
+    },
+    {
+      "method": "test_cache_course_identity.CacheCourseIdentityTests.test_local_mixed_payload_is_rejected_whole_at_each_record_position",
+      "subtest": "test_local_mixed_payload_is_rejected_whole_at_each_record_position (test_cache_course_identity.CacheCourseIdentityTests.test_local_mixed_payload_is_rejected_whole_at_each_record_position) (position=0)",
+      "passed": false
+    },
+    {
+      "method": "test_cache_course_identity.CacheCourseIdentityTests.test_local_mixed_payload_is_rejected_whole_at_each_record_position",
+      "subtest": "test_local_mixed_payload_is_rejected_whole_at_each_record_position (test_cache_course_identity.CacheCourseIdentityTests.test_local_mixed_payload_is_rejected_whole_at_each_record_position) (position=1)",
+      "passed": false
+    },
+    {
+      "method": "test_cache_course_identity.CacheCourseIdentityTests.test_local_mixed_payload_is_rejected_whole_at_each_record_position",
+      "subtest": "test_local_mixed_payload_is_rejected_whole_at_each_record_position (test_cache_course_identity.CacheCourseIdentityTests.test_local_mixed_payload_is_rejected_whole_at_each_record_position) (position=2)",
+      "passed": false
+    },
+    {
+      "method": "test_cache_course_identity.CacheCourseIdentityTests.test_mixed_download_never_replaces_saved_snapshot_with_partial_courses",
+      "subtest": "test_mixed_download_never_replaces_saved_snapshot_with_partial_courses (test_cache_course_identity.CacheCourseIdentityTests.test_mixed_download_never_replaces_saved_snapshot_with_partial_courses) (position=0)",
+      "passed": false
+    },
+    {
+      "method": "test_cache_course_identity.CacheCourseIdentityTests.test_mixed_download_never_replaces_saved_snapshot_with_partial_courses",
+      "subtest": "test_mixed_download_never_replaces_saved_snapshot_with_partial_courses (test_cache_course_identity.CacheCourseIdentityTests.test_mixed_download_never_replaces_saved_snapshot_with_partial_courses) (position=1)",
+      "passed": false
+    },
+    {
+      "method": "test_cache_course_identity.CacheCourseIdentityTests.test_mixed_download_never_replaces_saved_snapshot_with_partial_courses",
+      "subtest": "test_mixed_download_never_replaces_saved_snapshot_with_partial_courses (test_cache_course_identity.CacheCourseIdentityTests.test_mixed_download_never_replaces_saved_snapshot_with_partial_courses) (position=2)",
+      "passed": false
+    },
+    {
+      "method": "test_cache_course_identity.CacheCourseIdentityTests.test_string_identity_does_not_weaken_nested_row_validation",
+      "subtest": "test_string_identity_does_not_weaken_nested_row_validation (test_cache_course_identity.CacheCourseIdentityTests.test_string_identity_does_not_weaken_nested_row_validation) (rows={})",
+      "passed": true
+    },
+    {
+      "method": "test_cache_course_identity.CacheCourseIdentityTests.test_string_identity_does_not_weaken_nested_row_validation",
+      "subtest": "test_string_identity_does_not_weaken_nested_row_validation (test_cache_course_identity.CacheCourseIdentityTests.test_string_identity_does_not_weaken_nested_row_validation) (rows='')",
+      "passed": true
+    },
+    {
+      "method": "test_cache_course_identity.CacheCourseIdentityTests.test_string_identity_does_not_weaken_nested_row_validation",
+      "subtest": "test_string_identity_does_not_weaken_nested_row_validation (test_cache_course_identity.CacheCourseIdentityTests.test_string_identity_does_not_weaken_nested_row_validation) (rows=[None])",
+      "passed": true
+    },
+    {
+      "method": "test_cache_course_identity.CacheCourseIdentityTests.test_string_identity_does_not_weaken_nested_row_validation",
+      "subtest": "test_string_identity_does_not_weaken_nested_row_validation (test_cache_course_identity.CacheCourseIdentityTests.test_string_identity_does_not_weaken_nested_row_validation) (rows=[False])",
+      "passed": true
+    },
+    {
+      "method": "test_cache_course_identity.CacheCourseIdentityTests.test_string_identity_does_not_weaken_nested_row_validation",
+      "subtest": "test_string_identity_does_not_weaken_nested_row_validation (test_cache_course_identity.CacheCourseIdentityTests.test_string_identity_does_not_weaken_nested_row_validation) (rows=[['nested']])",
+      "passed": true
+    },
+    {
+      "method": "test_cache_course_identity.CacheCourseIdentityTests.test_string_identity_does_not_weaken_nested_row_validation",
+      "subtest": "test_string_identity_does_not_weaken_nested_row_validation (test_cache_course_identity.CacheCourseIdentityTests.test_string_identity_does_not_weaken_nested_row_validation) (rows=[{'minutes': 540}, 9])",
+      "passed": true
+    },
+    {
+      "method": "test_cache_course_identity.CacheCourseIdentityTests.test_unknown_age_metadata_does_not_hide_valid_string_identity_rows",
+      "subtest": "test_unknown_age_metadata_does_not_hide_valid_string_identity_rows (test_cache_course_identity.CacheCourseIdentityTests.test_unknown_age_metadata_does_not_hide_valid_string_identity_rows) (generated_at=None)",
+      "passed": true
+    },
+    {
+      "method": "test_cache_course_identity.CacheCourseIdentityTests.test_unknown_age_metadata_does_not_hide_valid_string_identity_rows",
+      "subtest": "test_unknown_age_metadata_does_not_hide_valid_string_identity_rows (test_cache_course_identity.CacheCourseIdentityTests.test_unknown_age_metadata_does_not_hide_valid_string_identity_rows) (generated_at=True)",
+      "passed": true
+    },
+    {
+      "method": "test_cache_course_identity.CacheCourseIdentityTests.test_unknown_age_metadata_does_not_hide_valid_string_identity_rows",
+      "subtest": "test_unknown_age_metadata_does_not_hide_valid_string_identity_rows (test_cache_course_identity.CacheCourseIdentityTests.test_unknown_age_metadata_does_not_hide_valid_string_identity_rows) (generated_at=23)",
+      "passed": true
+    },
+    {
+      "method": "test_cache_course_identity.CacheCourseIdentityTests.test_unknown_age_metadata_does_not_hide_valid_string_identity_rows",
+      "subtest": "test_unknown_age_metadata_does_not_hide_valid_string_identity_rows (test_cache_course_identity.CacheCourseIdentityTests.test_unknown_age_metadata_does_not_hide_valid_string_identity_rows) (generated_at=[])",
+      "passed": true
+    },
+    {
+      "method": "test_cache_course_identity.CacheCourseIdentityTests.test_unknown_age_metadata_does_not_hide_valid_string_identity_rows",
+      "subtest": "test_unknown_age_metadata_does_not_hide_valid_string_identity_rows (test_cache_course_identity.CacheCourseIdentityTests.test_unknown_age_metadata_does_not_hide_valid_string_identity_rows) (generated_at={})",
+      "passed": true
+    },
+    {
+      "method": "test_cache_course_identity.CacheCourseIdentityTests.test_unknown_age_metadata_does_not_hide_valid_string_identity_rows",
+      "subtest": "test_unknown_age_metadata_does_not_hide_valid_string_identity_rows (test_cache_course_identity.CacheCourseIdentityTests.test_unknown_age_metadata_does_not_hide_valid_string_identity_rows) (generated_at='')",
+      "passed": true
+    },
+    {
+      "method": "test_cache_course_identity.CacheCourseIdentityTests.test_unknown_age_metadata_does_not_hide_valid_string_identity_rows",
+      "subtest": "test_unknown_age_metadata_does_not_hide_valid_string_identity_rows (test_cache_course_identity.CacheCourseIdentityTests.test_unknown_age_metadata_does_not_hide_valid_string_identity_rows) (generated_at='invalid timestamp')",
+      "passed": true
+    },
+    {
+      "method": "test_cache_course_identity.CacheCourseIdentityTests.test_validator_rejects_missing_or_nonstring_identity_without_mutation",
+      "subtest": "test_validator_rejects_missing_or_nonstring_identity_without_mutation (test_cache_course_identity.CacheCourseIdentityTests.test_validator_rejects_missing_or_nonstring_identity_without_mutation) (identity='missing')",
+      "passed": false
+    },
+    {
+      "method": "test_cache_course_identity.CacheCourseIdentityTests.test_validator_rejects_missing_or_nonstring_identity_without_mutation",
+      "subtest": "test_validator_rejects_missing_or_nonstring_identity_without_mutation (test_cache_course_identity.CacheCourseIdentityTests.test_validator_rejects_missing_or_nonstring_identity_without_mutation) (identity='None')",
+      "passed": false
+    },
+    {
+      "method": "test_cache_course_identity.CacheCourseIdentityTests.test_validator_rejects_missing_or_nonstring_identity_without_mutation",
+      "subtest": "test_validator_rejects_missing_or_nonstring_identity_without_mutation (test_cache_course_identity.CacheCourseIdentityTests.test_validator_rejects_missing_or_nonstring_identity_without_mutation) (identity='False')",
+      "passed": false
+    },
+    {
+      "method": "test_cache_course_identity.CacheCourseIdentityTests.test_validator_rejects_missing_or_nonstring_identity_without_mutation",
+      "subtest": "test_validator_rejects_missing_or_nonstring_identity_without_mutation (test_cache_course_identity.CacheCourseIdentityTests.test_validator_rejects_missing_or_nonstring_identity_without_mutation) (identity='23')",
+      "passed": false
+    },
+    {
+      "method": "test_cache_course_identity.CacheCourseIdentityTests.test_validator_rejects_missing_or_nonstring_identity_without_mutation",
+      "subtest": "test_validator_rejects_missing_or_nonstring_identity_without_mutation (test_cache_course_identity.CacheCourseIdentityTests.test_validator_rejects_missing_or_nonstring_identity_without_mutation) (identity='4.5')",
+      "passed": false
+    },
+    {
+      "method": "test_cache_course_identity.CacheCourseIdentityTests.test_validator_rejects_missing_or_nonstring_identity_without_mutation",
+      "subtest": "test_validator_rejects_missing_or_nonstring_identity_without_mutation (test_cache_course_identity.CacheCourseIdentityTests.test_validator_rejects_missing_or_nonstring_identity_without_mutation) (identity='[]')",
+      "passed": false
+    },
+    {
+      "method": "test_cache_course_identity.CacheCourseIdentityTests.test_validator_rejects_missing_or_nonstring_identity_without_mutation",
+      "subtest": "test_validator_rejects_missing_or_nonstring_identity_without_mutation (test_cache_course_identity.CacheCourseIdentityTests.test_validator_rejects_missing_or_nonstring_identity_without_mutation) (identity='{}')",
+      "passed": false
+    }
+  ],
+  "failure_ids": [
+    "test_invalid_download_does_not_create_a_saved_snapshot (test_cache_course_identity.CacheCourseIdentityTests.test_invalid_download_does_not_create_a_saved_snapshot) (identity=[])",
+    "test_invalid_download_does_not_create_a_saved_snapshot (test_cache_course_identity.CacheCourseIdentityTests.test_invalid_download_does_not_create_a_saved_snapshot) (identity={})",
+    "test_invalid_download_preserves_previous_usable_snapshot (test_cache_course_identity.CacheCourseIdentityTests.test_invalid_download_preserves_previous_usable_snapshot) (identity='missing')",
+    "test_invalid_download_preserves_previous_usable_snapshot (test_cache_course_identity.CacheCourseIdentityTests.test_invalid_download_preserves_previous_usable_snapshot) (identity='None')",
+    "test_invalid_download_preserves_previous_usable_snapshot (test_cache_course_identity.CacheCourseIdentityTests.test_invalid_download_preserves_previous_usable_snapshot) (identity='False')",
+    "test_invalid_download_preserves_previous_usable_snapshot (test_cache_course_identity.CacheCourseIdentityTests.test_invalid_download_preserves_previous_usable_snapshot) (identity='23')",
+    "test_invalid_download_preserves_previous_usable_snapshot (test_cache_course_identity.CacheCourseIdentityTests.test_invalid_download_preserves_previous_usable_snapshot) (identity='4.5')",
+    "test_invalid_download_preserves_previous_usable_snapshot (test_cache_course_identity.CacheCourseIdentityTests.test_invalid_download_preserves_previous_usable_snapshot) (identity='[]')",
+    "test_invalid_download_preserves_previous_usable_snapshot (test_cache_course_identity.CacheCourseIdentityTests.test_invalid_download_preserves_previous_usable_snapshot) (identity='{}')",
+    "test_local_invalid_identity_is_ignored_without_rewriting_saved_bytes (test_cache_course_identity.CacheCourseIdentityTests.test_local_invalid_identity_is_ignored_without_rewriting_saved_bytes) (identity='missing')",
+    "test_local_invalid_identity_is_ignored_without_rewriting_saved_bytes (test_cache_course_identity.CacheCourseIdentityTests.test_local_invalid_identity_is_ignored_without_rewriting_saved_bytes) (identity='None')",
+    "test_local_invalid_identity_is_ignored_without_rewriting_saved_bytes (test_cache_course_identity.CacheCourseIdentityTests.test_local_invalid_identity_is_ignored_without_rewriting_saved_bytes) (identity='False')",
+    "test_local_invalid_identity_is_ignored_without_rewriting_saved_bytes (test_cache_course_identity.CacheCourseIdentityTests.test_local_invalid_identity_is_ignored_without_rewriting_saved_bytes) (identity='23')",
+    "test_local_invalid_identity_is_ignored_without_rewriting_saved_bytes (test_cache_course_identity.CacheCourseIdentityTests.test_local_invalid_identity_is_ignored_without_rewriting_saved_bytes) (identity='4.5')",
+    "test_local_invalid_identity_is_ignored_without_rewriting_saved_bytes (test_cache_course_identity.CacheCourseIdentityTests.test_local_invalid_identity_is_ignored_without_rewriting_saved_bytes) (identity='[]')",
+    "test_local_invalid_identity_is_ignored_without_rewriting_saved_bytes (test_cache_course_identity.CacheCourseIdentityTests.test_local_invalid_identity_is_ignored_without_rewriting_saved_bytes) (identity='{}')",
+    "test_local_mixed_payload_is_rejected_whole_at_each_record_position (test_cache_course_identity.CacheCourseIdentityTests.test_local_mixed_payload_is_rejected_whole_at_each_record_position) (position=0)",
+    "test_local_mixed_payload_is_rejected_whole_at_each_record_position (test_cache_course_identity.CacheCourseIdentityTests.test_local_mixed_payload_is_rejected_whole_at_each_record_position) (position=1)",
+    "test_local_mixed_payload_is_rejected_whole_at_each_record_position (test_cache_course_identity.CacheCourseIdentityTests.test_local_mixed_payload_is_rejected_whole_at_each_record_position) (position=2)",
+    "test_mixed_download_never_replaces_saved_snapshot_with_partial_courses (test_cache_course_identity.CacheCourseIdentityTests.test_mixed_download_never_replaces_saved_snapshot_with_partial_courses) (position=0)",
+    "test_mixed_download_never_replaces_saved_snapshot_with_partial_courses (test_cache_course_identity.CacheCourseIdentityTests.test_mixed_download_never_replaces_saved_snapshot_with_partial_courses) (position=1)",
+    "test_mixed_download_never_replaces_saved_snapshot_with_partial_courses (test_cache_course_identity.CacheCourseIdentityTests.test_mixed_download_never_replaces_saved_snapshot_with_partial_courses) (position=2)",
+    "test_validator_rejects_missing_or_nonstring_identity_without_mutation (test_cache_course_identity.CacheCourseIdentityTests.test_validator_rejects_missing_or_nonstring_identity_without_mutation) (identity='missing')",
+    "test_validator_rejects_missing_or_nonstring_identity_without_mutation (test_cache_course_identity.CacheCourseIdentityTests.test_validator_rejects_missing_or_nonstring_identity_without_mutation) (identity='None')",
+    "test_validator_rejects_missing_or_nonstring_identity_without_mutation (test_cache_course_identity.CacheCourseIdentityTests.test_validator_rejects_missing_or_nonstring_identity_without_mutation) (identity='False')",
+    "test_validator_rejects_missing_or_nonstring_identity_without_mutation (test_cache_course_identity.CacheCourseIdentityTests.test_validator_rejects_missing_or_nonstring_identity_without_mutation) (identity='23')",
+    "test_validator_rejects_missing_or_nonstring_identity_without_mutation (test_cache_course_identity.CacheCourseIdentityTests.test_validator_rejects_missing_or_nonstring_identity_without_mutation) (identity='4.5')",
+    "test_validator_rejects_missing_or_nonstring_identity_without_mutation (test_cache_course_identity.CacheCourseIdentityTests.test_validator_rejects_missing_or_nonstring_identity_without_mutation) (identity='[]')",
+    "test_validator_rejects_missing_or_nonstring_identity_without_mutation (test_cache_course_identity.CacheCourseIdentityTests.test_validator_rejects_missing_or_nonstring_identity_without_mutation) (identity='{}')"
+  ],
+  "error_ids": [],
+  "skip_reasons": [],
+  "finished_at_utc": "2026-11-29T00:22:31.377505+00:00",
+  "log_sha256": "3826d6271a76f0e07c01787628bf6bb365c6e4125376ce60126f0aa18685b8e3",
+  "status_after": "",
+  "tracked_files_changed": [],
+  "archive_unchanged": true,
+  "test_unchanged": true,
+  "successful": false
+}

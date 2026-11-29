@@ -1,0 +1,432 @@
+{
+  "scope": "Narrow read-only weather horizon/absence wording coverage comparison of main,PR4,PR6,PR8,PR34 immutable objects. Current unchanged source-ref inventory reused; no provider request/test/widget execution.",
+  "heads": [
+    {
+      "name": "main",
+      "head": "25de15b65af6f9dcad4a4d13788fb87ab976df31",
+      "files": [
+        {
+          "path": "app/golfhub_core.py",
+          "sha256": "70c5de9f1f5c9b5f81be5389d82a5a5a2729b0dab65d5802cdfabeeeea132cd2",
+          "function_variants": {
+            "_fetch_weather_forecast": "0d466fc74b8e8bb8f7d2b893a8d24467cfad939e7255adb8e478b7ac793a2b7c",
+            "get_weather_for_date": "4bded222aad0af22b3c9d462300d2167a5fa2fe3d39cfddb9293130931942270",
+            "weather_summary_text": "4f8595d29535bb4bd3364c1d3c55414dc81ca8643635f7a6f34dea1232a50beb"
+          }
+        },
+        {
+          "path": "app/qt_golfhub_app.py",
+          "sha256": "3a2e5dd4a00cc0125b9992994971dcb122be703eff8531460180143fa77fc63e",
+          "function_variants": {
+            "WeatherBadge.__init__": "417c249d214b077c4d1358b77a6c88dfff6f7040c49e7ab6d2a40021806d646d"
+          }
+        }
+      ],
+      "weather_test_files": [
+        "tests/test_cache_pipeline.py",
+        "tests/test_cache_weather_budget.py"
+      ],
+      "test_method_names": {
+        "tests/test_cache_pipeline.py": [
+          "test_one_forecast_response_serves_multiple_dates",
+          "test_preloaded_empty_forecast_prevents_shard_network_retry",
+          "test_empty_weather_forecasts_are_retried_sequentially",
+          "test_weather_exception_does_not_suppress_tee_time_result"
+        ],
+        "tests/test_cache_weather_budget.py": [
+          "test_hung_real_worker_is_killed_and_shards_do_not_refetch",
+          "test_timeout_preserves_completed_checkpoint_and_completes_missing_keys",
+          "test_failed_worker_still_produces_complete_negative_cache",
+          "test_malformed_or_wrong_date_checkpoint_is_discarded",
+          "test_empty_forecasts_are_not_retried_by_default",
+          "test_worker_checkpoints_each_completed_location",
+          "test_successful_worker_reports_weather_availability"
+        ]
+      }
+    },
+    {
+      "name": "PR4",
+      "head": "a5555824cfc5123efcfcc3ca1eae7860855f1d66",
+      "files": [
+        {
+          "path": "app/golfhub_core.py",
+          "sha256": "ccf8e181279e2510cc39c62e0550e62e738bdd24ab2692c994e34645b8bb18f7",
+          "function_variants": {
+            "_fetch_weather_forecast": "d06059f977a56e8c5e87fe47ca5f5c384316a7216a6bce86d12b7f80a6173ecb",
+            "get_weather_for_date": "b09f262e48181002c2c2ee117e509de01dc24839e418dda19c50a2983448a3a0",
+            "weather_summary_text": "4f8595d29535bb4bd3364c1d3c55414dc81ca8643635f7a6f34dea1232a50beb"
+          }
+        },
+        {
+          "path": "app/qt_golfhub_app.py",
+          "sha256": "3a2e5dd4a00cc0125b9992994971dcb122be703eff8531460180143fa77fc63e",
+          "function_variants": {
+            "WeatherBadge.__init__": "417c249d214b077c4d1358b77a6c88dfff6f7040c49e7ab6d2a40021806d646d"
+          }
+        }
+      ],
+      "weather_test_files": [
+        "tests/test_cache_pipeline.py",
+        "tests/test_cache_weather_budget.py",
+        "tests/test_cache_weather_retry.py"
+      ],
+      "test_method_names": {
+        "tests/test_cache_pipeline.py": [
+          "test_one_forecast_response_serves_multiple_dates",
+          "test_preloaded_empty_forecast_prevents_shard_network_retry",
+          "test_empty_weather_forecasts_are_retried_sequentially",
+          "test_weather_exception_does_not_suppress_tee_time_result"
+        ],
+        "tests/test_cache_weather_budget.py": [
+          "test_hung_real_worker_is_killed_and_shards_do_not_refetch",
+          "test_timeout_preserves_completed_checkpoint_and_completes_missing_keys",
+          "test_failed_worker_still_produces_complete_negative_cache",
+          "test_malformed_or_wrong_date_checkpoint_is_discarded",
+          "test_empty_forecasts_are_not_retried_by_default",
+          "test_worker_checkpoints_each_completed_location",
+          "test_successful_worker_reports_weather_availability"
+        ],
+        "tests/test_cache_weather_retry.py": [
+          "test_success_uses_one_request_without_delay",
+          "test_direct_and_wrapped_timeouts_recover_once",
+          "test_default_lookup_does_not_enable_retries",
+          "test_http_certificate_and_unconfirmed_failures_are_not_retried",
+          "test_failed_retry_stops_and_is_negative_cached",
+          "test_recovery_caches_actual_forecast_for_later_consumers",
+          "test_preloaded_empty_forecast_prevents_even_opted_in_retry",
+          "test_geocode_timeout_does_not_gain_a_retry",
+          "test_concurrent_preparation_caps_extra_requests_and_resets_next_run",
+          "test_concurrent_same_location_shares_one_retry_sequence",
+          "test_real_fetch_path_preserves_verified_tls_on_retry"
+        ]
+      }
+    },
+    {
+      "name": "PR6",
+      "head": "e84985a713d008301cdef96db7582c420b712d61",
+      "files": [
+        {
+          "path": "app/golfhub_core.py",
+          "sha256": "50cddc4fbeccbaeeedb80fcb971c1090cce6a9db593f92182eb273a6b7d091cc",
+          "function_variants": {
+            "_fetch_weather_forecast": "a67085830d912e31ebca440bfe2333d920c304aa3e9ca9ee3c83fae3cd0b1efe",
+            "get_weather_for_date": "134718dc7132428142b2cb8bfa146edd7e6ecf6c87c4b2344a18b357475623d8",
+            "weather_summary_text": "4f8595d29535bb4bd3364c1d3c55414dc81ca8643635f7a6f34dea1232a50beb"
+          }
+        },
+        {
+          "path": "app/qt_golfhub_app.py",
+          "sha256": "ef9edba6159710a699e4ba08fd5e50680cf6c9ab604eaa39afcda1204a28cc00",
+          "function_variants": {
+            "WeatherBadge.__init__": "6bc15a7d3e02f94d783b8e9fe9a5b3d5b20e9e79c83cddd247e5e4bfea3e6605"
+          }
+        }
+      ],
+      "weather_test_files": [
+        "tests/test_cache_pipeline.py",
+        "tests/test_cache_weather_budget.py",
+        "tests/test_cache_weather_consumer.py",
+        "tests/test_cache_weather_persistence.py",
+        "tests/test_cache_weather_retry.py",
+        "tests/test_cache_weather_state.py",
+        "tests/test_weather_age_ui.py"
+      ],
+      "test_method_names": {
+        "tests/test_cache_pipeline.py": [
+          "test_one_forecast_response_serves_multiple_dates",
+          "test_preloaded_empty_forecast_prevents_shard_network_retry",
+          "test_empty_weather_forecasts_are_retried_sequentially",
+          "test_weather_exception_does_not_suppress_tee_time_result"
+        ],
+        "tests/test_cache_weather_budget.py": [
+          "test_hung_real_worker_is_killed_and_shards_do_not_refetch",
+          "test_timeout_preserves_completed_checkpoint_and_completes_missing_keys",
+          "test_failed_worker_still_produces_complete_negative_cache",
+          "test_malformed_or_wrong_date_checkpoint_is_discarded",
+          "test_empty_forecasts_are_not_retried_by_default",
+          "test_worker_checkpoints_each_completed_location",
+          "test_successful_worker_reports_weather_availability"
+        ],
+        "tests/test_cache_weather_consumer.py": [
+          "test_timestamped_weather_obeys_exact_age_boundary",
+          "test_missing_forecasts_and_invalid_or_naive_timestamps_are_unusable",
+          "test_aware_offsets_and_zulu_timestamps_use_the_same_instant",
+          "test_preloaded_expired_or_future_weather_never_refetches",
+          "test_reused_shared_weather_keeps_source_metadata_through_lookup_and_snapshot",
+          "test_new_shared_forecast_is_stamped_once_and_keeps_fresh_metadata",
+          "test_default_desktop_lookup_remains_unstamped_and_keeps_existing_cache_behavior",
+          "test_tee_time_fallback_uses_current_weather_including_missing_or_none"
+        ],
+        "tests/test_cache_weather_persistence.py": [
+          "test_next_run_reuses_forecast_without_network_or_timestamp_renewal",
+          "test_rate_limit_survives_next_run_without_forecasts_or_sliding_deadline",
+          "test_parent_drops_forecast_that_expires_during_worker",
+          "test_restore_failure_skips_network_worker_and_reports_state_unavailable",
+          "test_reuse_requires_the_requested_day_even_with_recent_other_days",
+          "test_real_hung_worker_retains_forecast_and_429_checkpoint"
+        ],
+        "tests/test_cache_weather_retry.py": [
+          "test_success_uses_one_request_without_delay",
+          "test_direct_and_wrapped_timeouts_recover_once",
+          "test_default_lookup_does_not_enable_retries",
+          "test_http_certificate_and_unconfirmed_failures_are_not_retried",
+          "test_failed_retry_stops_and_is_negative_cached",
+          "test_recovery_caches_actual_forecast_for_later_consumers",
+          "test_preloaded_empty_forecast_prevents_even_opted_in_retry",
+          "test_geocode_timeout_does_not_gain_a_retry",
+          "test_concurrent_preparation_caps_extra_requests_and_resets_next_run",
+          "test_concurrent_same_location_shares_one_retry_sequence",
+          "test_real_fetch_path_preserves_verified_tls_on_retry"
+        ],
+        "tests/test_cache_weather_state.py": [
+          "test_recent_forecast_survives_midnight_without_resetting_fetch_time",
+          "test_only_requested_locations_are_reused",
+          "test_expiry_future_naive_and_invalid_fetch_timestamps_are_rejected",
+          "test_forecast_just_inside_maximum_age_is_reused",
+          "test_inconsistent_day_timestamps_discard_the_whole_location",
+          "test_missing_or_malformed_forecast_fields_discard_the_whole_location",
+          "test_malformed_artifact_shapes_and_empty_locations_are_not_reused",
+          "test_valid_positive_delta_and_http_date_are_honoured_exactly",
+          "test_absent_invalid_zero_negative_or_past_retry_after_gets_default_cooldown",
+          "test_active_rate_limit_round_trips_without_extending_deadline",
+          "test_expired_future_observation_and_malformed_cooldowns_are_discarded",
+          "test_429_checkpoints_cooldown_before_any_new_request_is_allowed",
+          "test_active_seed_cooldown_blocks_network",
+          "test_current_run_stays_stopped_even_after_short_cooldown_expires",
+          "test_expired_seed_cooldown_allows_new_fetch",
+          "test_non429_http_errors_do_not_create_cooldown",
+          "test_concurrent_429s_stop_queued_requests_and_keep_longest_cooldown",
+          "test_429_cancels_an_already_waiting_transport_retry",
+          "test_live_malformed_daily_payloads_are_rejected_before_caching"
+        ],
+        "tests/test_weather_age_ui.py": [
+          "test_recent_reused_forecast_is_visibly_cached_in_both_layouts",
+          "test_expired_future_and_naive_forecasts_are_unavailable_in_both_layouts",
+          "test_new_shared_forecast_is_not_labelled_as_reused"
+        ]
+      }
+    },
+    {
+      "name": "PR8",
+      "head": "cd70fd63bad89bed73b12a60d7c5d14c30c29da6",
+      "files": [
+        {
+          "path": "app/golfhub_core.py",
+          "sha256": "a8014b5cf656b5c0088698241087e26eb31d6a1a7cfb1ed5095c6d652bd94c09",
+          "function_variants": {
+            "_fetch_weather_forecast": "7355a6239bf8e61ebb8c5702a79c91a5ca46fe602dd5bc3f2844ed2b37bc01ac",
+            "get_weather_for_date": "134718dc7132428142b2cb8bfa146edd7e6ecf6c87c4b2344a18b357475623d8",
+            "weather_summary_text": "4f8595d29535bb4bd3364c1d3c55414dc81ca8643635f7a6f34dea1232a50beb"
+          }
+        },
+        {
+          "path": "app/qt_golfhub_app.py",
+          "sha256": "ef9edba6159710a699e4ba08fd5e50680cf6c9ab604eaa39afcda1204a28cc00",
+          "function_variants": {
+            "WeatherBadge.__init__": "6bc15a7d3e02f94d783b8e9fe9a5b3d5b20e9e79c83cddd247e5e4bfea3e6605"
+          }
+        }
+      ],
+      "weather_test_files": [
+        "tests/test_cache_pipeline.py",
+        "tests/test_cache_weather_budget.py",
+        "tests/test_cache_weather_consumer.py",
+        "tests/test_cache_weather_incomplete.py",
+        "tests/test_cache_weather_persistence.py",
+        "tests/test_cache_weather_retry.py",
+        "tests/test_cache_weather_state.py",
+        "tests/test_weather_age_ui.py",
+        "tests/test_weather_incomplete_ui.py"
+      ],
+      "test_method_names": {
+        "tests/test_cache_pipeline.py": [
+          "test_one_forecast_response_serves_multiple_dates",
+          "test_preloaded_empty_forecast_prevents_shard_network_retry",
+          "test_empty_weather_forecasts_are_retried_sequentially",
+          "test_weather_exception_does_not_suppress_tee_time_result"
+        ],
+        "tests/test_cache_weather_budget.py": [
+          "test_hung_real_worker_is_killed_and_shards_do_not_refetch",
+          "test_timeout_preserves_completed_checkpoint_and_completes_missing_keys",
+          "test_failed_worker_still_produces_complete_negative_cache",
+          "test_malformed_or_wrong_date_checkpoint_is_discarded",
+          "test_empty_forecasts_are_not_retried_by_default",
+          "test_worker_checkpoints_each_completed_location",
+          "test_successful_worker_reports_weather_availability"
+        ],
+        "tests/test_cache_weather_consumer.py": [
+          "test_timestamped_weather_obeys_exact_age_boundary",
+          "test_missing_forecasts_and_invalid_or_naive_timestamps_are_unusable",
+          "test_aware_offsets_and_zulu_timestamps_use_the_same_instant",
+          "test_preloaded_expired_or_future_weather_never_refetches",
+          "test_reused_shared_weather_keeps_source_metadata_through_lookup_and_snapshot",
+          "test_new_shared_forecast_is_stamped_once_and_keeps_fresh_metadata",
+          "test_default_desktop_lookup_remains_unstamped_and_keeps_existing_cache_behavior",
+          "test_tee_time_fallback_uses_current_weather_including_missing_or_none"
+        ],
+        "tests/test_cache_weather_incomplete.py": [
+          "test_each_incomplete_field_omits_day_in_direct_and_retry_enabled_lookups",
+          "test_short_arrays_keep_complete_days_without_fabricating_the_tail",
+          "test_bad_middle_row_does_not_discard_later_complete_days",
+          "test_invalid_middle_row_does_not_hide_complete_neighboring_days",
+          "test_absent_or_malformed_daily_and_time_containers_remain_unavailable",
+          "test_all_null_october_25_fixture_never_becomes_clear_and_zero",
+          "test_genuine_numeric_zero_remains_a_valid_forecast",
+          "test_incomplete_policy_response_is_negative_cached_through_artifact_and_shard",
+          "test_zero_forecast_survives_prepare_checkpoints_reuse_and_shard_loading"
+        ],
+        "tests/test_cache_weather_persistence.py": [
+          "test_next_run_reuses_forecast_without_network_or_timestamp_renewal",
+          "test_rate_limit_survives_next_run_without_forecasts_or_sliding_deadline",
+          "test_parent_drops_forecast_that_expires_during_worker",
+          "test_restore_failure_skips_network_worker_and_reports_state_unavailable",
+          "test_reuse_requires_the_requested_day_even_with_recent_other_days",
+          "test_real_hung_worker_retains_forecast_and_429_checkpoint"
+        ],
+        "tests/test_cache_weather_retry.py": [
+          "test_success_uses_one_request_without_delay",
+          "test_direct_and_wrapped_timeouts_recover_once",
+          "test_default_lookup_does_not_enable_retries",
+          "test_http_certificate_and_unconfirmed_failures_are_not_retried",
+          "test_failed_retry_stops_and_is_negative_cached",
+          "test_recovery_caches_actual_forecast_for_later_consumers",
+          "test_preloaded_empty_forecast_prevents_even_opted_in_retry",
+          "test_geocode_timeout_does_not_gain_a_retry",
+          "test_concurrent_preparation_caps_extra_requests_and_resets_next_run",
+          "test_concurrent_same_location_shares_one_retry_sequence",
+          "test_real_fetch_path_preserves_verified_tls_on_retry"
+        ],
+        "tests/test_cache_weather_state.py": [
+          "test_recent_forecast_survives_midnight_without_resetting_fetch_time",
+          "test_only_requested_locations_are_reused",
+          "test_expiry_future_naive_and_invalid_fetch_timestamps_are_rejected",
+          "test_forecast_just_inside_maximum_age_is_reused",
+          "test_inconsistent_day_timestamps_discard_the_whole_location",
+          "test_missing_or_malformed_forecast_fields_discard_the_whole_location",
+          "test_malformed_artifact_shapes_and_empty_locations_are_not_reused",
+          "test_valid_positive_delta_and_http_date_are_honoured_exactly",
+          "test_absent_invalid_zero_negative_or_past_retry_after_gets_default_cooldown",
+          "test_active_rate_limit_round_trips_without_extending_deadline",
+          "test_expired_future_observation_and_malformed_cooldowns_are_discarded",
+          "test_429_checkpoints_cooldown_before_any_new_request_is_allowed",
+          "test_active_seed_cooldown_blocks_network",
+          "test_current_run_stays_stopped_even_after_short_cooldown_expires",
+          "test_expired_seed_cooldown_allows_new_fetch",
+          "test_non429_http_errors_do_not_create_cooldown",
+          "test_concurrent_429s_stop_queued_requests_and_keep_longest_cooldown",
+          "test_429_cancels_an_already_waiting_transport_retry",
+          "test_live_malformed_daily_payloads_are_rejected_before_caching"
+        ],
+        "tests/test_weather_age_ui.py": [
+          "test_recent_reused_forecast_is_visibly_cached_in_both_layouts",
+          "test_expired_future_and_naive_forecasts_are_unavailable_in_both_layouts",
+          "test_new_shared_forecast_is_not_labelled_as_reused"
+        ],
+        "tests/test_weather_incomplete_ui.py": [
+          "test_incomplete_provider_days_display_unavailable_in_both_layouts",
+          "test_genuine_zero_forecast_remains_visible_in_both_layouts"
+        ]
+      }
+    },
+    {
+      "name": "PR34",
+      "head": "0966d186d70a70313697293174010ebb58eff789",
+      "files": [
+        {
+          "path": "app/golfhub_core.py",
+          "sha256": "9cf1a68e591357a5493f69e9df5ad7699c39b361e051531b4fda95a6d6c4ee41",
+          "function_variants": {
+            "_fetch_weather_forecast": "0d466fc74b8e8bb8f7d2b893a8d24467cfad939e7255adb8e478b7ac793a2b7c",
+            "get_weather_for_date": "4bded222aad0af22b3c9d462300d2167a5fa2fe3d39cfddb9293130931942270",
+            "weather_summary_text": "4f8595d29535bb4bd3364c1d3c55414dc81ca8643635f7a6f34dea1232a50beb"
+          }
+        },
+        {
+          "path": "app/qt_golfhub_app.py",
+          "sha256": "bbf50a775cfbfbe8e126fac8b0fd958545d7455567fc76d72e9aac5ff0cc7403",
+          "function_variants": {
+            "WeatherBadge.__init__": "417c249d214b077c4d1358b77a6c88dfff6f7040c49e7ab6d2a40021806d646d"
+          }
+        }
+      ],
+      "weather_test_files": [
+        "tests/test_cache_pipeline.py",
+        "tests/test_cache_weather_budget.py"
+      ],
+      "test_method_names": {
+        "tests/test_cache_pipeline.py": [
+          "test_one_forecast_response_serves_multiple_dates",
+          "test_preloaded_empty_forecast_prevents_shard_network_retry",
+          "test_empty_weather_forecasts_are_retried_sequentially",
+          "test_weather_exception_does_not_suppress_tee_time_result"
+        ],
+        "tests/test_cache_weather_budget.py": [
+          "test_hung_real_worker_is_killed_and_shards_do_not_refetch",
+          "test_timeout_preserves_completed_checkpoint_and_completes_missing_keys",
+          "test_failed_worker_still_produces_complete_negative_cache",
+          "test_malformed_or_wrong_date_checkpoint_is_discarded",
+          "test_empty_forecasts_are_not_retried_by_default",
+          "test_worker_checkpoints_each_completed_location",
+          "test_successful_worker_reports_weather_availability"
+        ]
+      }
+    }
+  ],
+  "unique_function_variants": {
+    "0d466fc74b8e8bb8f7d2b893a8d24467cfad939e7255adb8e478b7ac793a2b7c": {
+      "function": "_fetch_weather_forecast",
+      "source": "def _fetch_weather_forecast(query: str) -> dict[str, dict]:\r\n    \"\"\"Fetch every forecast day once for one location.\r\n\r\n    Empty mappings are cached too, so a provider outage or an out-of-horizon\r\n    date cannot expand into hundreds of retries during one cache run.\r\n    \"\"\"\r\n    with WEATHER_CACHE_LOCK:\r\n        if query in WEATHER_CACHE:\r\n            return WEATHER_CACHE[query]\r\n        pending = WEATHER_INFLIGHT.get(query)\r\n        if pending is None:\r\n            pending = threading.Event()\r\n            WEATHER_INFLIGHT[query] = pending\r\n            owns_request = True\r\n        else:\r\n            owns_request = False\r\n\r\n    if not owns_request:\r\n        pending.wait()\r\n        with WEATHER_CACHE_LOCK:\r\n            return WEATHER_CACHE.get(query, {})\r\n\r\n    forecast: dict[str, dict] = {}\r\n    try:\r\n        coords = geocode_location(query)\r\n        if coords:\r\n            lat, lon = coords\r\n            params = {\r\n                \"latitude\": lat,\r\n                \"longitude\": lon,\r\n                \"daily\": \"weather_code,temperature_2m_max,temperature_2m_min,precipitation_probability_max,precipitation_sum,wind_speed_10m_max\",\r\n                \"timezone\": \"auto\",\r\n                \"forecast_days\": 16,\r\n            }\r\n            url = \"https://api.open-meteo.com/v1/forecast?\" + urllib.parse.urlencode(params)\r\n            daily = fetch_json(url).get(\"daily\", {})\r\n            for index, forecast_date in enumerate(daily.get(\"time\") or []):\r\n                code = int(_weather_daily_value(daily, \"weather_code\", index))\r\n                icon, label = WEATHER_CODE_MAP.get(code, (\"Weather\", \"Forecast\"))\r\n                rain_mm = _weather_daily_value(daily, \"precipitation_sum\", index)\r\n                forecast[str(forecast_date)] = {\r\n                    \"icon\": icon,\r\n                    \"icon_file\": weather_icon_filename_for_code(code),\r\n                    \"label\": label,\r\n                    \"tmax\": round(_weather_daily_value(daily, \"temperature_2m_max\", index)),\r\n                    \"tmin\": round(_weather_daily_value(daily, \"temperature_2m_min\", index)),\r\n                    \"rain_chance\": round(_weather_daily_value(daily, \"precipitation_probability_max\", index)),\r\n                    \"rain_mm\": round(rain_mm, 1),\r\n                    \"rain_amount_label\": rain_amount_label(rain_mm),\r\n                    \"wind\": round(_weather_daily_value(daily, \"wind_speed_10m_max\", index)),\r\n                }\r\n    except Exception as exc:\r\n        logging.warning(\"Weather forecast unavailable for %s: %s\", query, exc)\r\n    finally:\r\n        with WEATHER_CACHE_LOCK:\r\n            WEATHER_CACHE[query] = forecast\r\n            WEATHER_INFLIGHT.pop(query, None)\r\n            pending.set()\r\n    return forecast"
+    },
+    "4bded222aad0af22b3c9d462300d2167a5fa2fe3d39cfddb9293130931942270": {
+      "function": "get_weather_for_date",
+      "source": "def get_weather_for_date(query: str | None, date_str: str, location_name: str | None) -> dict | None:\r\n    if not query:\r\n        return None\r\n    try:\r\n        weather = _fetch_weather_forecast(query).get(date_str)\r\n    except Exception as exc:\r\n        logging.warning(\"Weather lookup failed for %s: %s\", query, exc)\r\n        return None\r\n    if weather is None:\r\n        return None\r\n    selected = dict(weather)\r\n    selected[\"location_name\"] = location_name\r\n    return selected"
+    },
+    "4f8595d29535bb4bd3364c1d3c55414dc81ca8643635f7a6f34dea1232a50beb": {
+      "function": "weather_summary_text",
+      "source": "def weather_summary_text(weather: dict | None) -> str:\r\n    if not weather:\r\n        return \"\u00f0\u0178\u0152\u00a4\u00ef\u00b8\u008f Weather unavailable\"\r\n    location = weather.get(\"location_name\") or \"Course\"\r\n    return (\r\n        f\"{weather['icon']} {location}: {weather['label']} \u00e2\u20ac\u00a2 \"\r\n        f\"{weather['tmax']}\u00c2\u00b0/{weather['tmin']}\u00c2\u00b0 \u00e2\u20ac\u00a2 \"\r\n        f\"{weather['rain_chance']}% rain \u00e2\u20ac\u00a2 {weather['rain_amount_label']} \u00e2\u20ac\u00a2 \"\r\n        f\"{weather['wind']} km/h wind\"\r\n    )"
+    },
+    "417c249d214b077c4d1358b77a6c88dfff6f7040c49e7ab6d2a40021806d646d": {
+      "function": "WeatherBadge.__init__",
+      "source": "def __init__(self, weather: dict[str, Any] | None, compact: bool = False):\r\n        super().__init__()\r\n        self.setObjectName(\"WeatherBadge\")\r\n        layout = QHBoxLayout(self)\r\n        layout.setContentsMargins(10, 7, 11, 7)\r\n        layout.setSpacing(9)\r\n\r\n        icon = QLabel()\r\n        icon.setObjectName(\"WeatherIcon\")\r\n        icon_size = 34 if compact else 42\r\n        icon.setFixedSize(icon_size, icon_size)\r\n        icon.setAlignment(Qt.AlignCenter)\r\n        icon_file = str((weather or {}).get(\"icon_file\") or \"sheet_partly_cloudy.png\")\r\n        icon_path = ASSET_DIR / \"icons\" / Path(icon_file).name\r\n        pixmap = QPixmap(str(icon_path))\r\n        if not pixmap.isNull():\r\n            icon.setPixmap(pixmap.scaled(icon_size, icon_size, Qt.KeepAspectRatio, Qt.SmoothTransformation))\r\n        else:\r\n            icon.setText(\"WX\")\r\n        layout.addWidget(icon)\r\n\r\n        copy = QVBoxLayout()\r\n        copy.setContentsMargins(0, 0, 0, 0)\r\n        copy.setSpacing(2)\r\n        layout.addLayout(copy)\r\n        if not weather:\r\n            title = QLabel(\"Forecast unavailable\")\r\n            title.setObjectName(\"WeatherTitle\")\r\n            copy.addWidget(title)\r\n            return\r\n        condition = str(weather.get(\"label\") or \"Forecast\")\r\n        high = weather.get(\"tmax\", \"--\")\r\n        low = weather.get(\"tmin\", \"--\")\r\n        title = QLabel(f\"{condition}   {low}-{high} C\")\r\n        title.setObjectName(\"WeatherTitle\")\r\n        copy.addWidget(title)\r\n        if not compact:\r\n            rain = weather.get(\"rain_chance\", \"--\")\r\n            wind = weather.get(\"wind\", \"--\")\r\n            detail = QLabel(f\"Rain {rain}%   |   Wind {wind} km/h\")\r\n            detail.setObjectName(\"WeatherDetail\")\r\n            copy.addWidget(detail)"
+    },
+    "d06059f977a56e8c5e87fe47ca5f5c384316a7216a6bce86d12b7f80a6173ecb": {
+      "function": "_fetch_weather_forecast",
+      "source": "def _fetch_weather_forecast(\r\n    query: str, *, retry_budget: WeatherRetryBudget | None = None,\r\n) -> dict[str, dict]:\r\n    \"\"\"Fetch every forecast day once for one location.\r\n\r\n    Empty mappings are cached too, so a provider outage or an out-of-horizon\r\n    date cannot expand into hundreds of retries during one cache run.\r\n    \"\"\"\r\n    with WEATHER_CACHE_LOCK:\r\n        if query in WEATHER_CACHE:\r\n            return WEATHER_CACHE[query]\r\n        pending = WEATHER_INFLIGHT.get(query)\r\n        if pending is None:\r\n            pending = threading.Event()\r\n            WEATHER_INFLIGHT[query] = pending\r\n            owns_request = True\r\n        else:\r\n            owns_request = False\r\n\r\n    if not owns_request:\r\n        pending.wait()\r\n        with WEATHER_CACHE_LOCK:\r\n            return WEATHER_CACHE.get(query, {})\r\n\r\n    forecast: dict[str, dict] = {}\r\n    try:\r\n        coords = geocode_location(query)\r\n        if coords:\r\n            lat, lon = coords\r\n            params = {\r\n                \"latitude\": lat,\r\n                \"longitude\": lon,\r\n                \"daily\": \"weather_code,temperature_2m_max,temperature_2m_min,precipitation_probability_max,precipitation_sum,wind_speed_10m_max\",\r\n                \"timezone\": \"auto\",\r\n                \"forecast_days\": 16,\r\n            }\r\n            url = \"https://api.open-meteo.com/v1/forecast?\" + urllib.parse.urlencode(params)\r\n            daily = _fetch_weather_json(url, retry_budget).get(\"daily\", {})\r\n            for index, forecast_date in enumerate(daily.get(\"time\") or []):\r\n                code = int(_weather_daily_value(daily, \"weather_code\", index))\r\n                icon, label = WEATHER_CODE_MAP.get(code, (\"Weather\", \"Forecast\"))\r\n                rain_mm = _weather_daily_value(daily, \"precipitation_sum\", index)\r\n                forecast[str(forecast_date)] = {\r\n                    \"icon\": icon,\r\n                    \"icon_file\": weather_icon_filename_for_code(code),\r\n                    \"label\": label,\r\n                    \"tmax\": round(_weather_daily_value(daily, \"temperature_2m_max\", index)),\r\n                    \"tmin\": round(_weather_daily_value(daily, \"temperature_2m_min\", index)),\r\n                    \"rain_chance\": round(_weather_daily_value(daily, \"precipitation_probability_max\", index)),\r\n                    \"rain_mm\": round(rain_mm, 1),\r\n                    \"rain_amount_label\": rain_amount_label(rain_mm),\r\n                    \"wind\": round(_weather_daily_value(daily, \"wind_speed_10m_max\", index)),\r\n                }\r\n    except Exception as exc:\r\n        logging.warning(\"Weather forecast unavailable for %s: %s\", query, exc)\r\n    finally:\r\n        with WEATHER_CACHE_LOCK:\r\n            WEATHER_CACHE[query] = forecast\r\n            WEATHER_INFLIGHT.pop(query, None)\r\n            pending.set()\r\n    return forecast"
+    },
+    "b09f262e48181002c2c2ee117e509de01dc24839e418dda19c50a2983448a3a0": {
+      "function": "get_weather_for_date",
+      "source": "def get_weather_for_date(\r\n    query: str | None, date_str: str, location_name: str | None,\r\n    *, retry_budget: WeatherRetryBudget | None = None,\r\n) -> dict | None:\r\n    if not query:\r\n        return None\r\n    try:\r\n        weather = _fetch_weather_forecast(query, retry_budget=retry_budget).get(date_str)\r\n    except Exception as exc:\r\n        logging.warning(\"Weather lookup failed for %s: %s\", query, exc)\r\n        return None\r\n    if weather is None:\r\n        return None\r\n    selected = dict(weather)\r\n    selected[\"location_name\"] = location_name\r\n    return selected"
+    },
+    "a67085830d912e31ebca440bfe2333d920c304aa3e9ca9ee3c83fae3cd0b1efe": {
+      "function": "_fetch_weather_forecast",
+      "source": "def _fetch_weather_forecast(\r\n    query: str, *, retry_budget: WeatherRetryBudget | None = None,\r\n) -> dict[str, dict]:\r\n    \"\"\"Fetch every forecast day once for one location.\r\n\r\n    Empty mappings are cached too, so a provider outage or an out-of-horizon\r\n    date cannot expand into hundreds of retries during one cache run.\r\n    \"\"\"\r\n    with WEATHER_CACHE_LOCK:\r\n        if query in WEATHER_CACHE:\r\n            return WEATHER_CACHE[query]\r\n        pending = WEATHER_INFLIGHT.get(query)\r\n        if pending is None:\r\n            pending = threading.Event()\r\n            WEATHER_INFLIGHT[query] = pending\r\n            owns_request = True\r\n        else:\r\n            owns_request = False\r\n\r\n    if not owns_request:\r\n        pending.wait()\r\n        with WEATHER_CACHE_LOCK:\r\n            return WEATHER_CACHE.get(query, {})\r\n\r\n    forecast: dict[str, dict] = {}\r\n    try:\r\n        coords = geocode_location(query)\r\n        if coords:\r\n            lat, lon = coords\r\n            params = {\r\n                \"latitude\": lat,\r\n                \"longitude\": lon,\r\n                \"daily\": \"weather_code,temperature_2m_max,temperature_2m_min,precipitation_probability_max,precipitation_sum,wind_speed_10m_max\",\r\n                \"timezone\": \"auto\",\r\n                \"forecast_days\": 16,\r\n            }\r\n            url = \"https://api.open-meteo.com/v1/forecast?\" + urllib.parse.urlencode(params)\r\n            daily = _fetch_weather_json(url, retry_budget).get(\"daily\", {})\r\n            fetched_at = datetime.now(timezone.utc).isoformat(timespec=\"seconds\")\r\n            for index, forecast_date in enumerate(daily.get(\"time\") or []):\r\n                code = int(_weather_daily_value(daily, \"weather_code\", index))\r\n                icon, label = WEATHER_CODE_MAP.get(code, (\"Weather\", \"Forecast\"))\r\n                rain_mm = _weather_daily_value(daily, \"precipitation_sum\", index)\r\n                forecast[str(forecast_date)] = {\r\n                    **({\"fetched_at\": fetched_at, \"reused\": False} if retry_budget is not None else {}),\r\n                    \"icon\": icon,\r\n                    \"icon_file\": weather_icon_filename_for_code(code),\r\n                    \"label\": label,\r\n                    \"tmax\": round(_weather_daily_value(daily, \"temperature_2m_max\", index)),\r\n                    \"tmin\": round(_weather_daily_value(daily, \"temperature_2m_min\", index)),\r\n                    \"rain_chance\": round(_weather_daily_value(daily, \"precipitation_probability_max\", index)),\r\n                    \"rain_mm\": round(rain_mm, 1),\r\n                    \"rain_amount_label\": rain_amount_label(rain_mm),\r\n                    \"wind\": round(_weather_daily_value(daily, \"wind_speed_10m_max\", index)),\r\n                }\r\n    except Exception as exc:\r\n        logging.warning(\"Weather forecast unavailable for %s: %s\", query, exc)\r\n    finally:\r\n        with WEATHER_CACHE_LOCK:\r\n            WEATHER_CACHE[query] = forecast\r\n            WEATHER_INFLIGHT.pop(query, None)\r\n            pending.set()\r\n    return forecast"
+    },
+    "134718dc7132428142b2cb8bfa146edd7e6ecf6c87c4b2344a18b357475623d8": {
+      "function": "get_weather_for_date",
+      "source": "def get_weather_for_date(\r\n    query: str | None, date_str: str, location_name: str | None,\r\n    *, retry_budget: WeatherRetryBudget | None = None,\r\n) -> dict | None:\r\n    if not query:\r\n        return None\r\n    try:\r\n        weather = _fetch_weather_forecast(query, retry_budget=retry_budget).get(date_str)\r\n    except Exception as exc:\r\n        logging.warning(\"Weather lookup failed for %s: %s\", query, exc)\r\n        return None\r\n    if weather is None:\r\n        return None\r\n    # Timestamped shared forecasts can expire while tee-time shards run. Never\r\n    # refill a negative/expired cache entry here: the preparation worker owns\r\n    # provider requests and its cross-run cooldown.\r\n    if not weather_is_usable(weather):\r\n        return None\r\n    selected = dict(weather)\r\n    selected[\"location_name\"] = location_name\r\n    return selected"
+    },
+    "6bc15a7d3e02f94d783b8e9fe9a5b3d5b20e9e79c83cddd247e5e4bfea3e6605": {
+      "function": "WeatherBadge.__init__",
+      "source": "def __init__(self, weather: dict[str, Any] | None, compact: bool = False):\r\n        super().__init__()\r\n        if not weather_is_usable(weather):\r\n            weather = None\r\n        self.setObjectName(\"WeatherBadge\")\r\n        layout = QHBoxLayout(self)\r\n        layout.setContentsMargins(10, 7, 11, 7)\r\n        layout.setSpacing(9)\r\n\r\n        icon = QLabel()\r\n        icon.setObjectName(\"WeatherIcon\")\r\n        icon_size = 34 if compact else 42\r\n        icon.setFixedSize(icon_size, icon_size)\r\n        icon.setAlignment(Qt.AlignCenter)\r\n        icon_file = str((weather or {}).get(\"icon_file\") or \"sheet_partly_cloudy.png\")\r\n        icon_path = ASSET_DIR / \"icons\" / Path(icon_file).name\r\n        pixmap = QPixmap(str(icon_path))\r\n        if not pixmap.isNull():\r\n            icon.setPixmap(pixmap.scaled(icon_size, icon_size, Qt.KeepAspectRatio, Qt.SmoothTransformation))\r\n        else:\r\n            icon.setText(\"WX\")\r\n        layout.addWidget(icon)\r\n\r\n        copy = QVBoxLayout()\r\n        copy.setContentsMargins(0, 0, 0, 0)\r\n        copy.setSpacing(2)\r\n        layout.addLayout(copy)\r\n        if not weather:\r\n            title = QLabel(\"Forecast unavailable\")\r\n            title.setObjectName(\"WeatherTitle\")\r\n            copy.addWidget(title)\r\n            return\r\n        condition = str(weather.get(\"label\") or \"Forecast\")\r\n        if weather.get(\"reused\"):\r\n            condition += \" (cached)\"\r\n        high = weather.get(\"tmax\", \"--\")\r\n        low = weather.get(\"tmin\", \"--\")\r\n        title = QLabel(f\"{condition}   {low}-{high} C\")\r\n        if weather.get(\"fetched_at\"):\r\n            title.setToolTip(f\"Forecast fetched {cache_age_label(weather['fetched_at'])}\\n{weather['fetched_at']}\")\r\n        title.setObjectName(\"WeatherTitle\")\r\n        copy.addWidget(title)\r\n        if not compact:\r\n            rain = weather.get(\"rain_chance\", \"--\")\r\n            wind = weather.get(\"wind\", \"--\")\r\n            detail = QLabel(f\"Rain {rain}%   |   Wind {wind} km/h\")\r\n            detail.setObjectName(\"WeatherDetail\")\r\n            copy.addWidget(detail)"
+    },
+    "7355a6239bf8e61ebb8c5702a79c91a5ca46fe602dd5bc3f2844ed2b37bc01ac": {
+      "function": "_fetch_weather_forecast",
+      "source": "def _fetch_weather_forecast(\r\n    query: str, *, retry_budget: WeatherRetryBudget | None = None,\r\n) -> dict[str, dict]:\r\n    \"\"\"Fetch every forecast day once for one location.\r\n\r\n    Empty mappings are cached too, so a provider outage or an out-of-horizon\r\n    date cannot expand into hundreds of retries during one cache run.\r\n    \"\"\"\r\n    with WEATHER_CACHE_LOCK:\r\n        if query in WEATHER_CACHE:\r\n            return WEATHER_CACHE[query]\r\n        pending = WEATHER_INFLIGHT.get(query)\r\n        if pending is None:\r\n            pending = threading.Event()\r\n            WEATHER_INFLIGHT[query] = pending\r\n            owns_request = True\r\n        else:\r\n            owns_request = False\r\n\r\n    if not owns_request:\r\n        pending.wait()\r\n        with WEATHER_CACHE_LOCK:\r\n            return WEATHER_CACHE.get(query, {})\r\n\r\n    forecast: dict[str, dict] = {}\r\n    try:\r\n        coords = geocode_location(query)\r\n        if coords:\r\n            lat, lon = coords\r\n            params = {\r\n                \"latitude\": lat,\r\n                \"longitude\": lon,\r\n                \"daily\": \"weather_code,temperature_2m_max,temperature_2m_min,precipitation_probability_max,precipitation_sum,wind_speed_10m_max\",\r\n                \"timezone\": \"auto\",\r\n                \"forecast_days\": 16,\r\n            }\r\n            url = \"https://api.open-meteo.com/v1/forecast?\" + urllib.parse.urlencode(params)\r\n            daily = _fetch_weather_json(url, retry_budget).get(\"daily\", {})\r\n            fetched_at = datetime.now(timezone.utc).isoformat(timespec=\"seconds\")\r\n            days = daily.get(\"time\")\r\n            if not isinstance(days, list):\r\n                raise ValueError(\"Missing forecast dates\")\r\n            skipped = 0\r\n            for index, forecast_date in enumerate(days):\r\n                try:\r\n                    valid_date = (isinstance(forecast_date, str)\r\n                                  and date.fromisoformat(forecast_date).isoformat() == forecast_date)\r\n                except ValueError:\r\n                    valid_date = False\r\n                code = _weather_daily_value(daily, \"weather_code\", index)\r\n                tmax = _weather_daily_value(daily, \"temperature_2m_max\", index)\r\n                tmin = _weather_daily_value(daily, \"temperature_2m_min\", index)\r\n                rain_chance = _weather_daily_value(daily, \"precipitation_probability_max\", index)\r\n                rain_mm = _weather_daily_value(daily, \"precipitation_sum\", index)\r\n                wind = _weather_daily_value(daily, \"wind_speed_10m_max\", index)\r\n                # Consumers require a complete day. Omit it before deriving a\r\n                # condition or rounding; lookup then returns None (JSON null).\r\n                # Continue so one incomplete day cannot hide later good days.\r\n                values = (code, tmax, tmin, rain_chance, rain_mm, wind)\r\n                if (not valid_date or any(value is None for value in values)\r\n                        or code not in WEATHER_CODE_MAP or not 0 <= rain_chance <= 100\r\n                        or rain_mm < 0 or wind < 0):\r\n                    skipped += 1\r\n                    continue\r\n                code = int(code)\r\n                icon, label = WEATHER_CODE_MAP[code]\r\n                forecast[forecast_date] = {\r\n                    **({\"fetched_at\": fetched_at, \"reused\": False} if retry_budget is not None else {}),\r\n                    \"icon\": icon,\r\n                    \"icon_file\": weather_icon_filename_for_code(code),\r\n                    \"label\": label,\r\n                    \"tmax\": round(tmax),\r\n                    \"tmin\": round(tmin),\r\n                    \"rain_chance\": round(rain_chance),\r\n                    \"rain_mm\": round(rain_mm, 1),\r\n                    \"rain_amount_label\": rain_amount_label(rain_mm),\r\n                    \"wind\": round(wind),\r\n                }\r\n            if skipped:\r\n                logging.warning(\"Weather forecast omitted %d incomplete/invalid days for %s\", skipped, query)\r\n    except Exception as exc:\r\n        logging.warning(\"Weather forecast unavailable for %s: %s\", query, exc)\r\n    finally:\r\n        with WEATHER_CACHE_LOCK:\r\n            WEATHER_CACHE[query] = forecast\r\n            WEATHER_INFLIGHT.pop(query, None)\r\n            pending.set()\r\n    return forecast"
+    }
+  },
+  "read_parse_errors": [],
+  "coverage": {
+    "PR4": "Shared preparation typed-timeout retry cap/budget; desktop single-attempt behavior unchanged.",
+    "PR6": "Bounded1h prior forecast reuse/cooldown, originalfetched_at metadata and Qt cached/expired wording; no selected-date horizon reason.",
+    "PR8": "Incomplete daily fields omitted instead of false zero. Missing date becomesNone, preserves existing unavailable display; genuine zeros valid.",
+    "existing_tests": "Cache pipeline checks one forecast serving two dates and None for absent date; weatherUItests onPR6/8 covercachedage/expiry and incomplete/zero data. These are not proof of last-in-range/beyond-range/in-range-missing/Perth-rollover wording distinctions.",
+    "PR6_existing_midnight_test": "test_recent_forecast_survives_midnight_without_resetting_fetch_time checks preserved source age across midnight in weather state; this does not establish a selected-date horizon label in the desktop."
+  },
+  "source_only_findings": [
+    "PR34 requestsforecast_days16 and selectsmap.get(date_str); missingdates/noquery/exceptions returnNone.",
+    "PR34 WeatherBadge constructor receivesweather andcompact, no selecteddate or absence reason. Missingweather getsgenericForecast unavailable.",
+    "PR6/8 add cached-source age/expiry handling, but their missingweather branch remainsgenericForecast unavailable; no horizon-specific label found in selectedheads.",
+    "A16dayrequest is a requested horizon, not proof every in-range date or field is present. Never infer beyond-range fromNullalone."
+  ],
+  "decision_limit": "No new runtime defect or user-visiblefix inferred. Parent-controlled safe fixtures must distinguish date horizon, returnedcoverage, missingdata andPerth rollover before choosing work."
+}

@@ -1,0 +1,117 @@
+{
+  "case": "local_dict",
+  "checks": [
+    {
+      "name": "Startup schedules exactly one actual shared-cache request",
+      "passed": true,
+      "actual": [
+        "https://raw.githubusercontent.com/Jarryd22/golfhub-perth/cache/public/cache/2026-11-30/18.json"
+      ]
+    },
+    {
+      "name": "Usable expected row displayed after completion",
+      "passed": true,
+      "actual": [
+        {
+          "time": "9:00 am",
+          "minutes": 540,
+          "spots": 4,
+          "source_url": "https://example.invalid/row"
+        }
+      ]
+    },
+    {
+      "name": "Expected data source shown",
+      "passed": true,
+      "actual": "SHARED CACHE / LESS THAN A MINUTE AGO"
+    },
+    {
+      "name": "Healthy downloaded snapshot becomes valid saved cache",
+      "passed": true,
+      "actual": null
+    },
+    {
+      "name": "Workers release normal ownership",
+      "passed": true,
+      "actual": null
+    },
+    {
+      "name": "No external/booking boundary invoked",
+      "passed": true,
+      "actual": []
+    },
+    {
+      "name": "Qt callbacks remain exception-free through shutdown",
+      "passed": true,
+      "actual": []
+    }
+  ],
+  "callback_errors": [],
+  "execution_errors": [],
+  "shared_requests": [
+    "https://raw.githubusercontent.com/Jarryd22/golfhub-perth/cache/public/cache/2026-11-30/18.json"
+  ],
+  "blocked_calls": [],
+  "completed": true,
+  "source_sha256": {
+    "app/shared_cache.py": "550cf1022e2d298a6121d4e37568b00ba0aa87ffb00c2f770ad30ec661f74eb2",
+    "app/qt_golfhub_app.py": "bbf50a775cfbfbe8e126fac8b0fd958545d7455567fc76d72e9aac5ff0cc7403"
+  },
+  "state": {
+    "header": "SHARED CACHE / LESS THAN A MINUTE AGO",
+    "status": "1 matching tee time across 1 course",
+    "labels": [
+      "1 matching time",
+      "1 availability feeds",
+      "0 official course links",
+      "Shared cache - updated less than a minute ago",
+      "Araluen",
+      "1 matching tee time - 18 holes",
+      "",
+      "Forecast unavailable",
+      "9:00 am",
+      "4 spots"
+    ],
+    "last_results": [
+      {
+        "site_name": "Araluen",
+        "url": "https://example.invalid/booking",
+        "hole_label": "18 holes",
+        "weather": null,
+        "error": null,
+        "decorated_rows": [
+          {
+            "time": "9:00 am",
+            "minutes": 540,
+            "spots": 4,
+            "source_url": "https://example.invalid/row"
+          }
+        ]
+      }
+    ],
+    "saved_after": {
+      "schema": 1,
+      "generated_at": "2026-11-29T00:22:29+00:00",
+      "date": "2026-11-30",
+      "holes": "18",
+      "results": [
+        {
+          "site_name": "Araluen",
+          "url": "https://example.invalid/booking",
+          "hole_label": "18 holes",
+          "weather": null,
+          "error": null,
+          "decorated_rows": [
+            {
+              "time": "9:00 am",
+              "minutes": 540,
+              "spots": 4,
+              "source_url": "https://example.invalid/row"
+            }
+          ]
+        }
+      ]
+    }
+  },
+  "main_exit_code": 0
+}

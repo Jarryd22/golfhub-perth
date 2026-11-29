@@ -1,0 +1,36 @@
+{
+  "date_perth": "2026-11-29",
+  "reviewed_root": "/workspace/golfhub-20261128",
+  "local_qa_head": "35b35d797c24d37174f272870209f4efbbdd5eac",
+  "runtime_head": "0966d186d70a70313697293174010ebb58eff789",
+  "recommendation": "Prioritize controlled reproduction then reuse only existing string identity guard; preserve row/expiry/schema contracts",
+  "tests_run": 0,
+  "remote_actions": 0,
+  "application_test_edits": 0,
+  "reproduction_status": "Parent-owned; not executed by this reviewer",
+  "files": {
+    "app/shared_cache.py": "ca42e9054d611e8368556328266479b320baf96217c8a69d5997a198a448885d",
+    "app/qt_golfhub_app.py": "bbf50a775cfbfbe8e126fac8b0fd958545d7455567fc76d72e9aac5ff0cc7403",
+    "tests/test_cache_snapshot_shape.py": "3ec2aa79edccfa7cb58f9576a994d81166ed24b4f83136b15aa8e570c86d3cd2",
+    "tests/test_startup_cache.py": "80c7676bb983b558adcbc092c8edea7530e3b4be9862c68403d33a6b692e63cc",
+    "docs/IMPROVEMENT_BACKLOG.md": "6599d5187c8b949cd1ffa52cdce0991c4d6bf649470fdc645e4247c8a5d640fc",
+    "docs/qa/2026-11-27-subset-freshness/REPORT.md": "e076463ca25a3146be92a81084d734e68d15f979db1bc205b5b6a459aaa06fba",
+    "docs/qa/2026-11-28-bundle-parity/REPORT.md": "46890cf26ac4da6ce953d2242c0a1ff3d8d6e921c19f6a8939b1d11d9107341a",
+    "docs/qa/2026-11-28-bundle-parity/contract-tests/run-contract.py": "02bf93bf0f8f0f89a1c78a0c4ca39aeaf027c06319c8c853c3e67eb4f0691515",
+    "docs/qa/2026-11-28-bundle-parity/contract-tests/attempt1/summary.json": "d93ad2ec415017bc147bb0a2a1c9e5c028e07f3a9e2c5f98803926fcb608a2f4"
+  },
+  "report_sha256": "e0784425ee98f7e3e53f7347275cf1f334482b9f264eb28fe205e1627d887573",
+  "lookup_errors": [
+    {
+      "action": "rg named test files",
+      "targets": [
+        "tests/test_retained_context.py",
+        "tests/test_live_recovery.py"
+      ],
+      "outcome": "ENOENT exit2; actual names identified by rg --files",
+      "denial": false
+    }
+  ],
+  "denied_actions": [],
+  "preserved_schema_member_sha256": "8daa2ec70e1187936a14f2712c1eb72cad28d0562c10ebca978d1cddbc56ae10"
+}

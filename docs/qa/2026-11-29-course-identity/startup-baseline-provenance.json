@@ -1,0 +1,10 @@
+{
+  "code_head": "0966d186d70a70313697293174010ebb58eff789",
+  "command": "QT_QPA_PLATFORM=offscreen /workspace/golfhub-perth/.venv/bin/python -m unittest discover -s tests -p test_startup_cache.py -v",
+  "cwd": "/workspace/golfhub-20261129",
+  "source_sha256": {
+    "app/shared_cache.py": "ca42e9054d611e8368556328266479b320baf96217c8a69d5997a198a448885d",
+    "app/qt_golfhub_app.py": "bbf50a775cfbfbe8e126fac8b0fd958545d7455567fc76d72e9aac5ff0cc7403",
+    "tests/test_startup_cache.py": "b509038bc5d39f518b053cd96a23dafe0dc61d233d9b5fd988f7e2b2f6897289"
+  }
+}

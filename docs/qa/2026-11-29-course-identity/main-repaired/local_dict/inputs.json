@@ -1,0 +1,53 @@
+{
+  "saved": {
+    "schema": 1,
+    "generated_at": "2026-11-28T22:22:29.240804+00:00",
+    "date": "2026-11-30",
+    "holes": "18",
+    "results": [
+      {
+        "site_name": "Araluen",
+        "url": "https://example.invalid/booking",
+        "hole_label": "18 holes",
+        "weather": null,
+        "error": null,
+        "decorated_rows": [
+          {
+            "time": "8:00 am",
+            "minutes": 480,
+            "spots": 4,
+            "source_url": "https://example.invalid/row"
+          }
+        ]
+      },
+      {
+        "site_name": {},
+        "decorated_rows": [],
+        "error": null
+      }
+    ]
+  },
+  "shared": {
+    "schema": 1,
+    "generated_at": "2026-11-29T00:22:29+00:00",
+    "date": "2026-11-30",
+    "holes": "18",
+    "results": [
+      {
+        "site_name": "Araluen",
+        "url": "https://example.invalid/booking",
+        "hole_label": "18 holes",
+        "weather": null,
+        "error": null,
+        "decorated_rows": [
+          {
+            "time": "9:00 am",
+            "minutes": 540,
+            "spots": 4,
+            "source_url": "https://example.invalid/row"
+          }
+        ]
+      }
+    ]
+  }
+}

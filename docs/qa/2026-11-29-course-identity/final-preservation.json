@@ -1,0 +1,833 @@
+{
+  "schema_version": 1,
+  "recorded_at_utc": "2026-11-29T00:28:05.529790+00:00",
+  "scope": "Read-only final preservation, aggregate-record reconciliation, current source/test hashes and workflow-byte verification. No tests, app execution, remotes or worktree edits.",
+  "original_checkout": {
+    "path": "/workspace/golfhub-perth",
+    "baseline_evidence": "/workspace/golfhub-20261127/docs/qa/2026-11-27-subset-freshness/original-checkout.json",
+    "baseline_evidence_sha256": "d78d15a98c38bca1475c3f6dfd9f2b9c9592a5021ceadcde0bf0fef10b36e199",
+    "expected_head": "55579cb135f360b114f7705516d3b21bbd8e1632",
+    "actual_head": "55579cb135f360b114f7705516d3b21bbd8e1632",
+    "head_matches": true,
+    "baseline_status": " M .github/workflows/test-desktop.yml\n M app/qt_golfhub_app.py\n?? docs/qa/2026-10-22-cache-availability/after/empty.png\n?? docs/qa/2026-10-22-cache-availability/after/matches.png\n?? docs/qa/2026-10-22-cache-availability/after/probe.json\n?? docs/qa/2026-10-22-cache-availability/after/probe.log\n?? docs/qa/2026-10-22-cache-availability/before/empty.png\n?? docs/qa/2026-10-22-cache-availability/before/matches.png\n?? docs/qa/2026-10-22-cache-availability/before/probe.json\n?? docs/qa/2026-10-22-cache-availability/context-audit.json\n?? docs/qa/2026-10-22-cache-availability/manifests.json\n?? docs/qa/2026-10-22-cache-availability/probe.py\n?? docs/qa/2026-10-22-cache-availability/run-focused.py\n?? tests/test_multiday_cache_states.py\n",
+    "actual_status": " M .github/workflows/test-desktop.yml\n M app/qt_golfhub_app.py\n?? docs/qa/2026-10-22-cache-availability/after/empty.png\n?? docs/qa/2026-10-22-cache-availability/after/matches.png\n?? docs/qa/2026-10-22-cache-availability/after/probe.json\n?? docs/qa/2026-10-22-cache-availability/after/probe.log\n?? docs/qa/2026-10-22-cache-availability/before/empty.png\n?? docs/qa/2026-10-22-cache-availability/before/matches.png\n?? docs/qa/2026-10-22-cache-availability/before/probe.json\n?? docs/qa/2026-10-22-cache-availability/context-audit.json\n?? docs/qa/2026-10-22-cache-availability/manifests.json\n?? docs/qa/2026-10-22-cache-availability/probe.py\n?? docs/qa/2026-10-22-cache-availability/run-focused.py\n?? tests/test_multiday_cache_states.py\n",
+    "status_matches": true,
+    "files": [
+      {
+        "path": ".github/workflows/test-desktop.yml",
+        "expected_sha256": "f6e99f56bf29d86bce68109001e70636472eeb84382da2b646e5a6eb61250fc5",
+        "actual_sha256": "f6e99f56bf29d86bce68109001e70636472eeb84382da2b646e5a6eb61250fc5",
+        "matches": true
+      },
+      {
+        "path": "app/qt_golfhub_app.py",
+        "expected_sha256": "66ea8e273a7071d469fa2b88d15ff1c8b07627339f79ef362fc79aaab10aeba4",
+        "actual_sha256": "66ea8e273a7071d469fa2b88d15ff1c8b07627339f79ef362fc79aaab10aeba4",
+        "matches": true
+      },
+      {
+        "path": "docs/qa/2026-10-22-cache-availability/after/empty.png",
+        "expected_sha256": "06c2ce787f63c0acec10b4b5766e17b85204d07d99c71925e37bf579b23a8c95",
+        "actual_sha256": "06c2ce787f63c0acec10b4b5766e17b85204d07d99c71925e37bf579b23a8c95",
+        "matches": true
+      },
+      {
+        "path": "docs/qa/2026-10-22-cache-availability/after/matches.png",
+        "expected_sha256": "d173ae4d82b1e3869652e3fee5805552fa74b02cbd1e451acbecd3ac7ceca232",
+        "actual_sha256": "d173ae4d82b1e3869652e3fee5805552fa74b02cbd1e451acbecd3ac7ceca232",
+        "matches": true
+      },
+      {
+        "path": "docs/qa/2026-10-22-cache-availability/after/probe.json",
+        "expected_sha256": "07a5b5dba86bb49ad399cadbabff0ffdbc2bfc5156e01796e48b5bf880c76590",
+        "actual_sha256": "07a5b5dba86bb49ad399cadbabff0ffdbc2bfc5156e01796e48b5bf880c76590",
+        "matches": true
+      },
+      {
+        "path": "docs/qa/2026-10-22-cache-availability/after/probe.log",
+        "expected_sha256": "535c772a559db0983bc9e0dcdc10d988454036fc77b4b9bd7ae73d1a367f475c",
+        "actual_sha256": "535c772a559db0983bc9e0dcdc10d988454036fc77b4b9bd7ae73d1a367f475c",
+        "matches": true
+      },
+      {
+        "path": "docs/qa/2026-10-22-cache-availability/before/empty.png",
+        "expected_sha256": "339c55e1a3593970b6e26b4ebfce2392db72927e060c476e5eb2dc0d03bb85f4",
+        "actual_sha256": "339c55e1a3593970b6e26b4ebfce2392db72927e060c476e5eb2dc0d03bb85f4",
+        "matches": true
+      },
+      {
+        "path": "docs/qa/2026-10-22-cache-availability/before/matches.png",
+        "expected_sha256": "3f689f3fce27c9347f8627c2a7b90b997b9e7501e55d9155da1daf78fb4ff8de",
+        "actual_sha256": "3f689f3fce27c9347f8627c2a7b90b997b9e7501e55d9155da1daf78fb4ff8de",
+        "matches": true
+      },
+      {
+        "path": "docs/qa/2026-10-22-cache-availability/before/probe.json",
+        "expected_sha256": "e15967519c7f2add2a9c8d8f319b9afb0a0e56c621457c088f6eabb969486d55",
+        "actual_sha256": "e15967519c7f2add2a9c8d8f319b9afb0a0e56c621457c088f6eabb969486d55",
+        "matches": true
+      },
+      {
+        "path": "docs/qa/2026-10-22-cache-availability/context-audit.json",
+        "expected_sha256": "4495344c626bacce8336e5d7224e23d2cd8aa619d47cc85e10f1a82f0ee13be8",
+        "actual_sha256": "4495344c626bacce8336e5d7224e23d2cd8aa619d47cc85e10f1a82f0ee13be8",
+        "matches": true
+      },
+      {
+        "path": "docs/qa/2026-10-22-cache-availability/manifests.json",
+        "expected_sha256": "c8ed02449298f2c0e41b7960ee214f91a289c73cd3f39c2dcd27db56b12b3b3e",
+        "actual_sha256": "c8ed02449298f2c0e41b7960ee214f91a289c73cd3f39c2dcd27db56b12b3b3e",
+        "matches": true
+      },
+      {
+        "path": "docs/qa/2026-10-22-cache-availability/probe.py",
+        "expected_sha256": "6b477710ff758333c3266def658b3fb80b2ae4ad4dbdedef75d1067c8186d77a",
+        "actual_sha256": "6b477710ff758333c3266def658b3fb80b2ae4ad4dbdedef75d1067c8186d77a",
+        "matches": true
+      },
+      {
+        "path": "docs/qa/2026-10-22-cache-availability/run-focused.py",
+        "expected_sha256": "ecf978a44619dbd5062ab1fb7e0cf1bf03c3cfb29b62981656fb115e21eb5cee",
+        "actual_sha256": "ecf978a44619dbd5062ab1fb7e0cf1bf03c3cfb29b62981656fb115e21eb5cee",
+        "matches": true
+      },
+      {
+        "path": "tests/test_multiday_cache_states.py",
+        "expected_sha256": "85be195451c0463b71a3805d11c22741e37c6ec64b820d0137cedfe184f668c7",
+        "actual_sha256": "85be195451c0463b71a3805d11c22741e37c6ec64b820d0137cedfe184f668c7",
+        "matches": true
+      }
+    ],
+    "all14recorded_file_hashes_match": true
+  },
+  "preserved_local_QA_worktrees": [
+    {
+      "path": "/workspace/golfhub-20261127",
+      "expected_head": "934ef94cd422616d12800be79e3539598b9404de",
+      "actual_head": "934ef94cd422616d12800be79e3539598b9404de",
+      "head_matches": true,
+      "status_porcelain": "",
+      "clean": true
+    },
+    {
+      "path": "/workspace/golfhub-20261128",
+      "expected_head": "35b35d797c24d37174f272870209f4efbbdd5eac",
+      "actual_head": "35b35d797c24d37174f272870209f4efbbdd5eac",
+      "head_matches": true,
+      "status_porcelain": "",
+      "clean": true
+    }
+  ],
+  "candidate_worktree": {
+    "root": "/workspace/golfhub-20261129",
+    "head": "0966d186d70a70313697293174010ebb58eff789",
+    "branch": "fix/desktop-cache-course-identity-20261129",
+    "status_at_inspection": " M app/shared_cache.py\n M tests/test_startup_cache.py\n?? tests/test_cache_course_identity.py\n",
+    "expected_base": "0966d186d70a70313697293174010ebb58eff789",
+    "source_hashes": {
+      "source_sha256": {
+        "path": "app/qt_golfhub_app.py",
+        "recorded_sha256": "bbf50a775cfbfbe8e126fac8b0fd958545d7455567fc76d72e9aac5ff0cc7403",
+        "current_sha256": "bbf50a775cfbfbe8e126fac8b0fd958545d7455567fc76d72e9aac5ff0cc7403",
+        "matches": true
+      },
+      "cache_source_sha256": {
+        "path": "app/shared_cache.py",
+        "recorded_sha256": "550cf1022e2d298a6121d4e37568b00ba0aa87ffb00c2f770ad30ec661f74eb2",
+        "current_sha256": "550cf1022e2d298a6121d4e37568b00ba0aa87ffb00c2f770ad30ec661f74eb2",
+        "matches": true
+      },
+      "ui_source_sha256": {
+        "path": "app/qt_golfhub_app.py",
+        "recorded_sha256": "bbf50a775cfbfbe8e126fac8b0fd958545d7455567fc76d72e9aac5ff0cc7403",
+        "current_sha256": "bbf50a775cfbfbe8e126fac8b0fd958545d7455567fc76d72e9aac5ff0cc7403",
+        "matches": true
+      },
+      "core_source_sha256": {
+        "path": "app/golfhub_core.py",
+        "recorded_sha256": "9cf1a68e591357a5493f69e9df5ad7699c39b361e051531b4fda95a6d6c4ee41",
+        "current_sha256": "9cf1a68e591357a5493f69e9df5ad7699c39b361e051531b4fda95a6d6c4ee41",
+        "matches": true
+      },
+      "shard_source_sha256": {
+        "path": "scripts/refresh_cache_shard.py",
+        "recorded_sha256": "1283da3245eb5053989646cbcd4c1322561d6d8d9837449f96762404c3ce83f9",
+        "current_sha256": "1283da3245eb5053989646cbcd4c1322561d6d8d9837449f96762404c3ce83f9",
+        "matches": true
+      }
+    },
+    "all_recorded_source_hashes_match": true,
+    "test_hashes": {
+      "test_booking_assist.py": {
+        "recorded_sha256": "5181f9f04083a32d73f49e1e7e553f73e54958bcbe3895c12b99283959294b62",
+        "current_sha256": "5181f9f04083a32d73f49e1e7e553f73e54958bcbe3895c12b99283959294b62",
+        "matches": true
+      },
+      "test_booking_assist_guards.py": {
+        "recorded_sha256": "24e167dc04747fc0a891cf44d5e9234141591c811bb40384328fd4115cba048b",
+        "current_sha256": "24e167dc04747fc0a891cf44d5e9234141591c811bb40384328fd4115cba048b",
+        "matches": true
+      },
+      "test_booking_assist_optin.py": {
+        "recorded_sha256": "567cb2b848e0fb84468a7ff4f9a0bd0452db7b72e9860aa0b5851333e6f5e8da",
+        "current_sha256": "567cb2b848e0fb84468a7ff4f9a0bd0452db7b72e9860aa0b5851333e6f5e8da",
+        "matches": true
+      },
+      "test_booking_context.py": {
+        "recorded_sha256": "e0aa2858de8a0e5ab940d9003f78c8e23e4c3816cc6df71ab83f3a5ef63f7e2c",
+        "current_sha256": "e0aa2858de8a0e5ab940d9003f78c8e23e4c3816cc6df71ab83f3a5ef63f7e2c",
+        "matches": true
+      },
+      "test_booking_ui_integration.py": {
+        "recorded_sha256": "befae58a33f3630aa1e5f1bbf06a6f3a8fd8eaa41c4f0ca27eccf7b1664e6262",
+        "current_sha256": "befae58a33f3630aa1e5f1bbf06a6f3a8fd8eaa41c4f0ca27eccf7b1664e6262",
+        "matches": true
+      },
+      "test_cache_alerts_runtime_integrity.py": {
+        "recorded_sha256": "3ea544526a45cbc172514db8e970b3ee0811b0eee0610237ee19263f50d15946",
+        "current_sha256": "3ea544526a45cbc172514db8e970b3ee0811b0eee0610237ee19263f50d15946",
+        "matches": true
+      },
+      "test_cache_course_identity.py": {
+        "recorded_sha256": "e31dc62bda83a03b209574363b23e8e49b2fd3838533148896192ba72c2b60ce",
+        "current_sha256": "e31dc62bda83a03b209574363b23e8e49b2fd3838533148896192ba72c2b60ce",
+        "matches": true
+      },
+      "test_cache_pipeline.py": {
+        "recorded_sha256": "a290c793876c63693d2895e6c6d1a951a11e4725eb1e97c73ab7d122c52cea5c",
+        "current_sha256": "a290c793876c63693d2895e6c6d1a951a11e4725eb1e97c73ab7d122c52cea5c",
+        "matches": true
+      },
+      "test_cache_provider_exceptions.py": {
+        "recorded_sha256": "06bcb967ef7e465c31ab9f1208db054f2fef739de4cee8bd48c95c8064204f21",
+        "current_sha256": "06bcb967ef7e465c31ab9f1208db054f2fef739de4cee8bd48c95c8064204f21",
+        "matches": true
+      },
+      "test_cache_refresh_status.py": {
+        "recorded_sha256": "ad074682f9a3e0ab5c366632d48b81a64f0ca757279d8ab645dc0c7d1477b068",
+        "current_sha256": "ad074682f9a3e0ab5c366632d48b81a64f0ca757279d8ab645dc0c7d1477b068",
+        "matches": true
+      },
+      "test_cache_snapshot_shape.py": {
+        "recorded_sha256": "3ec2aa79edccfa7cb58f9576a994d81166ed24b4f83136b15aa8e570c86d3cd2",
+        "current_sha256": "3ec2aa79edccfa7cb58f9576a994d81166ed24b4f83136b15aa8e570c86d3cd2",
+        "matches": true
+      },
+      "test_cache_transient_retry.py": {
+        "recorded_sha256": "0173fe04d1fc5af15731ee1fffdef35f72e860a3f5ccac0d1d44c8f78e1d9ecf",
+        "current_sha256": "0173fe04d1fc5af15731ee1fffdef35f72e860a3f5ccac0d1d44c8f78e1d9ecf",
+        "matches": true
+      },
+      "test_cache_weather_budget.py": {
+        "recorded_sha256": "b4d0f0a63061693b05dc45f03edfcf29776b7de9b291f5eef61c03574b31be14",
+        "current_sha256": "b4d0f0a63061693b05dc45f03edfcf29776b7de9b291f5eef61c03574b31be14",
+        "matches": true
+      },
+      "test_calendar_keyboard.py": {
+        "recorded_sha256": "ecb2557bcc65e3207d26f30482c9ba2e3d4ecccb78bc8241ea7b8d76fb9be229",
+        "current_sha256": "ecb2557bcc65e3207d26f30482c9ba2e3d4ecccb78bc8241ea7b8d76fb9be229",
+        "matches": true
+      },
+      "test_calendar_mouse.py": {
+        "recorded_sha256": "e046b5511d05345be8dc197c7867b7872b9fd107b7570cc5f2569b5327b54530",
+        "current_sha256": "e046b5511d05345be8dc197c7867b7872b9fd107b7570cc5f2569b5327b54530",
+        "matches": true
+      },
+      "test_collier_behavior.py": {
+        "recorded_sha256": "b13b97520afeb1a597d01650a4f1ad2bc72a3bb389c177f5993ea8210f69763f",
+        "current_sha256": "b13b97520afeb1a597d01650a4f1ad2bc72a3bb389c177f5993ea8210f69763f",
+        "matches": true
+      },
+      "test_course_controls.py": {
+        "recorded_sha256": "6198a2434f3121d26b89e2ba0dd30177f2834504f940826460316a4cb4bbd6de",
+        "current_sha256": "6198a2434f3121d26b89e2ba0dd30177f2834504f940826460316a4cb4bbd6de",
+        "matches": true
+      },
+      "test_empty_result_links.py": {
+        "recorded_sha256": "ee804b56a7fe4dd2e193b54652bd90455bd4b0858d735f2bb547b60b85d3463b",
+        "current_sha256": "ee804b56a7fe4dd2e193b54652bd90455bd4b0858d735f2bb547b60b85d3463b",
+        "matches": true
+      },
+      "test_live_button_state.py": {
+        "recorded_sha256": "2192ab164afc11a0d4747a1e35e835821edb7c9ad85c0a58d975cc31d780689b",
+        "current_sha256": "2192ab164afc11a0d4747a1e35e835821edb7c9ad85c0a58d975cc31d780689b",
+        "matches": true
+      },
+      "test_live_recovery_states.py": {
+        "recorded_sha256": "66bafc8d3d54cf0e93d2c34a01a783918eb7b2c9099670213cb9ca78151cc3a0",
+        "current_sha256": "66bafc8d3d54cf0e93d2c34a01a783918eb7b2c9099670213cb9ca78151cc3a0",
+        "matches": true
+      },
+      "test_midnight_rollover.py": {
+        "recorded_sha256": "4c783f5aebdd05ae60111a5d7572fed086d4894624f630d982cd58c14a07c73f",
+        "current_sha256": "4c783f5aebdd05ae60111a5d7572fed086d4894624f630d982cd58c14a07c73f",
+        "matches": true
+      },
+      "test_multiday_cache_states.py": {
+        "recorded_sha256": "85be195451c0463b71a3805d11c22741e37c6ec64b820d0137cedfe184f668c7",
+        "current_sha256": "85be195451c0463b71a3805d11c22741e37c6ec64b820d0137cedfe184f668c7",
+        "matches": true
+      },
+      "test_multiday_ui.py": {
+        "recorded_sha256": "a96fb70c52423e64ac89bf76076fc729f7b980c17f0eefa17f0cfea2b760289c",
+        "current_sha256": "a96fb70c52423e64ac89bf76076fc729f7b980c17f0eefa17f0cfea2b760289c",
+        "matches": true
+      },
+      "test_offline_course_links.py": {
+        "recorded_sha256": "abe56e19c09242cb2177ff20a41ef227e67914b44734a7179d89e130124f8f90",
+        "current_sha256": "abe56e19c09242cb2177ff20a41ef227e67914b44734a7179d89e130124f8f90",
+        "matches": true
+      },
+      "test_perth_dates.py": {
+        "recorded_sha256": "ef095d02e15b40a2d713f307bced0a06f160f7fc3856876ec9312221823c9c84",
+        "current_sha256": "ef095d02e15b40a2d713f307bced0a06f160f7fc3856876ec9312221823c9c84",
+        "matches": true
+      },
+      "test_provider_error_states.py": {
+        "recorded_sha256": "31bc15c3eed75ed3aec731652a7bea6383605d7aa1b71c4df9005d2f5a5cf03e",
+        "current_sha256": "31bc15c3eed75ed3aec731652a7bea6383605d7aa1b71c4df9005d2f5a5cf03e",
+        "matches": true
+      },
+      "test_provider_exceptions.py": {
+        "recorded_sha256": "38db58c7899a997440d836d58e83c29a0dcce013b3122b3fbabc5693ca5165e4",
+        "current_sha256": "38db58c7899a997440d836d58e83c29a0dcce013b3122b3fbabc5693ca5165e4",
+        "matches": true
+      },
+      "test_responsive_grid.py": {
+        "recorded_sha256": "97f91e4fe215c1e90c5c05578526ea7b4396aeb833091910e9ff5a2249ca965c",
+        "current_sha256": "97f91e4fe215c1e90c5c05578526ea7b4396aeb833091910e9ff5a2249ca965c",
+        "matches": true
+      },
+      "test_result_counts.py": {
+        "recorded_sha256": "76c8627c6bf4cc9854d96358a185ca0b54ec53b5d4484b9055d68d99c2ca2b24",
+        "current_sha256": "76c8627c6bf4cc9854d96358a185ca0b54ec53b5d4484b9055d68d99c2ca2b24",
+        "matches": true
+      },
+      "test_retained_search_context.py": {
+        "recorded_sha256": "088d129c4b9dc998304a3d125d687fee83a4b3f6b9212889e80a8e64c7e33143",
+        "current_sha256": "088d129c4b9dc998304a3d125d687fee83a4b3f6b9212889e80a8e64c7e33143",
+        "matches": true
+      },
+      "test_search_race.py": {
+        "recorded_sha256": "0e670430e4873fe90d384bb2fb7019dcd36539b1f713c8cad4b5cc242af414c1",
+        "current_sha256": "0e670430e4873fe90d384bb2fb7019dcd36539b1f713c8cad4b5cc242af414c1",
+        "matches": true
+      },
+      "test_startup_cache.py": {
+        "recorded_sha256": "b509038bc5d39f518b053cd96a23dafe0dc61d233d9b5fd988f7e2b2f6897289",
+        "current_sha256": "b509038bc5d39f518b053cd96a23dafe0dc61d233d9b5fd988f7e2b2f6897289",
+        "matches": true
+      },
+      "test_thread_lifecycle.py": {
+        "recorded_sha256": "6bc5e9c8c0d5c486173fab55be3c8429ee529637cfabf3cfd7da113586c2139d",
+        "current_sha256": "6bc5e9c8c0d5c486173fab55be3c8429ee529637cfabf3cfd7da113586c2139d",
+        "matches": true
+      },
+      "test_time_range_ui.py": {
+        "recorded_sha256": "6a0fedd8659f5328f56d267f031fa1a3bca9f9dbf7c47a352135d4ab1df28e3c",
+        "current_sha256": "6a0fedd8659f5328f56d267f031fa1a3bca9f9dbf7c47a352135d4ab1df28e3c",
+        "matches": true
+      },
+      "test_v5_ui_requirements.py": {
+        "recorded_sha256": "009768ad191b9239b5df6f496ebea346abb3aeba4e422d8abf41bde73a805149",
+        "current_sha256": "009768ad191b9239b5df6f496ebea346abb3aeba4e422d8abf41bde73a805149",
+        "matches": true
+      }
+    },
+    "recorded_test_file_count": 35,
+    "all_recorded_test_hashes_match": true
+  },
+  "aggregate": {
+    "path": "/workspace/scratch/golfhub-20261129-course-identity/final-aggregate/summary.json",
+    "sha256": "43747f84159f0a0bb984b24766d19577aba3ca4b82765310283d3259804f6037",
+    "recorded_at_utc": "2026-11-29T00:23:28.312253+00:00",
+    "recorded_starting_head": "0966d186d70a70313697293174010ebb58eff789",
+    "recorded_base_code_commit": "0966d186d70a70313697293174010ebb58eff789",
+    "recorded_git_status": " M app/shared_cache.py\n M tests/test_startup_cache.py\n?? tests/test_cache_course_identity.py\n",
+    "modules": [
+      {
+        "module": "test_responsive_grid.py",
+        "log": "test_responsive_grid.log",
+        "log_sha256": "4ae9d07564d8bb8a0a5026b94745a4712cca59d24c29a1184b233b5974d3ed16",
+        "recorded_exit_code": 0,
+        "summary_counts": {
+          "run": 8,
+          "failures": 0,
+          "errors": 0,
+          "skipped": 0
+        },
+        "qa_result_record_count": 1,
+        "qa_result_matches_summary": true
+      },
+      {
+        "module": "test_empty_result_links.py",
+        "log": "test_empty_result_links.log",
+        "log_sha256": "c8c758a6b06c2ead5b84707c517d40bf898f0f261338753a2a1b6909779b58b9",
+        "recorded_exit_code": 0,
+        "summary_counts": {
+          "run": 7,
+          "failures": 0,
+          "errors": 0,
+          "skipped": 0
+        },
+        "qa_result_record_count": 1,
+        "qa_result_matches_summary": true
+      },
+      {
+        "module": "test_live_button_state.py",
+        "log": "test_live_button_state.log",
+        "log_sha256": "1119fe477bcab657c5920e86f60bf597729851f39cb16fc9c16cd12fdccc9e85",
+        "recorded_exit_code": 0,
+        "summary_counts": {
+          "run": 22,
+          "failures": 0,
+          "errors": 0,
+          "skipped": 0
+        },
+        "qa_result_record_count": 1,
+        "qa_result_matches_summary": true
+      },
+      {
+        "module": "test_live_recovery_states.py",
+        "log": "test_live_recovery_states.log",
+        "log_sha256": "e82d177d59d23769a870b867edd9401e3723687d7556baac43672e01b3313acb",
+        "recorded_exit_code": 0,
+        "summary_counts": {
+          "run": 11,
+          "failures": 0,
+          "errors": 0,
+          "skipped": 0
+        },
+        "qa_result_record_count": 1,
+        "qa_result_matches_summary": true
+      },
+      {
+        "module": "test_offline_course_links.py",
+        "log": "test_offline_course_links.log",
+        "log_sha256": "9b1d3ad460e0e588819b281ef67e15747d8d244c952bc21dd72b84c5f660082a",
+        "recorded_exit_code": 0,
+        "summary_counts": {
+          "run": 10,
+          "failures": 0,
+          "errors": 0,
+          "skipped": 0
+        },
+        "qa_result_record_count": 1,
+        "qa_result_matches_summary": true
+      },
+      {
+        "module": "test_calendar_mouse.py",
+        "log": "test_calendar_mouse.log",
+        "log_sha256": "60555ce9a8b4432b6676ee729a83927f97245cf527400708dd090b3bb270176a",
+        "recorded_exit_code": 0,
+        "summary_counts": {
+          "run": 8,
+          "failures": 0,
+          "errors": 0,
+          "skipped": 0
+        },
+        "qa_result_record_count": 1,
+        "qa_result_matches_summary": true
+      },
+      {
+        "module": "test_provider_exceptions.py",
+        "log": "test_provider_exceptions.log",
+        "log_sha256": "82829cf1fde1c1db047ee77335fb31844a26ba12f7676b9f55725a92d7038ff2",
+        "recorded_exit_code": 0,
+        "summary_counts": {
+          "run": 9,
+          "failures": 0,
+          "errors": 0,
+          "skipped": 0
+        },
+        "qa_result_record_count": 1,
+        "qa_result_matches_summary": true
+      },
+      {
+        "module": "test_retained_search_context.py",
+        "log": "test_retained_search_context.log",
+        "log_sha256": "fb4bcf2a2c1f031a09cde07abc1db486ac3da2380b875828afafa00db6f35cbf",
+        "recorded_exit_code": 0,
+        "summary_counts": {
+          "run": 10,
+          "failures": 0,
+          "errors": 0,
+          "skipped": 0
+        },
+        "qa_result_record_count": 1,
+        "qa_result_matches_summary": true
+      },
+      {
+        "module": "test_startup_cache.py",
+        "log": "test_startup_cache.log",
+        "log_sha256": "e73df475cda86855b49f21a9bf300280e8142ac9c7d4ef017d4bf319171dcc8c",
+        "recorded_exit_code": 0,
+        "summary_counts": {
+          "run": 21,
+          "failures": 0,
+          "errors": 0,
+          "skipped": 0
+        },
+        "qa_result_record_count": 1,
+        "qa_result_matches_summary": true
+      },
+      {
+        "module": "test_provider_error_states.py",
+        "log": "test_provider_error_states.log",
+        "log_sha256": "51d33bb461242dbf30c639cadc01520a86d58595ea9d5a42626b80c3ae675d97",
+        "recorded_exit_code": 0,
+        "summary_counts": {
+          "run": 11,
+          "failures": 0,
+          "errors": 0,
+          "skipped": 0
+        },
+        "qa_result_record_count": 1,
+        "qa_result_matches_summary": true
+      },
+      {
+        "module": "test_result_counts.py",
+        "log": "test_result_counts.log",
+        "log_sha256": "fdc81ea4016910727aad2fa187f6cf26888b19cc04a1be7124b2928a397946da",
+        "recorded_exit_code": 0,
+        "summary_counts": {
+          "run": 8,
+          "failures": 0,
+          "errors": 0,
+          "skipped": 0
+        },
+        "qa_result_record_count": 1,
+        "qa_result_matches_summary": true
+      },
+      {
+        "module": "test_booking_assist.py",
+        "log": "test_booking_assist.log",
+        "log_sha256": "72a607bc2bc8f2d9333fdc0919861b1f664824819889fd6c8802f4cd6ac86b4a",
+        "recorded_exit_code": 0,
+        "summary_counts": {
+          "run": 12,
+          "failures": 0,
+          "errors": 0,
+          "skipped": 0
+        },
+        "qa_result_record_count": 1,
+        "qa_result_matches_summary": true
+      },
+      {
+        "module": "test_booking_assist_guards.py",
+        "log": "test_booking_assist_guards.log",
+        "log_sha256": "7cda398860ea19fa150e010162a9704c2d3752ff06c3d4ccb808ef0e873ccca3",
+        "recorded_exit_code": 0,
+        "summary_counts": {
+          "run": 3,
+          "failures": 0,
+          "errors": 0,
+          "skipped": 0
+        },
+        "qa_result_record_count": 1,
+        "qa_result_matches_summary": true
+      },
+      {
+        "module": "test_booking_assist_optin.py",
+        "log": "test_booking_assist_optin.log",
+        "log_sha256": "d595761a84163d7229b01da94f66c3a27313d5f79118368afdcaf1c95b9290c4",
+        "recorded_exit_code": 0,
+        "summary_counts": {
+          "run": 7,
+          "failures": 0,
+          "errors": 0,
+          "skipped": 0
+        },
+        "qa_result_record_count": 1,
+        "qa_result_matches_summary": true
+      },
+      {
+        "module": "test_booking_ui_integration.py",
+        "log": "test_booking_ui_integration.log",
+        "log_sha256": "6105adaf7173d4df66a9b85294e7021fdd34adbe0fe0f450ea5a2d5c490ad3ea",
+        "recorded_exit_code": 0,
+        "summary_counts": {
+          "run": 6,
+          "failures": 0,
+          "errors": 0,
+          "skipped": 0
+        },
+        "qa_result_record_count": 1,
+        "qa_result_matches_summary": true
+      },
+      {
+        "module": "test_v5_ui_requirements.py",
+        "log": "test_v5_ui_requirements.log",
+        "log_sha256": "9db82fcce5a7ec8804a932b90d61183aae04f2607ba5718027e2859f78088474",
+        "recorded_exit_code": 0,
+        "summary_counts": {
+          "run": 5,
+          "failures": 0,
+          "errors": 0,
+          "skipped": 0
+        },
+        "qa_result_record_count": 1,
+        "qa_result_matches_summary": true
+      },
+      {
+        "module": "test_collier_behavior.py",
+        "log": "test_collier_behavior.log",
+        "log_sha256": "244cf68c12118c93649d23fdfbf6c672efa04af27bdcf2b0cee4705eeab242bc",
+        "recorded_exit_code": 0,
+        "summary_counts": {
+          "run": 4,
+          "failures": 0,
+          "errors": 0,
+          "skipped": 0
+        },
+        "qa_result_record_count": 1,
+        "qa_result_matches_summary": true
+      },
+      {
+        "module": "test_multiday_cache_states.py",
+        "log": "test_multiday_cache_states.log",
+        "log_sha256": "21b8c3291cb04303bebaf1b15c09ca71ddbf2c5e38320e15d1c0d7e4f5427be4",
+        "recorded_exit_code": 0,
+        "summary_counts": {
+          "run": 10,
+          "failures": 0,
+          "errors": 0,
+          "skipped": 0
+        },
+        "qa_result_record_count": 1,
+        "qa_result_matches_summary": true
+      },
+      {
+        "module": "test_midnight_rollover.py",
+        "log": "test_midnight_rollover.log",
+        "log_sha256": "36a0eeec9347f95e72de5f086a84dfa12ba60709d50dd91610a104a0f4fddadd",
+        "recorded_exit_code": 0,
+        "summary_counts": {
+          "run": 15,
+          "failures": 0,
+          "errors": 0,
+          "skipped": 0
+        },
+        "qa_result_record_count": 1,
+        "qa_result_matches_summary": true
+      },
+      {
+        "module": "test_booking_context.py",
+        "log": "test_booking_context.log",
+        "log_sha256": "d08b5369151b022f5f48b437d93479b4c197ad679f5382feb22df49f198396f9",
+        "recorded_exit_code": 0,
+        "summary_counts": {
+          "run": 19,
+          "failures": 0,
+          "errors": 0,
+          "skipped": 0
+        },
+        "qa_result_record_count": 1,
+        "qa_result_matches_summary": true
+      },
+      {
+        "module": "test_course_controls.py",
+        "log": "test_course_controls.log",
+        "log_sha256": "49766e23b8c165173f37bb6f177f1a832439973697e0c272aeb2a115425e70d6",
+        "recorded_exit_code": 0,
+        "summary_counts": {
+          "run": 12,
+          "failures": 0,
+          "errors": 0,
+          "skipped": 0
+        },
+        "qa_result_record_count": 1,
+        "qa_result_matches_summary": true
+      },
+      {
+        "module": "test_calendar_keyboard.py",
+        "log": "test_calendar_keyboard.log",
+        "log_sha256": "9c760796a14bd49437646364638c3c22999622ec9c0c133802145bdab3c04d9f",
+        "recorded_exit_code": 0,
+        "summary_counts": {
+          "run": 8,
+          "failures": 0,
+          "errors": 0,
+          "skipped": 0
+        },
+        "qa_result_record_count": 1,
+        "qa_result_matches_summary": true
+      },
+      {
+        "module": "test_multiday_ui.py",
+        "log": "test_multiday_ui.log",
+        "log_sha256": "838fc053c742be855043ffd7cb82c9502dbf7d5544e8a5933f4fcd58689c71f8",
+        "recorded_exit_code": 0,
+        "summary_counts": {
+          "run": 20,
+          "failures": 0,
+          "errors": 0,
+          "skipped": 0
+        },
+        "qa_result_record_count": 1,
+        "qa_result_matches_summary": true
+      },
+      {
+        "module": "test_perth_dates.py",
+        "log": "test_perth_dates.log",
+        "log_sha256": "21a33d82af49f2650df0d8ba54c0a851e7c29557e96b3f0b2e986e03ed8dee2d",
+        "recorded_exit_code": 0,
+        "summary_counts": {
+          "run": 6,
+          "failures": 0,
+          "errors": 0,
+          "skipped": 0
+        },
+        "qa_result_record_count": 1,
+        "qa_result_matches_summary": true
+      },
+      {
+        "module": "test_time_range_ui.py",
+        "log": "test_time_range_ui.log",
+        "log_sha256": "0064657c88fcabf095e34e72681a157013b29dc85e355d595b9d6575cf342bd1",
+        "recorded_exit_code": 0,
+        "summary_counts": {
+          "run": 5,
+          "failures": 0,
+          "errors": 0,
+          "skipped": 0
+        },
+        "qa_result_record_count": 1,
+        "qa_result_matches_summary": true
+      },
+      {
+        "module": "test_search_race.py",
+        "log": "test_search_race.log",
+        "log_sha256": "2011c908211e365e29688d697155e73fd168aea532156fb89693155fff6bee0b",
+        "recorded_exit_code": 0,
+        "summary_counts": {
+          "run": 4,
+          "failures": 0,
+          "errors": 0,
+          "skipped": 0
+        },
+        "qa_result_record_count": 1,
+        "qa_result_matches_summary": true
+      },
+      {
+        "module": "test_thread_lifecycle.py",
+        "log": "test_thread_lifecycle.log",
+        "log_sha256": "8bd5e2ca3a4ec6d475b1370ad8003c88e6f9e5c5eb46f260c5c605bf33407075",
+        "recorded_exit_code": 0,
+        "summary_counts": {
+          "run": 11,
+          "failures": 0,
+          "errors": 0,
+          "skipped": 0
+        },
+        "qa_result_record_count": 1,
+        "qa_result_matches_summary": true
+      },
+      {
+        "module": "test_cache*.py",
+        "log": "test_cache-all.log",
+        "log_sha256": "194c65837a4bd9ae2c27f98ea93745761d252d58e3f07a356abfc08674377ffc",
+        "recorded_exit_code": 0,
+        "summary_counts": {
+          "run": 105,
+          "failures": 0,
+          "errors": 0,
+          "skipped": 0
+        },
+        "qa_result_record_count": 1,
+        "qa_result_matches_summary": true
+      }
+    ],
+    "process_count": 28,
+    "totals": {
+      "run": 377,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0
+    },
+    "partition": {
+      "desktop_selected": 235,
+      "cache_integrity": 105,
+      "additional": 37
+    },
+    "all_module_exits_zero": true,
+    "all_log_QA_RESULTS_match_summary": true,
+    "execution_attribution": "Root-owned executions verified from saved records; reviewer did not run tests. Git status is source provenance, not execution status. No new remote-head/CI pass implied."
+  },
+  "workflow_files": [
+    {
+      "path": ".github/workflows/check-alerts.yml",
+      "sha256": "7506c924a7dff57b658c5fce283d7f1e797f6828dc406ebf2089887a21c1fe38",
+      "bytes_equal_PR34": true
+    },
+    {
+      "path": ".github/workflows/course-news.yml",
+      "sha256": "ac88359f6171de02b663706008ea7949efc35675996d69a98e7e36c40ee06a26",
+      "bytes_equal_PR34": true
+    },
+    {
+      "path": ".github/workflows/refresh-cache-10min.yml",
+      "sha256": "0882c7a48c22b5eb6199a85694c7abd209eff63abab2dd6d145cf41614594391",
+      "bytes_equal_PR34": true
+    },
+    {
+      "path": ".github/workflows/test-cache.yml",
+      "sha256": "319ff262f3859505efa88d7b9ddbcdf76f5fcef921de18c92d2b26ca6346eb7d",
+      "bytes_equal_PR34": true
+    },
+    {
+      "path": ".github/workflows/test-desktop.yml",
+      "sha256": "249034d9961e423cd1f9d5945c1972e3163a3b67da67ca9e53b60fdd2f7505ad",
+      "bytes_equal_PR34": true
+    }
+  ],
+  "all5workflow_bytes_unchanged": true,
+  "workflow_trigger_review": {
+    "mode": "Independent static read-only inspection; no workflow execution or remote queries.",
+    "head_branch": "fix/desktop-cache-course-identity-20261129",
+    "base_branch": "fix/desktop-cache-age-metadata-20261121",
+    "base_commit": "0966d186d70a70313697293174010ebb58eff789",
+    "normal_CI_selected": [
+      {
+        "workflow": "Test desktop search controls",
+        "file": ".github/workflows/test-desktop.yml",
+        "events": [
+          "push",
+          "pull_request"
+        ],
+        "reason": "Push branch matches fix/desktop-*; changed app/shared_cache.py and startup test match path filters. Pull_request has no base-branch or draft exclusion.",
+        "runner": "windows-latest"
+      },
+      {
+        "workflow": "Test cache refresh",
+        "file": ".github/workflows/test-cache.yml",
+        "events": [
+          "pull_request"
+        ],
+        "reason": "Changed app/** matches PR paths. Repair push does not match main/fix/cache-refresh-* branches. New test_cache_course_identity.py is included in existing cache-test discovery.",
+        "runner": "ubuntu-latest"
+      }
+    ],
+    "production_not_selected": [
+      {
+        "workflow": "Check preferred-date alerts",
+        "reason": "workflow_dispatch only; no dispatch requested."
+      },
+      {
+        "workflow": "Refresh official course news",
+        "reason": "Push requires main plus news-specific paths; scheduled/manual triggers are independent and are not invoked by this repair."
+      },
+      {
+        "workflow": "Refresh four-week tee-time cache",
+        "reason": "Push requires main plus its workflow or scripts paths. Other triggers are schedule/manual dispatch or completed Check preferred-date alerts on main; the job also requires a same-repository alert run originating from workflow_dispatch."
+      }
+    ],
+    "normal_test_completion_does_not_match_production_chain": true,
+    "production_workflow_selected_by_planned_repair_push_or_PR": false,
+    "limitation": "Static selection only. Actual pushed head, all-event CI outcomes and publication must be verified separately by parent; no future success is inferred."
+  },
+  "failed_checks": [],
+  "blockers": [],
+  "preservation_hash_log_checks_pass": true,
+  "status": "complete"
+}
