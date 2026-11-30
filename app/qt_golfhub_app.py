@@ -52,6 +52,7 @@ from app.golfhub_core import (
 from app.course_results import direct_result
 from app.booking_assist import BookingAssistError, build_booking_assist_plan
 from app.booking_dialog import BookingAssistDialog
+from app.cache_observations import observation_label, snapshot_results
 from app.shared_cache import (
     cache_age_label,
     fetch_shared_snapshot,
@@ -837,7 +838,7 @@ class MultiDateButton(QPushButton):
 
 
 class ResultCard(QFrame):
-    def __init__(self, result: dict[str, Any], rows: list[dict[str, Any]], booking_handler=None, *, date_str=None):
+    def __init__(self, result: dict[str, Any], rows: list[dict[str, Any]], booking_handler=None, *, date_str=None, observation=None):
         super().__init__()
         self.result = result
         self.rows = rows
@@ -894,6 +895,13 @@ class ResultCard(QFrame):
         meta.setWordWrap(True)
         meta.setSizePolicy(QSizePolicy.Ignored, QSizePolicy.Preferred)
         title_col.addWidget(meta)
+        observed = observation_label(observation or {})
+        if observed:
+            age_note = QLabel(observed)
+            age_note.setObjectName("Warning" if observation.get("stale") else "Muted")
+            age_note.setWordWrap(True)
+            age_note.setSizePolicy(QSizePolicy.Ignored, QSizePolicy.Preferred)
+            title_col.addWidget(age_note)
         top.addLayout(title_col, 0, 0)
         open_button = QPushButton(
             "VIEW WEMBLEY TIMES"
@@ -1594,9 +1602,11 @@ class GolfHub(QMainWindow):
             self.header_status.setText("SHARED CACHE UNAVAILABLE")
 
     def render_snapshot(self, payload, source):
+        observations = {id(result): observed for result, observed in
+                        zip(payload.get("results", []), snapshot_results(payload))}
         results = self.add_direct_results(payload.get("results", []), self.context.get("date"))
         age = cache_age_label(payload.get("generated_at"))
-        self.render_results(results, f"{source} - updated {age}")
+        self.render_results(results, f"{source} - updated {age}", observations=observations)
         label = "SHARED CACHE" if source == "Shared cache" else "SAVED CACHE"
         self.header_status.setText(f"{label} / {age.upper()}")
 
@@ -1605,14 +1615,18 @@ class GolfHub(QMainWindow):
         dates = self.context.get("dates") or [self.context["date"]]
         for date_str in dates:
             payload = snapshots.get(date_str)
+            observations = {}
             if payload:
+                observations = {id(result): observed for result, observed in
+                                zip(payload.get("results", []), snapshot_results(payload))}
                 results = self.add_direct_results(payload.get("results", []), date_str)
                 age = cache_age_label(payload.get("generated_at"))
                 source = f"{sources.get(date_str, 'Cache')} - updated {age}"
             else:
                 results = self.add_direct_results([], date_str)
                 source = "Cache unavailable for this date"
-            days.append({"date": date_str, "results": results, "source": source, "available": bool(payload)})
+            days.append({"date": date_str, "results": results, "source": source,
+                         "available": bool(payload), "observations": observations})
         available = sum(bool(day["available"]) for day in days)
         self.render_multi_results(days, f"{available} of {len(days)} dates loaded")
         self.header_status.setText(f"SHARED CACHE / {available} OF {len(days)} DAYS")
@@ -1955,7 +1969,7 @@ class GolfHub(QMainWindow):
             filtered = [row for row in filtered if int(row.get("minutes", 0) or 0) <= high]
         return filtered
 
-    def _populate_day_section(self, layout, visible_results, date_str=None, *, available=True, context=None):
+    def _populate_day_section(self, layout, visible_results, date_str=None, *, available=True, context=None, observations=None):
         if not available:
             note = QLabel(
                 "Availability could not be checked for this date. Try Find Tee Times again, "
@@ -1976,14 +1990,16 @@ class GolfHub(QMainWindow):
         for result in ordered:
             if should_show_empty_course(result):
                 rows = self.filtered_rows(result.get('decorated_rows', []), context=context)
-                layout.addWidget(ResultCard(result, rows, booking_handler, date_str=date_str))
+                layout.addWidget(ResultCard(result, rows, booking_handler, date_str=date_str,
+                                            observation=(observations or {}).get(id(result))))
                 rendered += 1
                 continue
             if result.get("direct_booking"):
                 continue
             rows = self.filtered_rows(result.get("decorated_rows", []), context=context)
             if rows or result.get("error") or result.get("calendar_availability"):
-                layout.addWidget(ResultCard(result, rows, booking_handler, date_str=date_str))
+                layout.addWidget(ResultCard(result, rows, booking_handler, date_str=date_str,
+                                            observation=(observations or {}).get(id(result))))
                 rendered += 1
         if not rendered:
             note = QLabel("No live tee times matched these filters on this day.")
@@ -2118,8 +2134,9 @@ class GolfHub(QMainWindow):
                 day["date"],
                 day["detail"],
                 day.get("source", "Cache"),
-                lambda layout, results=day["visible"], date_str=day["date"], available=day.get("available", True), context=dict(self.context):
-                    self._populate_day_section(layout, results, date_str, available=available, context=context),
+                lambda layout, results=day["visible"], date_str=day["date"], available=day.get("available", True), context=dict(self.context), observations=day.get("observations"):
+                    self._populate_day_section(layout, results, date_str, available=available,
+                                               context=context, observations=observations),
             )
             self.day_sections.append(section)
             self.results_layout.addWidget(section)
@@ -2146,7 +2163,7 @@ class GolfHub(QMainWindow):
             self.status.setText(f"0 matching tee times across {coverage}")
         self._scroll_timer.start(0)
 
-    def render_results(self, results, source):
+    def render_results(self, results, source, *, observations=None):
         self.clear_results()
         booking_handler = partial(self.open_tee_time, context=dict(self.context))
         selected = {site.name for site in self.context.get("sites", [])}
@@ -2207,7 +2224,8 @@ class GolfHub(QMainWindow):
             if should_show_empty_course(result):
                 rows = self.filtered_rows(result.get('decorated_rows', []))
                 self.results_layout.addWidget(
-                    ResultCard(result, rows, booking_handler, date_str=self.context.get("date"))
+                    ResultCard(result, rows, booking_handler, date_str=self.context.get("date"),
+                               observation=(observations or {}).get(id(result)))
                 )
                 rendered_live += 1
                 continue
@@ -2215,7 +2233,8 @@ class GolfHub(QMainWindow):
             if result.get("direct_booking"):
                 direct_results.append(result)
             elif rows or result.get("error") or result.get("calendar_availability"):
-                self.results_layout.addWidget(ResultCard(result, rows, booking_handler, date_str=self.context.get("date")))
+                self.results_layout.addWidget(ResultCard(result, rows, booking_handler, date_str=self.context.get("date"),
+                               observation=(observations or {}).get(id(result))))
                 rendered_live += 1
 
         if matches == 0 and rendered_live == 0:

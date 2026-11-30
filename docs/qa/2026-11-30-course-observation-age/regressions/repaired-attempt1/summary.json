@@ -1,0 +1,509 @@
+{
+  "started_at_utc": "2026-11-30T00:15:12.457408+00:00",
+  "source_root": "/workspace/golfhub-20261130",
+  "code_commit": "8198afad08f4cf6297c2a143d37484d44387d09f",
+  "status_before": " M app/qt_golfhub_app.py\n M tests/test_startup_cache.py\n?? app/cache_observations.py\n",
+  "runner_command": [
+    "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python",
+    "/workspace/scratch/golfhub-20261130-observation-age/regressions/run-regressions.py",
+    "--root",
+    "/workspace/golfhub-20261130",
+    "--test-file",
+    "/workspace/scratch/golfhub-20261130-observation-age/regressions/test_cache_observation_age.py",
+    "--output",
+    "/workspace/scratch/golfhub-20261130-observation-age/regressions/repaired-attempt1"
+  ],
+  "runner_sha256": "e2c55a8f60980d39dbe13ce05848031896c68f55392845c97f1947c0f3b659e5",
+  "test_file": "/workspace/scratch/golfhub-20261130-observation-age/regressions/test_cache_observation_age.py",
+  "test_sha256": "58a1055f736af1622ddf49eb822d4c7a0006f6504e50d6d3b9869acd19506cbf",
+  "source_sha256": {
+    "app/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "app/booking_assist.py": "47bd676f59e8015b43df2956c492398d395835e8a798fe7a8c5283124f90e531",
+    "app/booking_dialog.py": "675029201721f1efb8dad5e89b5b23f23b414dad26ef2956714afdd75e241c00",
+    "app/cache_observations.py": "5ce443ea9e47900e0aa527ee8570aecd2b16346e13ccbf575d94d70e2538a98e",
+    "app/course_results.py": "b90a832dcdf83c03bdbf2932b5fc3bbae4f19bce8f62929863e3aba237d486fb",
+    "app/golfhub_core.py": "9cf1a68e591357a5493f69e9df5ad7699c39b361e051531b4fda95a6d6c4ee41",
+    "app/qt_golfhub_app.py": "c62ca6fe6cfaf409e49c387a456dd2ffb333b167de249ffc22178a79414a8b78",
+    "app/shared_cache.py": "550cf1022e2d298a6121d4e37568b00ba0aa87ffb00c2f770ad30ec661f74eb2",
+    ".github/alerts-runtime.zip": "63d7b944607ff8ce29f293adb64d647cbb6636f227da63971c0c1a181cfdaf30"
+  },
+  "python": "3.12.14 (main, Aug 25 2026, 14:00:49) [Clang 22.1.3 ]",
+  "platform": "linux",
+  "module_timeout_seconds": 60,
+  "scope": "13 pure observation-label methods, external test file against actual new adapter; no missing-module baseline run, Qt/provider/alert-worker/merge/persistence/live booking/delivery/native-device work. One truthy tuple fixture is Python-only; other timestamp fixtures are JSON values. Frozen aware now avoids real-clock age assertions.",
+  "test_command": [
+    "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python",
+    "-B",
+    "-X",
+    "faulthandler",
+    "-c",
+    "import importlib.util, json, sys, unittest\nfrom unittest.mock import patch\nsys.dont_write_bytecode = True\nsys.path.insert(0, '.')\ndef blocked(*args, **kwargs): raise AssertionError('Nov30 observation-age regression: network/browser action blocked')\nclass RecordedResult(unittest.TextTestResult):\n    def __init__(self, *args, **kwargs):\n        super().__init__(*args, **kwargs)\n        self.successful_methods = []\n        self.subtests = []\n    def addSuccess(self, test):\n        self.successful_methods.append(test.id())\n        super().addSuccess(test)\n    def addSubTest(self, test, subtest, err):\n        self.subtests.append({'method': test.id(), 'subtest': str(subtest), 'passed': err is None})\n        super().addSubTest(test, subtest, err)\nwith patch('socket.create_connection', blocked), patch('socket.socket.connect', blocked), patch('socket.socket.connect_ex', blocked), patch('socket.getaddrinfo', blocked), patch('socket.gethostbyname', blocked), patch('webbrowser.open', blocked), patch('webbrowser.open_new', blocked), patch('webbrowser.open_new_tab', blocked), patch('urllib.request.urlopen', blocked):\n    spec = importlib.util.spec_from_file_location('test_cache_observation_age', sys.argv[1])\n    module = importlib.util.module_from_spec(spec)\n    spec.loader.exec_module(module)\n    result = unittest.TextTestRunner(verbosity=2, resultclass=RecordedResult).run(unittest.defaultTestLoader.loadTestsFromModule(module))\n    print('QA_RESULT', json.dumps({'run': result.testsRun, 'failures': len(result.failures), 'errors': len(result.errors), 'skipped': len(result.skipped), 'successful_methods': result.successful_methods, 'subtests': result.subtests, 'failure_ids': [str(t) for t, _ in result.failures], 'error_ids': [str(t) for t, _ in result.errors], 'skip_reasons': [(str(t), reason) for t, reason in result.skipped], 'app_modules_loaded': sorted(name for name in sys.modules if name == 'app' or name.startswith('app.'))}), flush=True)\n    sys.exit(not result.wasSuccessful())\n",
+    "/workspace/scratch/golfhub-20261130-observation-age/regressions/test_cache_observation_age.py"
+  ],
+  "cwd": "/workspace/golfhub-20261130",
+  "environment_overrides": {
+    "QT_QPA_PLATFORM": "offscreen",
+    "LOCALAPPDATA": "/tmp/golfhub-nov30-observation-age-wh0mimo9",
+    "XDG_CACHE_HOME": "/tmp/golfhub-nov30-observation-age-wh0mimo9",
+    "TMP": "/tmp/golfhub-nov30-observation-age-wh0mimo9",
+    "TEMP": "/tmp/golfhub-nov30-observation-age-wh0mimo9",
+    "TMPDIR": "/tmp/golfhub-nov30-observation-age-wh0mimo9",
+    "PYTHONUNBUFFERED": "1",
+    "PYTHONDONTWRITEBYTECODE": "1"
+  },
+  "exit_code": 0,
+  "run": 13,
+  "failures": 0,
+  "errors": 0,
+  "skipped": 0,
+  "successful_methods": [
+    "test_cache_observation_age.CacheObservationAgeTests.test_absent_or_empty_results_remain_empty",
+    "test_cache_observation_age.CacheObservationAgeTests.test_annotations_replace_spoofed_kind_on_copies_without_changing_rows_or_metadata",
+    "test_cache_observation_age.CacheObservationAgeTests.test_any_future_time_is_explicit_without_a_grace_period",
+    "test_cache_observation_age.CacheObservationAgeTests.test_equivalent_aware_offsets_keep_elapsed_age_across_perth_midnight",
+    "test_cache_observation_age.CacheObservationAgeTests.test_extreme_aware_offset_conversion_returns_unavailable_instead_of_raising",
+    "test_cache_observation_age.CacheObservationAgeTests.test_falsy_course_timestamps_preserve_runtime_fallback_precedence",
+    "test_cache_observation_age.CacheObservationAgeTests.test_minute_hour_boundaries_preserve_existing_grammar_without_expiry",
+    "test_cache_observation_age.CacheObservationAgeTests.test_provider_error_result_reports_check_time_without_success_wording",
+    "test_cache_observation_age.CacheObservationAgeTests.test_saved_result_prefix_keeps_valid_unknown_and_future_meanings",
+    "test_cache_observation_age.CacheObservationAgeTests.test_timestamp_precedence_keeps_check_and_snapshot_wording_distinct",
+    "test_cache_observation_age.CacheObservationAgeTests.test_truthy_malformed_course_timestamps_never_become_fresh_snapshot_age",
+    "test_cache_observation_age.CacheObservationAgeTests.test_unannotated_unknown_kind_and_direct_courses_have_no_false_check_claim",
+    "test_cache_observation_age.CacheObservationAgeTests.test_unknown_snapshot_timestamp_does_not_claim_a_check_or_fresh_age"
+  ],
+  "subtests": [
+    {
+      "method": "test_cache_observation_age.CacheObservationAgeTests.test_absent_or_empty_results_remain_empty",
+      "subtest": "test_absent_or_empty_results_remain_empty (test_cache_observation_age.CacheObservationAgeTests.test_absent_or_empty_results_remain_empty) (payload={'generated_at': '2033-01-02T16:04:00Z'})",
+      "passed": true
+    },
+    {
+      "method": "test_cache_observation_age.CacheObservationAgeTests.test_absent_or_empty_results_remain_empty",
+      "subtest": "test_absent_or_empty_results_remain_empty (test_cache_observation_age.CacheObservationAgeTests.test_absent_or_empty_results_remain_empty) (payload={'generated_at': '2033-01-02T16:04:00Z', 'results': []})",
+      "passed": true
+    },
+    {
+      "method": "test_cache_observation_age.CacheObservationAgeTests.test_any_future_time_is_explicit_without_a_grace_period",
+      "subtest": "test_any_future_time_is_explicit_without_a_grace_period (test_cache_observation_age.CacheObservationAgeTests.test_any_future_time_is_explicit_without_a_grace_period) (delta=datetime.timedelta(microseconds=1), kind='check')",
+      "passed": true
+    },
+    {
+      "method": "test_cache_observation_age.CacheObservationAgeTests.test_any_future_time_is_explicit_without_a_grace_period",
+      "subtest": "test_any_future_time_is_explicit_without_a_grace_period (test_cache_observation_age.CacheObservationAgeTests.test_any_future_time_is_explicit_without_a_grace_period) (delta=datetime.timedelta(microseconds=1), kind='snapshot')",
+      "passed": true
+    },
+    {
+      "method": "test_cache_observation_age.CacheObservationAgeTests.test_any_future_time_is_explicit_without_a_grace_period",
+      "subtest": "test_any_future_time_is_explicit_without_a_grace_period (test_cache_observation_age.CacheObservationAgeTests.test_any_future_time_is_explicit_without_a_grace_period) (delta=datetime.timedelta(seconds=60), kind='check')",
+      "passed": true
+    },
+    {
+      "method": "test_cache_observation_age.CacheObservationAgeTests.test_any_future_time_is_explicit_without_a_grace_period",
+      "subtest": "test_any_future_time_is_explicit_without_a_grace_period (test_cache_observation_age.CacheObservationAgeTests.test_any_future_time_is_explicit_without_a_grace_period) (delta=datetime.timedelta(seconds=60), kind='snapshot')",
+      "passed": true
+    },
+    {
+      "method": "test_cache_observation_age.CacheObservationAgeTests.test_equivalent_aware_offsets_keep_elapsed_age_across_perth_midnight",
+      "subtest": "test_equivalent_aware_offsets_keep_elapsed_age_across_perth_midnight (test_cache_observation_age.CacheObservationAgeTests.test_equivalent_aware_offsets_keep_elapsed_age_across_perth_midnight) (timestamp='2033-01-02T15:58:00Z')",
+      "passed": true
+    },
+    {
+      "method": "test_cache_observation_age.CacheObservationAgeTests.test_equivalent_aware_offsets_keep_elapsed_age_across_perth_midnight",
+      "subtest": "test_equivalent_aware_offsets_keep_elapsed_age_across_perth_midnight (test_cache_observation_age.CacheObservationAgeTests.test_equivalent_aware_offsets_keep_elapsed_age_across_perth_midnight) (timestamp='2033-01-02T15:58:00+00:00')",
+      "passed": true
+    },
+    {
+      "method": "test_cache_observation_age.CacheObservationAgeTests.test_equivalent_aware_offsets_keep_elapsed_age_across_perth_midnight",
+      "subtest": "test_equivalent_aware_offsets_keep_elapsed_age_across_perth_midnight (test_cache_observation_age.CacheObservationAgeTests.test_equivalent_aware_offsets_keep_elapsed_age_across_perth_midnight) (timestamp='2033-01-02T23:58:00+08:00')",
+      "passed": true
+    },
+    {
+      "method": "test_cache_observation_age.CacheObservationAgeTests.test_equivalent_aware_offsets_keep_elapsed_age_across_perth_midnight",
+      "subtest": "test_equivalent_aware_offsets_keep_elapsed_age_across_perth_midnight (test_cache_observation_age.CacheObservationAgeTests.test_equivalent_aware_offsets_keep_elapsed_age_across_perth_midnight) (timestamp='2033-01-02T10:58:00-05:00')",
+      "passed": true
+    },
+    {
+      "method": "test_cache_observation_age.CacheObservationAgeTests.test_extreme_aware_offset_conversion_returns_unavailable_instead_of_raising",
+      "subtest": "test_extreme_aware_offset_conversion_returns_unavailable_instead_of_raising (test_cache_observation_age.CacheObservationAgeTests.test_extreme_aware_offset_conversion_returns_unavailable_instead_of_raising) (timestamp='0001-01-01T00:00:00+23:59', kind='check')",
+      "passed": true
+    },
+    {
+      "method": "test_cache_observation_age.CacheObservationAgeTests.test_extreme_aware_offset_conversion_returns_unavailable_instead_of_raising",
+      "subtest": "test_extreme_aware_offset_conversion_returns_unavailable_instead_of_raising (test_cache_observation_age.CacheObservationAgeTests.test_extreme_aware_offset_conversion_returns_unavailable_instead_of_raising) (timestamp='0001-01-01T00:00:00+23:59', kind='snapshot')",
+      "passed": true
+    },
+    {
+      "method": "test_cache_observation_age.CacheObservationAgeTests.test_extreme_aware_offset_conversion_returns_unavailable_instead_of_raising",
+      "subtest": "test_extreme_aware_offset_conversion_returns_unavailable_instead_of_raising (test_cache_observation_age.CacheObservationAgeTests.test_extreme_aware_offset_conversion_returns_unavailable_instead_of_raising) (timestamp='9999-12-31T23:59:59-23:59', kind='check')",
+      "passed": true
+    },
+    {
+      "method": "test_cache_observation_age.CacheObservationAgeTests.test_extreme_aware_offset_conversion_returns_unavailable_instead_of_raising",
+      "subtest": "test_extreme_aware_offset_conversion_returns_unavailable_instead_of_raising (test_cache_observation_age.CacheObservationAgeTests.test_extreme_aware_offset_conversion_returns_unavailable_instead_of_raising) (timestamp='9999-12-31T23:59:59-23:59', kind='snapshot')",
+      "passed": true
+    },
+    {
+      "method": "test_cache_observation_age.CacheObservationAgeTests.test_falsy_course_timestamps_preserve_runtime_fallback_precedence",
+      "subtest": "test_falsy_course_timestamps_preserve_runtime_fallback_precedence (test_cache_observation_age.CacheObservationAgeTests.test_falsy_course_timestamps_preserve_runtime_fallback_precedence) (value='missing', fallback='stale_since')",
+      "passed": true
+    },
+    {
+      "method": "test_cache_observation_age.CacheObservationAgeTests.test_falsy_course_timestamps_preserve_runtime_fallback_precedence",
+      "subtest": "test_falsy_course_timestamps_preserve_runtime_fallback_precedence (test_cache_observation_age.CacheObservationAgeTests.test_falsy_course_timestamps_preserve_runtime_fallback_precedence) (value='missing', fallback='snapshot')",
+      "passed": true
+    },
+    {
+      "method": "test_cache_observation_age.CacheObservationAgeTests.test_falsy_course_timestamps_preserve_runtime_fallback_precedence",
+      "subtest": "test_falsy_course_timestamps_preserve_runtime_fallback_precedence (test_cache_observation_age.CacheObservationAgeTests.test_falsy_course_timestamps_preserve_runtime_fallback_precedence) (value='null', fallback='stale_since')",
+      "passed": true
+    },
+    {
+      "method": "test_cache_observation_age.CacheObservationAgeTests.test_falsy_course_timestamps_preserve_runtime_fallback_precedence",
+      "subtest": "test_falsy_course_timestamps_preserve_runtime_fallback_precedence (test_cache_observation_age.CacheObservationAgeTests.test_falsy_course_timestamps_preserve_runtime_fallback_precedence) (value='null', fallback='snapshot')",
+      "passed": true
+    },
+    {
+      "method": "test_cache_observation_age.CacheObservationAgeTests.test_falsy_course_timestamps_preserve_runtime_fallback_precedence",
+      "subtest": "test_falsy_course_timestamps_preserve_runtime_fallback_precedence (test_cache_observation_age.CacheObservationAgeTests.test_falsy_course_timestamps_preserve_runtime_fallback_precedence) (value='false', fallback='stale_since')",
+      "passed": true
+    },
+    {
+      "method": "test_cache_observation_age.CacheObservationAgeTests.test_falsy_course_timestamps_preserve_runtime_fallback_precedence",
+      "subtest": "test_falsy_course_timestamps_preserve_runtime_fallback_precedence (test_cache_observation_age.CacheObservationAgeTests.test_falsy_course_timestamps_preserve_runtime_fallback_precedence) (value='false', fallback='snapshot')",
+      "passed": true
+    },
+    {
+      "method": "test_cache_observation_age.CacheObservationAgeTests.test_falsy_course_timestamps_preserve_runtime_fallback_precedence",
+      "subtest": "test_falsy_course_timestamps_preserve_runtime_fallback_precedence (test_cache_observation_age.CacheObservationAgeTests.test_falsy_course_timestamps_preserve_runtime_fallback_precedence) (value='zero', fallback='stale_since')",
+      "passed": true
+    },
+    {
+      "method": "test_cache_observation_age.CacheObservationAgeTests.test_falsy_course_timestamps_preserve_runtime_fallback_precedence",
+      "subtest": "test_falsy_course_timestamps_preserve_runtime_fallback_precedence (test_cache_observation_age.CacheObservationAgeTests.test_falsy_course_timestamps_preserve_runtime_fallback_precedence) (value='zero', fallback='snapshot')",
+      "passed": true
+    },
+    {
+      "method": "test_cache_observation_age.CacheObservationAgeTests.test_falsy_course_timestamps_preserve_runtime_fallback_precedence",
+      "subtest": "test_falsy_course_timestamps_preserve_runtime_fallback_precedence (test_cache_observation_age.CacheObservationAgeTests.test_falsy_course_timestamps_preserve_runtime_fallback_precedence) (value='empty string', fallback='stale_since')",
+      "passed": true
+    },
+    {
+      "method": "test_cache_observation_age.CacheObservationAgeTests.test_falsy_course_timestamps_preserve_runtime_fallback_precedence",
+      "subtest": "test_falsy_course_timestamps_preserve_runtime_fallback_precedence (test_cache_observation_age.CacheObservationAgeTests.test_falsy_course_timestamps_preserve_runtime_fallback_precedence) (value='empty string', fallback='snapshot')",
+      "passed": true
+    },
+    {
+      "method": "test_cache_observation_age.CacheObservationAgeTests.test_falsy_course_timestamps_preserve_runtime_fallback_precedence",
+      "subtest": "test_falsy_course_timestamps_preserve_runtime_fallback_precedence (test_cache_observation_age.CacheObservationAgeTests.test_falsy_course_timestamps_preserve_runtime_fallback_precedence) (value='empty list', fallback='stale_since')",
+      "passed": true
+    },
+    {
+      "method": "test_cache_observation_age.CacheObservationAgeTests.test_falsy_course_timestamps_preserve_runtime_fallback_precedence",
+      "subtest": "test_falsy_course_timestamps_preserve_runtime_fallback_precedence (test_cache_observation_age.CacheObservationAgeTests.test_falsy_course_timestamps_preserve_runtime_fallback_precedence) (value='empty list', fallback='snapshot')",
+      "passed": true
+    },
+    {
+      "method": "test_cache_observation_age.CacheObservationAgeTests.test_falsy_course_timestamps_preserve_runtime_fallback_precedence",
+      "subtest": "test_falsy_course_timestamps_preserve_runtime_fallback_precedence (test_cache_observation_age.CacheObservationAgeTests.test_falsy_course_timestamps_preserve_runtime_fallback_precedence) (value='empty object', fallback='stale_since')",
+      "passed": true
+    },
+    {
+      "method": "test_cache_observation_age.CacheObservationAgeTests.test_falsy_course_timestamps_preserve_runtime_fallback_precedence",
+      "subtest": "test_falsy_course_timestamps_preserve_runtime_fallback_precedence (test_cache_observation_age.CacheObservationAgeTests.test_falsy_course_timestamps_preserve_runtime_fallback_precedence) (value='empty object', fallback='snapshot')",
+      "passed": true
+    },
+    {
+      "method": "test_cache_observation_age.CacheObservationAgeTests.test_minute_hour_boundaries_preserve_existing_grammar_without_expiry",
+      "subtest": "test_minute_hour_boundaries_preserve_existing_grammar_without_expiry (test_cache_observation_age.CacheObservationAgeTests.test_minute_hour_boundaries_preserve_existing_grammar_without_expiry) (seconds=0)",
+      "passed": true
+    },
+    {
+      "method": "test_cache_observation_age.CacheObservationAgeTests.test_minute_hour_boundaries_preserve_existing_grammar_without_expiry",
+      "subtest": "test_minute_hour_boundaries_preserve_existing_grammar_without_expiry (test_cache_observation_age.CacheObservationAgeTests.test_minute_hour_boundaries_preserve_existing_grammar_without_expiry) (seconds=59)",
+      "passed": true
+    },
+    {
+      "method": "test_cache_observation_age.CacheObservationAgeTests.test_minute_hour_boundaries_preserve_existing_grammar_without_expiry",
+      "subtest": "test_minute_hour_boundaries_preserve_existing_grammar_without_expiry (test_cache_observation_age.CacheObservationAgeTests.test_minute_hour_boundaries_preserve_existing_grammar_without_expiry) (seconds=60)",
+      "passed": true
+    },
+    {
+      "method": "test_cache_observation_age.CacheObservationAgeTests.test_minute_hour_boundaries_preserve_existing_grammar_without_expiry",
+      "subtest": "test_minute_hour_boundaries_preserve_existing_grammar_without_expiry (test_cache_observation_age.CacheObservationAgeTests.test_minute_hour_boundaries_preserve_existing_grammar_without_expiry) (seconds=119)",
+      "passed": true
+    },
+    {
+      "method": "test_cache_observation_age.CacheObservationAgeTests.test_minute_hour_boundaries_preserve_existing_grammar_without_expiry",
+      "subtest": "test_minute_hour_boundaries_preserve_existing_grammar_without_expiry (test_cache_observation_age.CacheObservationAgeTests.test_minute_hour_boundaries_preserve_existing_grammar_without_expiry) (seconds=120)",
+      "passed": true
+    },
+    {
+      "method": "test_cache_observation_age.CacheObservationAgeTests.test_minute_hour_boundaries_preserve_existing_grammar_without_expiry",
+      "subtest": "test_minute_hour_boundaries_preserve_existing_grammar_without_expiry (test_cache_observation_age.CacheObservationAgeTests.test_minute_hour_boundaries_preserve_existing_grammar_without_expiry) (seconds=3599)",
+      "passed": true
+    },
+    {
+      "method": "test_cache_observation_age.CacheObservationAgeTests.test_minute_hour_boundaries_preserve_existing_grammar_without_expiry",
+      "subtest": "test_minute_hour_boundaries_preserve_existing_grammar_without_expiry (test_cache_observation_age.CacheObservationAgeTests.test_minute_hour_boundaries_preserve_existing_grammar_without_expiry) (seconds=3600)",
+      "passed": true
+    },
+    {
+      "method": "test_cache_observation_age.CacheObservationAgeTests.test_minute_hour_boundaries_preserve_existing_grammar_without_expiry",
+      "subtest": "test_minute_hour_boundaries_preserve_existing_grammar_without_expiry (test_cache_observation_age.CacheObservationAgeTests.test_minute_hour_boundaries_preserve_existing_grammar_without_expiry) (seconds=7200)",
+      "passed": true
+    },
+    {
+      "method": "test_cache_observation_age.CacheObservationAgeTests.test_minute_hour_boundaries_preserve_existing_grammar_without_expiry",
+      "subtest": "test_minute_hour_boundaries_preserve_existing_grammar_without_expiry (test_cache_observation_age.CacheObservationAgeTests.test_minute_hour_boundaries_preserve_existing_grammar_without_expiry) (seconds=86400)",
+      "passed": true
+    },
+    {
+      "method": "test_cache_observation_age.CacheObservationAgeTests.test_minute_hour_boundaries_preserve_existing_grammar_without_expiry",
+      "subtest": "test_minute_hour_boundaries_preserve_existing_grammar_without_expiry (test_cache_observation_age.CacheObservationAgeTests.test_minute_hour_boundaries_preserve_existing_grammar_without_expiry) (seconds=259200)",
+      "passed": true
+    },
+    {
+      "method": "test_cache_observation_age.CacheObservationAgeTests.test_provider_error_result_reports_check_time_without_success_wording",
+      "subtest": "test_provider_error_result_reports_check_time_without_success_wording (test_cache_observation_age.CacheObservationAgeTests.test_provider_error_result_reports_check_time_without_success_wording) (stale=False)",
+      "passed": true
+    },
+    {
+      "method": "test_cache_observation_age.CacheObservationAgeTests.test_provider_error_result_reports_check_time_without_success_wording",
+      "subtest": "test_provider_error_result_reports_check_time_without_success_wording (test_cache_observation_age.CacheObservationAgeTests.test_provider_error_result_reports_check_time_without_success_wording) (stale=True)",
+      "passed": true
+    },
+    {
+      "method": "test_cache_observation_age.CacheObservationAgeTests.test_saved_result_prefix_keeps_valid_unknown_and_future_meanings",
+      "subtest": "test_saved_result_prefix_keeps_valid_unknown_and_future_meanings (test_cache_observation_age.CacheObservationAgeTests.test_saved_result_prefix_keeps_valid_unknown_and_future_meanings) (fields={'checked_at': '2033-01-02T15:58:00Z'})",
+      "passed": true
+    },
+    {
+      "method": "test_cache_observation_age.CacheObservationAgeTests.test_saved_result_prefix_keeps_valid_unknown_and_future_meanings",
+      "subtest": "test_saved_result_prefix_keeps_valid_unknown_and_future_meanings (test_cache_observation_age.CacheObservationAgeTests.test_saved_result_prefix_keeps_valid_unknown_and_future_meanings) (fields={})",
+      "passed": true
+    },
+    {
+      "method": "test_cache_observation_age.CacheObservationAgeTests.test_saved_result_prefix_keeps_valid_unknown_and_future_meanings",
+      "subtest": "test_saved_result_prefix_keeps_valid_unknown_and_future_meanings (test_cache_observation_age.CacheObservationAgeTests.test_saved_result_prefix_keeps_valid_unknown_and_future_meanings) (fields={'checked_at': 'invalid'})",
+      "passed": true
+    },
+    {
+      "method": "test_cache_observation_age.CacheObservationAgeTests.test_saved_result_prefix_keeps_valid_unknown_and_future_meanings",
+      "subtest": "test_saved_result_prefix_keeps_valid_unknown_and_future_meanings (test_cache_observation_age.CacheObservationAgeTests.test_saved_result_prefix_keeps_valid_unknown_and_future_meanings) (fields={'generated_at': 'invalid'})",
+      "passed": true
+    },
+    {
+      "method": "test_cache_observation_age.CacheObservationAgeTests.test_saved_result_prefix_keeps_valid_unknown_and_future_meanings",
+      "subtest": "test_saved_result_prefix_keeps_valid_unknown_and_future_meanings (test_cache_observation_age.CacheObservationAgeTests.test_saved_result_prefix_keeps_valid_unknown_and_future_meanings) (fields={'checked_at': '2033-01-02T16:05:01+00:00'})",
+      "passed": true
+    },
+    {
+      "method": "test_cache_observation_age.CacheObservationAgeTests.test_saved_result_prefix_keeps_valid_unknown_and_future_meanings",
+      "subtest": "test_saved_result_prefix_keeps_valid_unknown_and_future_meanings (test_cache_observation_age.CacheObservationAgeTests.test_saved_result_prefix_keeps_valid_unknown_and_future_meanings) (fields={'generated_at': '2033-01-02T16:05:01+00:00'})",
+      "passed": true
+    },
+    {
+      "method": "test_cache_observation_age.CacheObservationAgeTests.test_timestamp_precedence_keeps_check_and_snapshot_wording_distinct",
+      "subtest": "test_timestamp_precedence_keeps_check_and_snapshot_wording_distinct (test_cache_observation_age.CacheObservationAgeTests.test_timestamp_precedence_keeps_check_and_snapshot_wording_distinct) (fields={'checked_at': '2033-01-02T15:58:00Z', 'stale_since': '2033-01-02T15:35:00Z'})",
+      "passed": true
+    },
+    {
+      "method": "test_cache_observation_age.CacheObservationAgeTests.test_timestamp_precedence_keeps_check_and_snapshot_wording_distinct",
+      "subtest": "test_timestamp_precedence_keeps_check_and_snapshot_wording_distinct (test_cache_observation_age.CacheObservationAgeTests.test_timestamp_precedence_keeps_check_and_snapshot_wording_distinct) (fields={'stale_since': '2033-01-02T15:35:00Z'})",
+      "passed": true
+    },
+    {
+      "method": "test_cache_observation_age.CacheObservationAgeTests.test_timestamp_precedence_keeps_check_and_snapshot_wording_distinct",
+      "subtest": "test_timestamp_precedence_keeps_check_and_snapshot_wording_distinct (test_cache_observation_age.CacheObservationAgeTests.test_timestamp_precedence_keeps_check_and_snapshot_wording_distinct) (fields={})",
+      "passed": true
+    },
+    {
+      "method": "test_cache_observation_age.CacheObservationAgeTests.test_truthy_malformed_course_timestamps_never_become_fresh_snapshot_age",
+      "subtest": "test_truthy_malformed_course_timestamps_never_become_fresh_snapshot_age (test_cache_observation_age.CacheObservationAgeTests.test_truthy_malformed_course_timestamps_never_become_fresh_snapshot_age) (value=True, source='checked_at')",
+      "passed": true
+    },
+    {
+      "method": "test_cache_observation_age.CacheObservationAgeTests.test_truthy_malformed_course_timestamps_never_become_fresh_snapshot_age",
+      "subtest": "test_truthy_malformed_course_timestamps_never_become_fresh_snapshot_age (test_cache_observation_age.CacheObservationAgeTests.test_truthy_malformed_course_timestamps_never_become_fresh_snapshot_age) (value=True, source='stale_since')",
+      "passed": true
+    },
+    {
+      "method": "test_cache_observation_age.CacheObservationAgeTests.test_truthy_malformed_course_timestamps_never_become_fresh_snapshot_age",
+      "subtest": "test_truthy_malformed_course_timestamps_never_become_fresh_snapshot_age (test_cache_observation_age.CacheObservationAgeTests.test_truthy_malformed_course_timestamps_never_become_fresh_snapshot_age) (value=23, source='checked_at')",
+      "passed": true
+    },
+    {
+      "method": "test_cache_observation_age.CacheObservationAgeTests.test_truthy_malformed_course_timestamps_never_become_fresh_snapshot_age",
+      "subtest": "test_truthy_malformed_course_timestamps_never_become_fresh_snapshot_age (test_cache_observation_age.CacheObservationAgeTests.test_truthy_malformed_course_timestamps_never_become_fresh_snapshot_age) (value=23, source='stale_since')",
+      "passed": true
+    },
+    {
+      "method": "test_cache_observation_age.CacheObservationAgeTests.test_truthy_malformed_course_timestamps_never_become_fresh_snapshot_age",
+      "subtest": "test_truthy_malformed_course_timestamps_never_become_fresh_snapshot_age (test_cache_observation_age.CacheObservationAgeTests.test_truthy_malformed_course_timestamps_never_become_fresh_snapshot_age) (value=4.5, source='checked_at')",
+      "passed": true
+    },
+    {
+      "method": "test_cache_observation_age.CacheObservationAgeTests.test_truthy_malformed_course_timestamps_never_become_fresh_snapshot_age",
+      "subtest": "test_truthy_malformed_course_timestamps_never_become_fresh_snapshot_age (test_cache_observation_age.CacheObservationAgeTests.test_truthy_malformed_course_timestamps_never_become_fresh_snapshot_age) (value=4.5, source='stale_since')",
+      "passed": true
+    },
+    {
+      "method": "test_cache_observation_age.CacheObservationAgeTests.test_truthy_malformed_course_timestamps_never_become_fresh_snapshot_age",
+      "subtest": "test_truthy_malformed_course_timestamps_never_become_fresh_snapshot_age (test_cache_observation_age.CacheObservationAgeTests.test_truthy_malformed_course_timestamps_never_become_fresh_snapshot_age) (value=['timestamp'], source='checked_at')",
+      "passed": true
+    },
+    {
+      "method": "test_cache_observation_age.CacheObservationAgeTests.test_truthy_malformed_course_timestamps_never_become_fresh_snapshot_age",
+      "subtest": "test_truthy_malformed_course_timestamps_never_become_fresh_snapshot_age (test_cache_observation_age.CacheObservationAgeTests.test_truthy_malformed_course_timestamps_never_become_fresh_snapshot_age) (value=['timestamp'], source='stale_since')",
+      "passed": true
+    },
+    {
+      "method": "test_cache_observation_age.CacheObservationAgeTests.test_truthy_malformed_course_timestamps_never_become_fresh_snapshot_age",
+      "subtest": "test_truthy_malformed_course_timestamps_never_become_fresh_snapshot_age (test_cache_observation_age.CacheObservationAgeTests.test_truthy_malformed_course_timestamps_never_become_fresh_snapshot_age) (value={'epoch': 1}, source='checked_at')",
+      "passed": true
+    },
+    {
+      "method": "test_cache_observation_age.CacheObservationAgeTests.test_truthy_malformed_course_timestamps_never_become_fresh_snapshot_age",
+      "subtest": "test_truthy_malformed_course_timestamps_never_become_fresh_snapshot_age (test_cache_observation_age.CacheObservationAgeTests.test_truthy_malformed_course_timestamps_never_become_fresh_snapshot_age) (value={'epoch': 1}, source='stale_since')",
+      "passed": true
+    },
+    {
+      "method": "test_cache_observation_age.CacheObservationAgeTests.test_truthy_malformed_course_timestamps_never_become_fresh_snapshot_age",
+      "subtest": "test_truthy_malformed_course_timestamps_never_become_fresh_snapshot_age (test_cache_observation_age.CacheObservationAgeTests.test_truthy_malformed_course_timestamps_never_become_fresh_snapshot_age) (value=('timestamp',), source='checked_at')",
+      "passed": true
+    },
+    {
+      "method": "test_cache_observation_age.CacheObservationAgeTests.test_truthy_malformed_course_timestamps_never_become_fresh_snapshot_age",
+      "subtest": "test_truthy_malformed_course_timestamps_never_become_fresh_snapshot_age (test_cache_observation_age.CacheObservationAgeTests.test_truthy_malformed_course_timestamps_never_become_fresh_snapshot_age) (value=('timestamp',), source='stale_since')",
+      "passed": true
+    },
+    {
+      "method": "test_cache_observation_age.CacheObservationAgeTests.test_truthy_malformed_course_timestamps_never_become_fresh_snapshot_age",
+      "subtest": "test_truthy_malformed_course_timestamps_never_become_fresh_snapshot_age (test_cache_observation_age.CacheObservationAgeTests.test_truthy_malformed_course_timestamps_never_become_fresh_snapshot_age) (value='invalid timestamp', source='checked_at')",
+      "passed": true
+    },
+    {
+      "method": "test_cache_observation_age.CacheObservationAgeTests.test_truthy_malformed_course_timestamps_never_become_fresh_snapshot_age",
+      "subtest": "test_truthy_malformed_course_timestamps_never_become_fresh_snapshot_age (test_cache_observation_age.CacheObservationAgeTests.test_truthy_malformed_course_timestamps_never_become_fresh_snapshot_age) (value='invalid timestamp', source='stale_since')",
+      "passed": true
+    },
+    {
+      "method": "test_cache_observation_age.CacheObservationAgeTests.test_truthy_malformed_course_timestamps_never_become_fresh_snapshot_age",
+      "subtest": "test_truthy_malformed_course_timestamps_never_become_fresh_snapshot_age (test_cache_observation_age.CacheObservationAgeTests.test_truthy_malformed_course_timestamps_never_become_fresh_snapshot_age) (value='2033-01-02T16:00:00', source='checked_at')",
+      "passed": true
+    },
+    {
+      "method": "test_cache_observation_age.CacheObservationAgeTests.test_truthy_malformed_course_timestamps_never_become_fresh_snapshot_age",
+      "subtest": "test_truthy_malformed_course_timestamps_never_become_fresh_snapshot_age (test_cache_observation_age.CacheObservationAgeTests.test_truthy_malformed_course_timestamps_never_become_fresh_snapshot_age) (value='2033-01-02T16:00:00', source='stale_since')",
+      "passed": true
+    },
+    {
+      "method": "test_cache_observation_age.CacheObservationAgeTests.test_unannotated_unknown_kind_and_direct_courses_have_no_false_check_claim",
+      "subtest": "test_unannotated_unknown_kind_and_direct_courses_have_no_false_check_claim (test_cache_observation_age.CacheObservationAgeTests.test_unannotated_unknown_kind_and_direct_courses_have_no_false_check_claim) (result={'checked_at': '2033-01-02T15:58:00Z'})",
+      "passed": true
+    },
+    {
+      "method": "test_cache_observation_age.CacheObservationAgeTests.test_unannotated_unknown_kind_and_direct_courses_have_no_false_check_claim",
+      "subtest": "test_unannotated_unknown_kind_and_direct_courses_have_no_false_check_claim (test_cache_observation_age.CacheObservationAgeTests.test_unannotated_unknown_kind_and_direct_courses_have_no_false_check_claim) (result={'checked_at': '2033-01-02T15:58:00Z', 'stale': True})",
+      "passed": true
+    },
+    {
+      "method": "test_cache_observation_age.CacheObservationAgeTests.test_unannotated_unknown_kind_and_direct_courses_have_no_false_check_claim",
+      "subtest": "test_unannotated_unknown_kind_and_direct_courses_have_no_false_check_claim (test_cache_observation_age.CacheObservationAgeTests.test_unannotated_unknown_kind_and_direct_courses_have_no_false_check_claim) (result={'checked_at': '2033-01-02T15:58:00Z', '_cache_observation_kind': 'unknown'})",
+      "passed": true
+    },
+    {
+      "method": "test_cache_observation_age.CacheObservationAgeTests.test_unannotated_unknown_kind_and_direct_courses_have_no_false_check_claim",
+      "subtest": "test_unannotated_unknown_kind_and_direct_courses_have_no_false_check_claim (test_cache_observation_age.CacheObservationAgeTests.test_unannotated_unknown_kind_and_direct_courses_have_no_false_check_claim) (result={'checked_at': '2033-01-02T15:58:00Z', '_cache_observation_kind': None})",
+      "passed": true
+    },
+    {
+      "method": "test_cache_observation_age.CacheObservationAgeTests.test_unannotated_unknown_kind_and_direct_courses_have_no_false_check_claim",
+      "subtest": "test_unannotated_unknown_kind_and_direct_courses_have_no_false_check_claim (test_cache_observation_age.CacheObservationAgeTests.test_unannotated_unknown_kind_and_direct_courses_have_no_false_check_claim) (result={'checked_at': '2033-01-02T15:58:00Z', '_cache_observation_kind': 'check', 'direct_booking': True})",
+      "passed": true
+    },
+    {
+      "method": "test_cache_observation_age.CacheObservationAgeTests.test_unannotated_unknown_kind_and_direct_courses_have_no_false_check_claim",
+      "subtest": "test_unannotated_unknown_kind_and_direct_courses_have_no_false_check_claim (test_cache_observation_age.CacheObservationAgeTests.test_unannotated_unknown_kind_and_direct_courses_have_no_false_check_claim) (result={'checked_at': 'invalid', '_cache_observation_kind': 'snapshot', 'direct_booking': True, 'stale': True})",
+      "passed": true
+    },
+    {
+      "method": "test_cache_observation_age.CacheObservationAgeTests.test_unknown_snapshot_timestamp_does_not_claim_a_check_or_fresh_age",
+      "subtest": "test_unknown_snapshot_timestamp_does_not_claim_a_check_or_fresh_age (test_cache_observation_age.CacheObservationAgeTests.test_unknown_snapshot_timestamp_does_not_claim_a_check_or_fresh_age) (value='missing')",
+      "passed": true
+    },
+    {
+      "method": "test_cache_observation_age.CacheObservationAgeTests.test_unknown_snapshot_timestamp_does_not_claim_a_check_or_fresh_age",
+      "subtest": "test_unknown_snapshot_timestamp_does_not_claim_a_check_or_fresh_age (test_cache_observation_age.CacheObservationAgeTests.test_unknown_snapshot_timestamp_does_not_claim_a_check_or_fresh_age) (value='null')",
+      "passed": true
+    },
+    {
+      "method": "test_cache_observation_age.CacheObservationAgeTests.test_unknown_snapshot_timestamp_does_not_claim_a_check_or_fresh_age",
+      "subtest": "test_unknown_snapshot_timestamp_does_not_claim_a_check_or_fresh_age (test_cache_observation_age.CacheObservationAgeTests.test_unknown_snapshot_timestamp_does_not_claim_a_check_or_fresh_age) (value='false')",
+      "passed": true
+    },
+    {
+      "method": "test_cache_observation_age.CacheObservationAgeTests.test_unknown_snapshot_timestamp_does_not_claim_a_check_or_fresh_age",
+      "subtest": "test_unknown_snapshot_timestamp_does_not_claim_a_check_or_fresh_age (test_cache_observation_age.CacheObservationAgeTests.test_unknown_snapshot_timestamp_does_not_claim_a_check_or_fresh_age) (value='zero')",
+      "passed": true
+    },
+    {
+      "method": "test_cache_observation_age.CacheObservationAgeTests.test_unknown_snapshot_timestamp_does_not_claim_a_check_or_fresh_age",
+      "subtest": "test_unknown_snapshot_timestamp_does_not_claim_a_check_or_fresh_age (test_cache_observation_age.CacheObservationAgeTests.test_unknown_snapshot_timestamp_does_not_claim_a_check_or_fresh_age) (value='empty string')",
+      "passed": true
+    },
+    {
+      "method": "test_cache_observation_age.CacheObservationAgeTests.test_unknown_snapshot_timestamp_does_not_claim_a_check_or_fresh_age",
+      "subtest": "test_unknown_snapshot_timestamp_does_not_claim_a_check_or_fresh_age (test_cache_observation_age.CacheObservationAgeTests.test_unknown_snapshot_timestamp_does_not_claim_a_check_or_fresh_age) (value='empty list')",
+      "passed": true
+    },
+    {
+      "method": "test_cache_observation_age.CacheObservationAgeTests.test_unknown_snapshot_timestamp_does_not_claim_a_check_or_fresh_age",
+      "subtest": "test_unknown_snapshot_timestamp_does_not_claim_a_check_or_fresh_age (test_cache_observation_age.CacheObservationAgeTests.test_unknown_snapshot_timestamp_does_not_claim_a_check_or_fresh_age) (value='empty object')",
+      "passed": true
+    },
+    {
+      "method": "test_cache_observation_age.CacheObservationAgeTests.test_unknown_snapshot_timestamp_does_not_claim_a_check_or_fresh_age",
+      "subtest": "test_unknown_snapshot_timestamp_does_not_claim_a_check_or_fresh_age (test_cache_observation_age.CacheObservationAgeTests.test_unknown_snapshot_timestamp_does_not_claim_a_check_or_fresh_age) (value='true')",
+      "passed": true
+    },
+    {
+      "method": "test_cache_observation_age.CacheObservationAgeTests.test_unknown_snapshot_timestamp_does_not_claim_a_check_or_fresh_age",
+      "subtest": "test_unknown_snapshot_timestamp_does_not_claim_a_check_or_fresh_age (test_cache_observation_age.CacheObservationAgeTests.test_unknown_snapshot_timestamp_does_not_claim_a_check_or_fresh_age) (value='number')",
+      "passed": true
+    },
+    {
+      "method": "test_cache_observation_age.CacheObservationAgeTests.test_unknown_snapshot_timestamp_does_not_claim_a_check_or_fresh_age",
+      "subtest": "test_unknown_snapshot_timestamp_does_not_claim_a_check_or_fresh_age (test_cache_observation_age.CacheObservationAgeTests.test_unknown_snapshot_timestamp_does_not_claim_a_check_or_fresh_age) (value='list')",
+      "passed": true
+    },
+    {
+      "method": "test_cache_observation_age.CacheObservationAgeTests.test_unknown_snapshot_timestamp_does_not_claim_a_check_or_fresh_age",
+      "subtest": "test_unknown_snapshot_timestamp_does_not_claim_a_check_or_fresh_age (test_cache_observation_age.CacheObservationAgeTests.test_unknown_snapshot_timestamp_does_not_claim_a_check_or_fresh_age) (value='object')",
+      "passed": true
+    },
+    {
+      "method": "test_cache_observation_age.CacheObservationAgeTests.test_unknown_snapshot_timestamp_does_not_claim_a_check_or_fresh_age",
+      "subtest": "test_unknown_snapshot_timestamp_does_not_claim_a_check_or_fresh_age (test_cache_observation_age.CacheObservationAgeTests.test_unknown_snapshot_timestamp_does_not_claim_a_check_or_fresh_age) (value='malformed')",
+      "passed": true
+    },
+    {
+      "method": "test_cache_observation_age.CacheObservationAgeTests.test_unknown_snapshot_timestamp_does_not_claim_a_check_or_fresh_age",
+      "subtest": "test_unknown_snapshot_timestamp_does_not_claim_a_check_or_fresh_age (test_cache_observation_age.CacheObservationAgeTests.test_unknown_snapshot_timestamp_does_not_claim_a_check_or_fresh_age) (value='naive')",
+      "passed": true
+    }
+  ],
+  "failure_ids": [],
+  "error_ids": [],
+  "skip_reasons": [],
+  "app_modules_loaded": [
+    "app",
+    "app.cache_observations"
+  ],
+  "finished_at_utc": "2026-11-30T00:15:12.632476+00:00",
+  "log_sha256": "8229cf303fcfc36a78bd3724d23ea34ccba73ece5fed9c730b1a0adf532a899b",
+  "status_after": " M app/qt_golfhub_app.py\n M tests/test_startup_cache.py\n?? app/cache_observations.py\n",
+  "source_files_changed": [],
+  "test_unchanged": true,
+  "successful": true
+}

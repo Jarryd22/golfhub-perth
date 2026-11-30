@@ -1,0 +1,23 @@
+{
+  "date_perth": "2026-11-30",
+  "baseline_commit": "8198afad08f4cf6297c2a143d37484d44387d09f",
+  "baseline_root": "/workspace/golfhub-20261129",
+  "recommendation": "Proceed with parent-selected display-only observation adapter; subset persistence explicitly deferred",
+  "review_type": "Read-only design/source assessment, candidate tests pending parent",
+  "runtime_tests_run": 0,
+  "source_edits": 0,
+  "remote_actions": 0,
+  "denials": [],
+  "uncertain_actions": [],
+  "files": {
+    "/workspace/golfhub-20261129/app/shared_cache.py": "550cf1022e2d298a6121d4e37568b00ba0aa87ffb00c2f770ad30ec661f74eb2",
+    "/workspace/golfhub-20261129/app/qt_golfhub_app.py": "bbf50a775cfbfbe8e126fac8b0fd958545d7455567fc76d72e9aac5ff0cc7403",
+    "/workspace/golfhub-20261129/docs/qa/2026-11-29-course-identity/REPORT.md": "e4052b4f6c526c330b6c09a4d8da913516a68f7c2d64c0b89fe764bb1f7f008d",
+    "/workspace/golfhub-20261129/docs/IMPROVEMENT_BACKLOG.md": "6aa97d073bc34cba6a7724737fdf589737ac51c570684dce489bb7bea274b96c",
+    "/workspace/golfhub-20261128/docs/qa/2026-11-28-bundle-parity/REPORT.md": "46890cf26ac4da6ce953d2242c0a1ff3d8d6e921c19f6a8939b1d11d9107341a",
+    "/workspace/golfhub-20261128/docs/qa/2026-11-28-bundle-parity/desktop-probe/run-premerged-ui.py": "8fb12c9859f7cd252de10cf5355257421a4df6401252ec5daf662f669346051d",
+    "/workspace/golfhub-20261127/docs/qa/2026-11-27-subset-freshness/REPORT.md": "e076463ca25a3146be92a81084d734e68d15f979db1bc205b5b6a459aaa06fba"
+  },
+  "bundle_member_sha256": "8daa2ec70e1187936a14f2712c1eb72cad28d0562c10ebca978d1cddbc56ae10",
+  "report_sha256": "f3fee4fdf901f819dde3b429bb8ade8299a362476fb02bc37b84e26300cb2610"
+}

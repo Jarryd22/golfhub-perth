@@ -1,0 +1,95 @@
+{
+  "schema_version": 1,
+  "recorded_at_utc": "2026-11-30T00:09:10.372693+00:00",
+  "scope": "Read-only prior complete comparison reuse after fresh immutable-head verification, plus exact PR35 source delta/current relevant AST inspection. No reproduction/test/source changes.",
+  "current_source_ref_count": 38,
+  "prior_unchanged_source_refs": 37,
+  "new_source_ref": {
+    "name": "fix/desktop-cache-course-identity-20261129",
+    "sha": "8198afad08f4cf6297c2a143d37484d44387d09f"
+  },
+  "prior_subset_audit": {
+    "path": "/workspace/golfhub-20261127/docs/qa/2026-11-27-subset-freshness/repository-audit/subset-source-audit.json",
+    "sha256": "967b15f01134b5e7ef1782e7a6a67e3a8ca1f6126ca7368bd088a1a438a6f955",
+    "coverage": "37 non-data remote refs plus two known checkout Qt/shared-cache pairs (four files), recorded Nov27; immutable heads still unchanged."
+  },
+  "prior_bundle_diagnostics": {
+    "path": "/workspace/golfhub-20261128/docs/qa/2026-11-28-bundle-parity/REPORT.md",
+    "sha256": "46890cf26ac4da6ce953d2242c0a1ff3d8d6e921c19f6a8939b1d11d9107341a",
+    "scope": "Historical source and diagnostic evidence only; not rerun."
+  },
+  "current_functions": {
+    "app/shared_cache.py:make_snapshot": {
+      "line": 53,
+      "ast_sha256": "a08794504447e0a40e82b4444fe2fa68bea094075624eec38fdf7a44dfb4d579",
+      "same_as_PR34": true
+    },
+    "app/shared_cache.py:validate_snapshot": {
+      "line": 63,
+      "ast_sha256": "3674b9f919cbeabee811b551a1d27f7cf94a2f7a3b81229b6b0a62679df2fade",
+      "same_as_PR34": false
+    },
+    "app/shared_cache.py:save_local_snapshot": {
+      "line": 83,
+      "ast_sha256": "c5185bbf67f13fc3efb35a3296044d9db5d5ff4b0f831619a48b3c0523022bce",
+      "same_as_PR34": true
+    },
+    "app/shared_cache.py:load_local_snapshot": {
+      "line": 92,
+      "ast_sha256": "9c383064c9d393c293c2e92e54a89d4b064f250be1e93197e2cefb01174636d3",
+      "same_as_PR34": true
+    },
+    "app/shared_cache.py:fetch_shared_snapshot": {
+      "line": 100,
+      "ast_sha256": "08ea70cff4150eac5f3e26a8dddfd996f6da074359b22ad4f87992721ba2361f",
+      "same_as_PR34": true
+    },
+    "app/shared_cache.py:cache_age_label": {
+      "line": 123,
+      "ast_sha256": "22353e99a64ad5a5efefa6accbb61f3e0aed8c6070293e15468bda20a45b7873",
+      "same_as_PR34": true
+    },
+    "app/qt_golfhub_app.py:render_snapshot": {
+      "line": 1596,
+      "ast_sha256": "236290d677325b08494da0ff96ac795ce953157cfeaee4eb132ed32164c2c699",
+      "same_as_PR34": true
+    },
+    "app/qt_golfhub_app.py:render_snapshot_batch": {
+      "line": 1603,
+      "ast_sha256": "ff1e1db770307f2a3641ab054e25b44fa4cffca18aca572337bb4302182059e5",
+      "same_as_PR34": true
+    },
+    "app/qt_golfhub_app.py:scan_finished": {
+      "line": 1680,
+      "ast_sha256": "dea8a4b5cd6c1704fe157ca31985d37d8c26f919e47f266fd063aadfa55598fc",
+      "same_as_PR34": true
+    }
+  },
+  "PR35_delta": "Only validates string site_name at existing whole-payload validation boundary. No subset merge, observation timestamp, coverage adapter, UI, provider or workflow change.",
+  "current_source_findings": [
+    "scan_finished passes only returned results to make_snapshot then save_local_snapshot; same-date/same-round saved courses are not merged there.",
+    "save_local_snapshot writes payload wholesale through temp replace; no merge inside persistence.",
+    "Successful live render labels Live results - updated now. render_snapshot/render_snapshot_batch derive source age from snapshot generated_at.",
+    "PR34 cache_age_label guards unsupported generated_at; it does not distinguish per-course observation times."
+  ],
+  "existing_related_coverage": {
+    "PR19": "Results/nested-row shape validation; missing/null decorated_rows compatibility.",
+    "PR20": "Captured booking/display context, not subset preservation.",
+    "PR24": "Cancelled/failed live refresh retains prior display, avoids saving partial cancelled rows.",
+    "PR30": "Keeps valid shared data usable despite local persistence OSError; no merge.",
+    "PR34": "Malformed age metadata fallback, no per-course observation adaptation.",
+    "PR35": "String course identity validation, no subset/freshness integration.",
+    "archived_runtime_helpers": "Previously verified merge_snapshots/dated_results/needs_refresh and course_result time handling exist; pure diagnostic pass does not establish desktop wiring. Reuse identified semantics narrowly rather than substituting entire bundle/raw or public DTO schema."
+  },
+  "verdict": {
+    "new_competing_desktop_adapter_found": false,
+    "known_gap": "Desktop same-date/same-round subset preservation and per-course stale observation labels remain the documented reconciliation gap.",
+    "new_defect_claim": false,
+    "safe_next_scope": "Parent can evaluate a narrowly adapted existing helper/semantics with actual-entry-point fixtures for unqueried preservation, queried empty replacement, old observation time, date/holes isolation and cancellation. No policy/redesign recommendation from this audit.",
+    "limits": [
+      "No broader canonical-source completeness claim; historical Windows checkout3450207 integration remains unavailable within previously inspected known paths.",
+      "No provider/cache publication, installed-device, native lifecycle, booking or delivery validation.",
+      "Historical Windows cache_close remains unresolved; not reinvestigated here."
+    ]
+  }
+}
