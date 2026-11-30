@@ -1,4 +1,5 @@
 """Offscreen startup/fallback checks with actual files and intercepted scheduling."""
+from copy import deepcopy
 import io
 import json
 import os
@@ -620,3 +621,206 @@ class CacheAgeMetadataTests(unittest.TestCase):
         for path, original in saved.items():
             self.assertEqual(path.read_bytes(), original)
         self.assertFalse(cache.local_snapshot_path(dates[3], "18").exists())
+
+
+    def observation_card_texts(self, course="Araluen", parent=None):
+        self.window.show()
+        self.app.processEvents()
+        parent = parent or self.window.results_body
+        card = next(card for card in parent.findChildren(ui.ResultCard)
+                    if card.result.get("site_name") == course)
+        return card, [label.text() for label in card.findChildren(QLabel) if label.isVisible()]
+
+    def test_cached_course_labels_distinguish_old_observation_from_fresh_snapshot(self):
+        self.make_window()
+        next(row for row in self.window.course_rows if row.site.name == "Maylands").check.setChecked(True)
+        self.window.context = self.window.params()
+        now = datetime.now(timezone.utc)
+        recent = (now - timedelta(seconds=30)).isoformat()
+        old = (now - timedelta(hours=2, seconds=10)).isoformat()
+        payload = self.payload()
+        payload["generated_at"] = recent
+        payload["results"][0]["checked_at"] = recent
+        second = deepcopy(payload["results"][0])
+        second.update(site_name="Maylands", checked_at=old)
+        second["decorated_rows"] = [{"time": "8:00 am", "minutes": 480, "spots": 4}]
+        payload["results"].append(second)
+        before = deepcopy(payload)
+        self.window.render_snapshot(payload, "Shared cache")
+        araluen, fresh_labels = self.observation_card_texts()
+        maylands, old_labels = self.observation_card_texts("Maylands")
+        self.assertIn("Last checked less than a minute ago", fresh_labels)
+        self.assertIn("Last checked 2 hours ago", old_labels)
+        self.assertNotIn("Last checked less than a minute ago", old_labels)
+        self.assertEqual(self.headline(), "2 matching times")
+        self.assertEqual([row["minutes"] for row in araluen.rows + maylands.rows], [540, 480])
+        self.assertEqual(self.window.last_results, before["results"])
+        self.assertEqual(payload, before)
+
+    def test_lazy_day_keeps_observation_label_and_dated_booking_after_pending_edits(self):
+        self.make_window()
+        dates = [self.date, "2033-01-04"]
+        self.window.date.set_dates([QDate.fromString(date, "yyyy-MM-dd") for date in dates])
+        self.window.context = self.window.params()
+        submitted = deepcopy(self.window.context)
+        now = datetime.now(timezone.utc)
+        snapshots = {date: self.payload(date) for date in dates}
+        for index, payload in enumerate(snapshots.values()):
+            payload["generated_at"] = (now - timedelta(seconds=30)).isoformat()
+            payload["results"][0]["checked_at"] = (
+                now - (timedelta(seconds=30) if index == 0 else timedelta(hours=2, seconds=10))
+            ).isoformat()
+            payload["results"][0]["decorated_rows"][0]["source_url"] = (
+                f"https://example.invalid/row?date={dates[index]}&holes=18"
+            )
+        before = deepcopy(snapshots)
+        self.window.render_snapshot_batch(snapshots, {dates[0]: "Shared cache", dates[1]: "Saved on this device"})
+        self.assertFalse(self.window.day_sections[1]._built)
+        self.window.date.setDate(QDate(2033, 1, 9))
+        self.window.holes9.setChecked(True)
+        self.window.players.setCurrentText("Any")
+        self.window.time_preset.setCurrentText("Afternoon")
+        self.assertEqual(self.window.context, submitted)
+        later = self.window.day_sections[1]
+        with patch.object(self.window, "open_tee_time") as handoff:
+            later.set_expanded(True)
+            card, labels = self.observation_card_texts(parent=later)
+            self.assertIn("Last checked 2 hours ago", labels)
+            self.assertEqual(card.rows, before[dates[1]]["results"][0]["decorated_rows"])
+            books = [button for button in card.findChildren(QPushButton) if button.text() == "BOOK"]
+            self.assertEqual(len(books), 1)
+            self.assertIn("4 January 2033", books[0].accessibleName())
+            self.assertIn("18 holes", books[0].accessibleName())
+            books[0].click()
+        handoff.assert_called_once()
+        self.assertEqual(handoff.call_args.kwargs["context"], submitted)
+        result, row = handoff.call_args.args
+        self.assertEqual(result, before[dates[1]]["results"][0])
+        self.assertEqual(row["source_url"], "https://example.invalid/row?date=2033-01-04&holes=18")
+        self.assertEqual(self.headline(), "2 matching times across 2 days")
+        self.assertEqual(len(self.window.results_body.findChildren(ui.TeeTimeCard)), 2)
+        self.assertEqual(snapshots, before)
+
+    def test_invalid_naive_and_future_check_times_never_look_fresh(self):
+        self.make_window()
+        cases = [
+            (True, "Check time unavailable"),
+            (23, "Check time unavailable"),
+            (["timestamp"], "Check time unavailable"),
+            ({"epoch": 1}, "Check time unavailable"),
+            ("invalid timestamp", "Check time unavailable"),
+            ("2033-01-02T10:00:00", "Check time unavailable"),
+            ("9999-12-30T10:00:00+00:00", "Check time is in the future"),
+        ]
+        for checked_at, expected in cases:
+            with self.subTest(checked_at=checked_at):
+                payload = self.payload()
+                payload["generated_at"] = (datetime.now(timezone.utc) - timedelta(seconds=30)).isoformat()
+                payload["results"][0]["checked_at"] = checked_at
+                before = deepcopy(payload)
+                self.window.render_snapshot(payload, "Shared cache")
+                card, labels = self.observation_card_texts()
+                self.assertIn(expected, labels)
+                self.assertNotIn("Last checked less than a minute ago", labels)
+                self.assertEqual(card.rows, before["results"][0]["decorated_rows"])
+                self.assertEqual(self.headline(), "1 matching time")
+                self.assertEqual(payload, before)
+
+    def test_stale_courses_keep_saved_prefix_and_existing_timestamp_precedence(self):
+        self.make_window()
+        now = datetime.now(timezone.utc)
+        old = (now - timedelta(hours=2, seconds=10)).isoformat()
+        recent = (now - timedelta(seconds=30)).isoformat()
+        cases = [
+            ({"checked_at": old}, "Saved result - Last checked 2 hours ago"),
+            ({"stale_since": old}, "Saved result - Last checked 2 hours ago"),
+            ({"checked_at": recent, "stale_since": old}, "Saved result - Last checked less than a minute ago"),
+            ({"checked_at": "invalid", "stale_since": old}, "Saved result - Check time unavailable"),
+        ]
+        for fields, expected in cases:
+            with self.subTest(fields=fields):
+                payload = self.payload()
+                payload["generated_at"] = recent
+                payload["results"][0].update(stale=True, **fields)
+                before = deepcopy(payload)
+                self.window.render_snapshot(payload, "Saved on this device")
+                card, labels = self.observation_card_texts()
+                self.assertIn(expected, labels)
+                self.assertEqual(card.rows, before["results"][0]["decorated_rows"])
+                self.assertEqual(self.headline(), "1 matching time")
+                self.assertEqual(payload, before)
+
+    def test_snapshot_only_times_are_not_described_as_course_checks(self):
+        self.make_window()
+        now = datetime.now(timezone.utc)
+        cases = [
+            ((now - timedelta(seconds=30)).isoformat(), "Snapshot updated less than a minute ago"),
+            ((now - timedelta(hours=2, seconds=10)).isoformat(), "Snapshot updated 2 hours ago"),
+            (None, "Snapshot time unavailable"),
+            ("invalid timestamp", "Snapshot time unavailable"),
+            ("2033-01-02T10:00:00", "Snapshot time unavailable"),
+            ("9999-12-30T10:00:00+00:00", "Snapshot time is in the future"),
+        ]
+        for generated_at, expected in cases:
+            with self.subTest(generated_at=generated_at):
+                payload = self.payload()
+                payload["generated_at"] = generated_at
+                before = deepcopy(payload)
+                self.window.render_snapshot(payload, "Shared cache")
+                card, labels = self.observation_card_texts()
+                self.assertIn(expected, labels)
+                self.assertFalse(any(text.startswith("Last checked") for text in labels))
+                self.assertEqual(card.rows, before["results"][0]["decorated_rows"])
+                self.assertEqual(self.headline(), "1 matching time")
+                self.assertEqual(payload, before)
+
+    def test_direct_links_and_unannotated_live_results_make_no_observation_claim(self):
+        self.make_window()
+        direct = next(row for row in self.window.course_rows
+                      if row.site.provider == "direct" and "18" in row.site.holes)
+        direct.check.setChecked(True)
+        self.window.context = self.window.params()
+        payload = self.payload()
+        payload["results"].append({
+            "site_name": direct.site.name, "direct_booking": True, "hole_label": "18 holes",
+            "url": "https://example.invalid/official", "decorated_rows": [], "weather": None,
+            "error": None, "checked_at": (datetime.now(timezone.utc) - timedelta(hours=2)).isoformat(),
+            "stale": True,
+        })
+        before = deepcopy(payload)
+        self.window.render_snapshot(payload, "Shared cache")
+        self.window.show()
+        self.app.processEvents()
+        links = self.window.results_body.findChildren(ui.DirectCourseCard)
+        self.assertEqual(len(links), 1)
+        prefixes = ("Last checked", "Snapshot updated", "Check time", "Snapshot time", "Saved result - ")
+        self.assertFalse(any(label.text().startswith(prefixes) for label in links[0].findChildren(QLabel)))
+        self.assertEqual(payload, before)
+        live_results = self.payload()["results"]
+        live_before = deepcopy(live_results)
+        self.window.render_results(live_results, "Live refresh")
+        card, labels = self.observation_card_texts()
+        self.assertFalse(any(text.startswith(prefixes) for text in labels))
+        self.assertEqual(card.rows, live_before[0]["decorated_rows"])
+        self.assertEqual(self.headline(), "1 matching time")
+        self.assertEqual(live_results, live_before)
+
+    def test_saved_startup_shows_course_observation_without_rewriting_cached_metadata(self):
+        self.make_window()
+        now = datetime.now(timezone.utc)
+        payload = self.payload()
+        payload["generated_at"] = (now - timedelta(seconds=30)).isoformat()
+        payload["results"][0].update(checked_at=(now - timedelta(hours=2, seconds=10)).isoformat(), stale=True)
+        before = deepcopy(payload)
+        path = cache.save_local_snapshot(payload)
+        saved_bytes = path.read_bytes()
+        self.window.show_initial_cache()
+        self.schedule.assert_called_once_with(100)
+        card, labels = self.observation_card_texts()
+        self.assertIn("Saved result - Last checked 2 hours ago", labels)
+        self.assertEqual(card.rows, before["results"][0]["decorated_rows"])
+        self.assertEqual(self.headline(), "1 matching time")
+        self.assertEqual(self.window.last_results, before["results"])
+        self.assertEqual(cache.load_local_snapshot(self.date, "18"), before)
+        self.assertEqual(path.read_bytes(), saved_bytes)
+        self.assertEqual(payload, before)

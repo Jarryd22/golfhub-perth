@@ -1,0 +1,726 @@
+{
+  "case": "two9_any_fresh",
+  "spec": {
+    "holes": "9",
+    "players": "Any",
+    "days": 2,
+    "incoming": "fresh"
+  },
+  "source_sha256": {
+    "app/qt_golfhub_app.py": "bbf50a775cfbfbe8e126fac8b0fd958545d7455567fc76d72e9aac5ff0cc7403",
+    "app/shared_cache.py": "550cf1022e2d298a6121d4e37568b00ba0aa87ffb00c2f770ad30ec661f74eb2",
+    "app/golfhub_core.py": "9cf1a68e591357a5493f69e9df5ad7699c39b361e051531b4fda95a6d6c4ee41",
+    ".github/alerts-runtime.zip": "63d7b944607ff8ce29f293adb64d647cbb6636f227da63971c0c1a181cfdaf30"
+  },
+  "checks": [
+    {
+      "name": "Premerged fixture preserves both course identities and B observation time",
+      "passed": true,
+      "actual": null,
+      "known_gap": false
+    },
+    {
+      "name": "Find uses submitted date/round/player context",
+      "passed": true,
+      "actual": null,
+      "known_gap": false
+    },
+    {
+      "name": "Two-date second section is genuinely lazy before pending controls",
+      "passed": true,
+      "actual": null,
+      "known_gap": false
+    },
+    {
+      "name": "Rendered exact cards match merged nonempty courses across dates",
+      "passed": true,
+      "actual": [
+        {
+          "site": "Araluen",
+          "row": {
+            "time": "9:00 am",
+            "minutes": 540,
+            "spots": 4,
+            "source_url": "https://araluen.fixture.invalid/guests/bookings/ViewPublicTimesheet.msp?bookingResourceId=3000000&selectedDate=2026-11-29&feeGroupId=102808"
+          }
+        },
+        {
+          "site": "Maylands",
+          "row": {
+            "time": "8:00 am",
+            "minutes": 480,
+            "spots": 2,
+            "source_url": "https://maylands.fixture.invalid/guests/bookings/ViewPublicTimesheet.msp?bookingResourceId=3000000&selectedDate=2026-11-29&feeGroupId=100797"
+          }
+        },
+        {
+          "site": "Araluen",
+          "row": {
+            "time": "9:00 am",
+            "minutes": 540,
+            "spots": 4,
+            "source_url": "https://araluen.fixture.invalid/guests/bookings/ViewPublicTimesheet.msp?bookingResourceId=3000000&selectedDate=2026-11-30&feeGroupId=102808"
+          }
+        },
+        {
+          "site": "Maylands",
+          "row": {
+            "time": "8:00 am",
+            "minutes": 480,
+            "spots": 2,
+            "source_url": "https://maylands.fixture.invalid/guests/bookings/ViewPublicTimesheet.msp?bookingResourceId=3000000&selectedDate=2026-11-30&feeGroupId=100797"
+          }
+        }
+      ],
+      "known_gap": false
+    },
+    {
+      "name": "Pending controls do not replace submitted context",
+      "passed": true,
+      "actual": null,
+      "known_gap": false
+    },
+    {
+      "name": "Successful empty or failed-refresh fallback is consumed as prepared",
+      "passed": true,
+      "actual": null,
+      "known_gap": false
+    },
+    {
+      "name": "Carried B is visibly distinguished from newly checked data",
+      "passed": false,
+      "actual": [
+        {
+          "site": "Maylands",
+          "rows": [
+            {
+              "time": "8:00 am",
+              "minutes": 480,
+              "spots": 2,
+              "source_url": "https://maylands.fixture.invalid/guests/bookings/ViewPublicTimesheet.msp?bookingResourceId=3000000&selectedDate=2026-11-29&feeGroupId=100797"
+            }
+          ],
+          "result": {
+            "site_name": "Maylands",
+            "provider": "miclub",
+            "hole_label": "9 holes",
+            "url": "https://maylands.fixture.invalid/course",
+            "weather": null,
+            "error": null,
+            "decorated_rows": [
+              {
+                "time": "8:00 am",
+                "minutes": 480,
+                "spots": 2,
+                "source_url": "https://maylands.fixture.invalid/guests/bookings/ViewPublicTimesheet.msp?bookingResourceId=3000000&selectedDate=2026-11-29&feeGroupId=100797"
+              }
+            ],
+            "stale": true,
+            "stale_since": "2026-11-29T22:10:34.629549+00:00",
+            "stale_reason": "Carried older observation",
+            "checked_at": "2026-11-29T22:10:34.629549+00:00"
+          },
+          "labels": [
+            "Maylands",
+            "1 matching tee time - 9 holes",
+            "",
+            "Forecast unavailable",
+            "8:00 am",
+            "2 spots"
+          ]
+        },
+        {
+          "site": "Maylands",
+          "rows": [
+            {
+              "time": "8:00 am",
+              "minutes": 480,
+              "spots": 2,
+              "source_url": "https://maylands.fixture.invalid/guests/bookings/ViewPublicTimesheet.msp?bookingResourceId=3000000&selectedDate=2026-11-30&feeGroupId=100797"
+            }
+          ],
+          "result": {
+            "site_name": "Maylands",
+            "provider": "miclub",
+            "hole_label": "9 holes",
+            "url": "https://maylands.fixture.invalid/course",
+            "weather": null,
+            "error": null,
+            "decorated_rows": [
+              {
+                "time": "8:00 am",
+                "minutes": 480,
+                "spots": 2,
+                "source_url": "https://maylands.fixture.invalid/guests/bookings/ViewPublicTimesheet.msp?bookingResourceId=3000000&selectedDate=2026-11-30&feeGroupId=100797"
+              }
+            ],
+            "stale": true,
+            "stale_since": "2026-11-29T22:10:34.629549+00:00",
+            "stale_reason": "Carried older observation",
+            "checked_at": "2026-11-29T22:10:34.629549+00:00"
+          },
+          "labels": [
+            "Maylands",
+            "1 matching tee time - 9 holes",
+            "",
+            "Forecast unavailable",
+            "8:00 am",
+            "2 spots"
+          ]
+        }
+      ],
+      "known_gap": true
+    },
+    {
+      "name": "BOOK accessible label retains its own course/date/round",
+      "passed": true,
+      "actual": "Book: Araluen, 9:00 am, 9 holes, 29 November 2026",
+      "known_gap": false
+    },
+    {
+      "name": "Actual BOOK mouse click uses dated row URL instead of generic course URL",
+      "passed": true,
+      "actual": [
+        "https://araluen.fixture.invalid/guests/bookings/ViewPublicTimesheet.msp?bookingResourceId=3000000&selectedDate=2026-11-29&feeGroupId=102808"
+      ],
+      "known_gap": false
+    },
+    {
+      "name": "BOOK preserves submitted Any/manual or four-player plan after pending changes",
+      "passed": true,
+      "actual": null,
+      "known_gap": false
+    },
+    {
+      "name": "BOOK accessible label retains its own course/date/round",
+      "passed": true,
+      "actual": "Book: Maylands, 8:00 am, 9 holes, 29 November 2026",
+      "known_gap": false
+    },
+    {
+      "name": "Actual BOOK mouse click uses dated row URL instead of generic course URL",
+      "passed": true,
+      "actual": [
+        "https://maylands.fixture.invalid/guests/bookings/ViewPublicTimesheet.msp?bookingResourceId=3000000&selectedDate=2026-11-29&feeGroupId=100797"
+      ],
+      "known_gap": false
+    },
+    {
+      "name": "BOOK preserves submitted Any/manual or four-player plan after pending changes",
+      "passed": true,
+      "actual": null,
+      "known_gap": false
+    },
+    {
+      "name": "BOOK accessible label retains its own course/date/round",
+      "passed": true,
+      "actual": "Book: Araluen, 9:00 am, 9 holes, 30 November 2026",
+      "known_gap": false
+    },
+    {
+      "name": "Actual BOOK mouse click uses dated row URL instead of generic course URL",
+      "passed": true,
+      "actual": [
+        "https://araluen.fixture.invalid/guests/bookings/ViewPublicTimesheet.msp?bookingResourceId=3000000&selectedDate=2026-11-30&feeGroupId=102808"
+      ],
+      "known_gap": false
+    },
+    {
+      "name": "BOOK preserves submitted Any/manual or four-player plan after pending changes",
+      "passed": true,
+      "actual": null,
+      "known_gap": false
+    },
+    {
+      "name": "BOOK accessible label retains its own course/date/round",
+      "passed": true,
+      "actual": "Book: Maylands, 8:00 am, 9 holes, 30 November 2026",
+      "known_gap": false
+    },
+    {
+      "name": "Actual BOOK mouse click uses dated row URL instead of generic course URL",
+      "passed": true,
+      "actual": [
+        "https://maylands.fixture.invalid/guests/bookings/ViewPublicTimesheet.msp?bookingResourceId=3000000&selectedDate=2026-11-30&feeGroupId=100797"
+      ],
+      "known_gap": false
+    },
+    {
+      "name": "BOOK preserves submitted Any/manual or four-player plan after pending changes",
+      "passed": true,
+      "actual": null,
+      "known_gap": false
+    },
+    {
+      "name": "Every plan remains navigation-only with no hold scripts",
+      "passed": true,
+      "actual": null,
+      "known_gap": false
+    },
+    {
+      "name": "Read-only Find and BOOK leave all prepared cache files byte-identical",
+      "passed": true,
+      "actual": null,
+      "known_gap": false
+    },
+    {
+      "name": "No blocked provider, socket, booking-dialog or hold boundary was invoked",
+      "passed": true,
+      "actual": [],
+      "known_gap": false
+    },
+    {
+      "name": "Real cache worker ownership is released",
+      "passed": true,
+      "actual": null,
+      "known_gap": false
+    },
+    {
+      "name": "No callback exception through main shutdown",
+      "passed": true,
+      "actual": [],
+      "known_gap": false
+    },
+    {
+      "name": "Desktop and entire archive remain byte-identical",
+      "passed": true,
+      "actual": null,
+      "known_gap": false
+    }
+  ],
+  "states": {
+    "startup": {
+      "header": "SAVED CACHE / LESS THAN A MINUTE AGO",
+      "status": "2 matching tee times across 2 courses",
+      "labels": [
+        "2 matching times",
+        "2 availability feeds",
+        "0 official course links",
+        "Saved on this device - updated less than a minute ago",
+        "Araluen",
+        "1 matching tee time - 9 holes",
+        "",
+        "Forecast unavailable",
+        "9:00 am",
+        "4 spots",
+        "Maylands",
+        "1 matching tee time - 9 holes",
+        "",
+        "Forecast unavailable",
+        "8:00 am",
+        "2 spots"
+      ],
+      "cards": [
+        {
+          "site": "Araluen",
+          "rows": [
+            {
+              "time": "9:00 am",
+              "minutes": 540,
+              "spots": 4,
+              "source_url": "https://araluen.fixture.invalid/guests/bookings/ViewPublicTimesheet.msp?bookingResourceId=3000000&selectedDate=2026-11-29&feeGroupId=102808"
+            }
+          ],
+          "result": {
+            "site_name": "Araluen",
+            "provider": "miclub",
+            "hole_label": "9 holes",
+            "url": "https://araluen.fixture.invalid/course",
+            "weather": null,
+            "error": null,
+            "decorated_rows": [
+              {
+                "time": "9:00 am",
+                "minutes": 540,
+                "spots": 4,
+                "source_url": "https://araluen.fixture.invalid/guests/bookings/ViewPublicTimesheet.msp?bookingResourceId=3000000&selectedDate=2026-11-29&feeGroupId=102808"
+              }
+            ],
+            "checked_at": "2026-11-30T00:10:24.629571+00:00"
+          },
+          "labels": [
+            "Araluen",
+            "1 matching tee time - 9 holes",
+            "",
+            "Forecast unavailable",
+            "9:00 am",
+            "4 spots"
+          ]
+        },
+        {
+          "site": "Maylands",
+          "rows": [
+            {
+              "time": "8:00 am",
+              "minutes": 480,
+              "spots": 2,
+              "source_url": "https://maylands.fixture.invalid/guests/bookings/ViewPublicTimesheet.msp?bookingResourceId=3000000&selectedDate=2026-11-29&feeGroupId=100797"
+            }
+          ],
+          "result": {
+            "site_name": "Maylands",
+            "provider": "miclub",
+            "hole_label": "9 holes",
+            "url": "https://maylands.fixture.invalid/course",
+            "weather": null,
+            "error": null,
+            "decorated_rows": [
+              {
+                "time": "8:00 am",
+                "minutes": 480,
+                "spots": 2,
+                "source_url": "https://maylands.fixture.invalid/guests/bookings/ViewPublicTimesheet.msp?bookingResourceId=3000000&selectedDate=2026-11-29&feeGroupId=100797"
+              }
+            ],
+            "stale": true,
+            "stale_since": "2026-11-29T22:10:34.629549+00:00",
+            "stale_reason": "Carried older observation",
+            "checked_at": "2026-11-29T22:10:34.629549+00:00"
+          },
+          "labels": [
+            "Maylands",
+            "1 matching tee time - 9 holes",
+            "",
+            "Forecast unavailable",
+            "8:00 am",
+            "2 spots"
+          ]
+        }
+      ],
+      "context": {
+        "sites": [
+          "Araluen",
+          "Maylands"
+        ],
+        "date": "2026-11-29",
+        "dates": [
+          "2026-11-29"
+        ],
+        "holes": "9",
+        "from": 360,
+        "to": 690,
+        "players": null
+      }
+    },
+    "pending-controls-retained-results": {
+      "header": "SHARED CACHE / 2 OF 2 DAYS",
+      "status": "4 matching tee times across 2 days",
+      "labels": [
+        "4 matching times across 2 days",
+        "2 days with availability",
+        "0 official course links",
+        "2 of 2 dates loaded",
+        "Saved on this device - updated less than a minute ago",
+        "Araluen",
+        "1 matching tee time - 9 holes",
+        "",
+        "Forecast unavailable",
+        "9:00 am",
+        "4 spots",
+        "Maylands",
+        "1 matching tee time - 9 holes",
+        "",
+        "Forecast unavailable",
+        "8:00 am",
+        "2 spots",
+        "Saved on this device - updated less than a minute ago",
+        "Araluen",
+        "1 matching tee time - 9 holes",
+        "",
+        "Forecast unavailable",
+        "9:00 am",
+        "4 spots",
+        "Maylands",
+        "1 matching tee time - 9 holes",
+        "",
+        "Forecast unavailable",
+        "8:00 am",
+        "2 spots"
+      ],
+      "cards": [
+        {
+          "site": "Araluen",
+          "rows": [
+            {
+              "time": "9:00 am",
+              "minutes": 540,
+              "spots": 4,
+              "source_url": "https://araluen.fixture.invalid/guests/bookings/ViewPublicTimesheet.msp?bookingResourceId=3000000&selectedDate=2026-11-29&feeGroupId=102808"
+            }
+          ],
+          "result": {
+            "site_name": "Araluen",
+            "provider": "miclub",
+            "hole_label": "9 holes",
+            "url": "https://araluen.fixture.invalid/course",
+            "weather": null,
+            "error": null,
+            "decorated_rows": [
+              {
+                "time": "9:00 am",
+                "minutes": 540,
+                "spots": 4,
+                "source_url": "https://araluen.fixture.invalid/guests/bookings/ViewPublicTimesheet.msp?bookingResourceId=3000000&selectedDate=2026-11-29&feeGroupId=102808"
+              }
+            ],
+            "checked_at": "2026-11-30T00:10:24.629571+00:00"
+          },
+          "labels": [
+            "Araluen",
+            "1 matching tee time - 9 holes",
+            "",
+            "Forecast unavailable",
+            "9:00 am",
+            "4 spots"
+          ]
+        },
+        {
+          "site": "Maylands",
+          "rows": [
+            {
+              "time": "8:00 am",
+              "minutes": 480,
+              "spots": 2,
+              "source_url": "https://maylands.fixture.invalid/guests/bookings/ViewPublicTimesheet.msp?bookingResourceId=3000000&selectedDate=2026-11-29&feeGroupId=100797"
+            }
+          ],
+          "result": {
+            "site_name": "Maylands",
+            "provider": "miclub",
+            "hole_label": "9 holes",
+            "url": "https://maylands.fixture.invalid/course",
+            "weather": null,
+            "error": null,
+            "decorated_rows": [
+              {
+                "time": "8:00 am",
+                "minutes": 480,
+                "spots": 2,
+                "source_url": "https://maylands.fixture.invalid/guests/bookings/ViewPublicTimesheet.msp?bookingResourceId=3000000&selectedDate=2026-11-29&feeGroupId=100797"
+              }
+            ],
+            "stale": true,
+            "stale_since": "2026-11-29T22:10:34.629549+00:00",
+            "stale_reason": "Carried older observation",
+            "checked_at": "2026-11-29T22:10:34.629549+00:00"
+          },
+          "labels": [
+            "Maylands",
+            "1 matching tee time - 9 holes",
+            "",
+            "Forecast unavailable",
+            "8:00 am",
+            "2 spots"
+          ]
+        },
+        {
+          "site": "Araluen",
+          "rows": [
+            {
+              "time": "9:00 am",
+              "minutes": 540,
+              "spots": 4,
+              "source_url": "https://araluen.fixture.invalid/guests/bookings/ViewPublicTimesheet.msp?bookingResourceId=3000000&selectedDate=2026-11-30&feeGroupId=102808"
+            }
+          ],
+          "result": {
+            "site_name": "Araluen",
+            "provider": "miclub",
+            "hole_label": "9 holes",
+            "url": "https://araluen.fixture.invalid/course",
+            "weather": null,
+            "error": null,
+            "decorated_rows": [
+              {
+                "time": "9:00 am",
+                "minutes": 540,
+                "spots": 4,
+                "source_url": "https://araluen.fixture.invalid/guests/bookings/ViewPublicTimesheet.msp?bookingResourceId=3000000&selectedDate=2026-11-30&feeGroupId=102808"
+              }
+            ],
+            "checked_at": "2026-11-30T00:10:24.629571+00:00"
+          },
+          "labels": [
+            "Araluen",
+            "1 matching tee time - 9 holes",
+            "",
+            "Forecast unavailable",
+            "9:00 am",
+            "4 spots"
+          ]
+        },
+        {
+          "site": "Maylands",
+          "rows": [
+            {
+              "time": "8:00 am",
+              "minutes": 480,
+              "spots": 2,
+              "source_url": "https://maylands.fixture.invalid/guests/bookings/ViewPublicTimesheet.msp?bookingResourceId=3000000&selectedDate=2026-11-30&feeGroupId=100797"
+            }
+          ],
+          "result": {
+            "site_name": "Maylands",
+            "provider": "miclub",
+            "hole_label": "9 holes",
+            "url": "https://maylands.fixture.invalid/course",
+            "weather": null,
+            "error": null,
+            "decorated_rows": [
+              {
+                "time": "8:00 am",
+                "minutes": 480,
+                "spots": 2,
+                "source_url": "https://maylands.fixture.invalid/guests/bookings/ViewPublicTimesheet.msp?bookingResourceId=3000000&selectedDate=2026-11-30&feeGroupId=100797"
+              }
+            ],
+            "stale": true,
+            "stale_since": "2026-11-29T22:10:34.629549+00:00",
+            "stale_reason": "Carried older observation",
+            "checked_at": "2026-11-29T22:10:34.629549+00:00"
+          },
+          "labels": [
+            "Maylands",
+            "1 matching tee time - 9 holes",
+            "",
+            "Forecast unavailable",
+            "8:00 am",
+            "2 spots"
+          ]
+        }
+      ],
+      "context": {
+        "sites": [
+          "Araluen",
+          "Maylands"
+        ],
+        "date": "2026-11-29",
+        "dates": [
+          "2026-11-29",
+          "2026-11-30"
+        ],
+        "holes": "9",
+        "from": 360,
+        "to": 690,
+        "players": null
+      }
+    }
+  },
+  "book_events": [
+    {
+      "course": "Araluen",
+      "row_date": "2026-11-29",
+      "holes": "9",
+      "submitted_players": "Any",
+      "accessible_name": "Book: Araluen, 9:00 am, 9 holes, 29 November 2026",
+      "source_url": "https://araluen.fixture.invalid/guests/bookings/ViewPublicTimesheet.msp?bookingResourceId=3000000&selectedDate=2026-11-29&feeGroupId=102808",
+      "fallback_url": "https://araluen.fixture.invalid/course",
+      "counts_before": [
+        0,
+        0,
+        0
+      ],
+      "counts_after": [
+        1,
+        0,
+        0
+      ]
+    },
+    {
+      "course": "Maylands",
+      "row_date": "2026-11-29",
+      "holes": "9",
+      "submitted_players": "Any",
+      "accessible_name": "Book: Maylands, 8:00 am, 9 holes, 29 November 2026",
+      "source_url": "https://maylands.fixture.invalid/guests/bookings/ViewPublicTimesheet.msp?bookingResourceId=3000000&selectedDate=2026-11-29&feeGroupId=100797",
+      "fallback_url": "https://maylands.fixture.invalid/course",
+      "counts_before": [
+        1,
+        0,
+        0
+      ],
+      "counts_after": [
+        2,
+        0,
+        0
+      ]
+    },
+    {
+      "course": "Araluen",
+      "row_date": "2026-11-30",
+      "holes": "9",
+      "submitted_players": "Any",
+      "accessible_name": "Book: Araluen, 9:00 am, 9 holes, 30 November 2026",
+      "source_url": "https://araluen.fixture.invalid/guests/bookings/ViewPublicTimesheet.msp?bookingResourceId=3000000&selectedDate=2026-11-30&feeGroupId=102808",
+      "fallback_url": "https://araluen.fixture.invalid/course",
+      "counts_before": [
+        2,
+        0,
+        0
+      ],
+      "counts_after": [
+        3,
+        0,
+        0
+      ]
+    },
+    {
+      "course": "Maylands",
+      "row_date": "2026-11-30",
+      "holes": "9",
+      "submitted_players": "Any",
+      "accessible_name": "Book: Maylands, 8:00 am, 9 holes, 30 November 2026",
+      "source_url": "https://maylands.fixture.invalid/guests/bookings/ViewPublicTimesheet.msp?bookingResourceId=3000000&selectedDate=2026-11-30&feeGroupId=100797",
+      "fallback_url": "https://maylands.fixture.invalid/course",
+      "counts_before": [
+        3,
+        0,
+        0
+      ],
+      "counts_after": [
+        4,
+        0,
+        0
+      ]
+    }
+  ],
+  "plans": [],
+  "manual_choices": [],
+  "browser_calls": [
+    "https://araluen.fixture.invalid/guests/bookings/ViewPublicTimesheet.msp?bookingResourceId=3000000&selectedDate=2026-11-29&feeGroupId=102808",
+    "https://maylands.fixture.invalid/guests/bookings/ViewPublicTimesheet.msp?bookingResourceId=3000000&selectedDate=2026-11-29&feeGroupId=100797",
+    "https://araluen.fixture.invalid/guests/bookings/ViewPublicTimesheet.msp?bookingResourceId=3000000&selectedDate=2026-11-30&feeGroupId=102808",
+    "https://maylands.fixture.invalid/guests/bookings/ViewPublicTimesheet.msp?bookingResourceId=3000000&selectedDate=2026-11-30&feeGroupId=100797"
+  ],
+  "shared_requests": [
+    "https://raw.githubusercontent.com/Jarryd22/golfhub-perth/cache/public/cache/2026-11-29/9.json",
+    "https://raw.githubusercontent.com/Jarryd22/golfhub-perth/cache/public/cache/2026-11-29/9.json",
+    "https://raw.githubusercontent.com/Jarryd22/golfhub-perth/cache/public/cache/2026-11-30/9.json"
+  ],
+  "blocked_calls": [],
+  "execution_errors": [],
+  "callback_errors": [],
+  "completed": true,
+  "fixture_helper": {
+    "member": "app/cache_schema.py",
+    "sha256": "8daa2ec70e1187936a14f2712c1eb72cad28d0562c10ebca978d1cddbc56ae10",
+    "imports": [
+      "__future__",
+      "json",
+      "datetime",
+      "typing"
+    ],
+    "scope": "Exact member executed only to prepare fixtures; no extraction or service import; not integrated with desktop saves"
+  },
+  "saved_sha256_before": {
+    "2026-11-30/9.json": "fef5e45d4bd99e2ce302984e825c9ea4ede378005e07dedf3a2ae94d2fda89b5",
+    "2026-11-29/9.json": "53ec11add4143ae88ebfd5852ddf427108b9992b717923fca7c909c1f60e17e6"
+  },
+  "main_exit_code": 0,
+  "source_sha256_after": {
+    "app/qt_golfhub_app.py": "bbf50a775cfbfbe8e126fac8b0fd958545d7455567fc76d72e9aac5ff0cc7403",
+    "app/shared_cache.py": "550cf1022e2d298a6121d4e37568b00ba0aa87ffb00c2f770ad30ec661f74eb2",
+    "app/golfhub_core.py": "9cf1a68e591357a5493f69e9df5ad7699c39b361e051531b4fda95a6d6c4ee41",
+    ".github/alerts-runtime.zip": "63d7b944607ff8ce29f293adb64d647cbb6636f227da63971c0c1a181cfdaf30"
+  }
+}

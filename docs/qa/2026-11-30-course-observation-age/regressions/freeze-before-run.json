@@ -1,0 +1,29 @@
+{
+  "files_sha256": {
+    "test_cache_observation_age.py": "58a1055f736af1622ddf49eb822d4c7a0006f6504e50d6d3b9869acd19506cbf",
+    "run-regressions.py": "e2c55a8f60980d39dbe13ce05848031896c68f55392845c97f1947c0f3b659e5"
+  },
+  "methods": [
+    "test_timestamp_precedence_keeps_check_and_snapshot_wording_distinct",
+    "test_falsy_course_timestamps_preserve_runtime_fallback_precedence",
+    "test_truthy_malformed_course_timestamps_never_become_fresh_snapshot_age",
+    "test_unknown_snapshot_timestamp_does_not_claim_a_check_or_fresh_age",
+    "test_minute_hour_boundaries_preserve_existing_grammar_without_expiry",
+    "test_equivalent_aware_offsets_keep_elapsed_age_across_perth_midnight",
+    "test_any_future_time_is_explicit_without_a_grace_period",
+    "test_saved_result_prefix_keeps_valid_unknown_and_future_meanings",
+    "test_unannotated_unknown_kind_and_direct_courses_have_no_false_check_claim",
+    "test_annotations_replace_spoofed_kind_on_copies_without_changing_rows_or_metadata",
+    "test_provider_error_result_reports_check_time_without_success_wording",
+    "test_extreme_aware_offset_conversion_returns_unavailable_instead_of_raising",
+    "test_absent_or_empty_results_remain_empty"
+  ],
+  "expected_subtests": 84,
+  "execution_status": "not run; waiting for parent adapter-ready notice",
+  "archived_contract_sha256": "8daa2ec70e1187936a14f2712c1eb72cad28d0562c10ebca978d1cddbc56ae10",
+  "read_only_contracts": {
+    "timestamp": "def timestamp(value):\r\n    try:\r\n        stamp = datetime.fromisoformat(value.replace('Z', '+00:00'))\r\n        return stamp.astimezone(timezone.utc) if stamp.tzinfo else None\r\n    except (AttributeError, TypeError, ValueError):\r\n        return None",
+    "dated_results": "def dated_results(payload):\r\n    \"\"\"Carry the actual observation time through partial cache merges.\"\"\"\r\n    return [dict(result, checked_at=(result.get('checked_at') or\r\n            result.get('stale_since') or payload.get('generated_at')))\r\n            for result in payload.get('results', [])]"
+  },
+  "archive_sha256": "63d7b944607ff8ce29f293adb64d647cbb6636f227da63971c0c1a181cfdaf30"
+}
