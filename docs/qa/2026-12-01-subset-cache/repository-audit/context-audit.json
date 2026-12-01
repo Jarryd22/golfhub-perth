@@ -1,0 +1,150 @@
+{
+  "schema_version": 1,
+  "status": "complete",
+  "recorded_at_utc": "2026-12-01T00:22:27.610839+00:00",
+  "scope": "Fresh read-only remote branch/open-PR/non-PR-issue/update-repository/release metadata, immutable-source evidence reuse, exact PR36 subset-save coverage review and known-worktree preservation. No tests/app imports/provider/cache-health/CI or remote mutations. Evidence written only in this scratch directory.",
+  "source_observation_start_utc": "2026-12-01T00:20:25.044Z",
+  "source_observation_end_utc": "2026-12-01T00:20:25.418Z",
+  "main": "25de15b65af6f9dcad4a4d13788fb87ab976df31",
+  "branch_count": 41,
+  "non_data_source_ref_count": 39,
+  "open_PR_count": 34,
+  "open_drafts": 34,
+  "draft_numbers": [
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21,
+    22,
+    23,
+    24,
+    25,
+    26,
+    27,
+    28,
+    29,
+    30,
+    31,
+    32,
+    33,
+    34,
+    35,
+    36
+  ],
+  "open_non_PR_issues": 0,
+  "PR36": {
+    "number": 36,
+    "state": "open",
+    "draft": true,
+    "merged": false,
+    "head": "305523bffe8d92cb74258269757b8c59e48fc091",
+    "base": "8198afad08f4cf6297c2a143d37484d44387d09f"
+  },
+  "comparison_to_Nov30_prepublication_inventory": {
+    "new_branches": [
+      {
+        "name": "fix/desktop-course-observation-age-20261130",
+        "sha": "305523bffe8d92cb74258269757b8c59e48fc091"
+      }
+    ],
+    "removed_branches": [],
+    "changed_branch_heads": [
+      {
+        "name": "cache",
+        "before": "631debd1a3ea4e18bd613916b02a5de7fc992718",
+        "after": "df36892072ce256495309e44f859f5508ba264cf"
+      },
+      {
+        "name": "news",
+        "before": "d841507bfc56252e0eb4be390a69a5e8698e4517",
+        "after": "c038576926541a700180337cecc0e166775986ea"
+      }
+    ],
+    "changed_existing_source_heads": [],
+    "new_PRs": [
+      36
+    ],
+    "changed_existing_PR_head_base_draft_state_title": []
+  },
+  "comparison_to_Nov30_final_publication": "Only expected PR36/305523b addition; exact current PR36 head/base/open/draft/unmerged status matches completed Nov30 publication. No later source repair found.",
+  "source_coverage": {
+    "evidence": "subset-save-coverage.json",
+    "sha256": "32d067be965da396b4e73f1b8a1bdb9762250979259be2651aaf24bdf2c97545",
+    "previous38source_heads_unchanged": true,
+    "PR36_runtime_diff": "PR36-runtime-diff.txt",
+    "runtime_diff_sha256": "2f765a8208772174ac5282938e3a871f8ab6e7f4ade21cafd6d512197759dd74",
+    "finding": "PR36 cached-card observation-time display adapter is present. scan_finished and six shared-cache functions remain AST-identical toPR35; no competing desktop subset/live-save adapter. The known overwrite gap remains source-visible.",
+    "scope": "Nine current functions compared to exactPR35; previous complete branch/known-source audit reused rather than exhaustively rescanning identical blobs. No new reproduction claimed."
+  },
+  "update_repositories": {
+    "evidence": "update-repos.json",
+    "sha256": "dddf43f73b18e5d0e8ea08d09db1f94271282bd893bf1eb803035f528822776d",
+    "observation_window_perth": "2026-12-01 08:20:39\u201308:20:49",
+    "result": "Zero changes versusNov30 across both default heads/README-onlytrees/READMEidentities/repository metadata/designatedlatest/all11release records/order. Windows5.1.17 andAndroid0.1.19; Android0.1.8 first-listed only.",
+    "scope": "10 successful approved connector metadata reads by delegated auditor. Pinned README content reused; no release assets/updater/device checks."
+  },
+  "preservation": {
+    "evidence": "local-preservation.json",
+    "sha256": "68c7e6f3ab3db6934cde0441ce2f3cdfd90a516bbb998e985d8034c28c695f33",
+    "original_HEAD_status_14files_match": true,
+    "Nov27_through30_clean_exact_worktrees": true,
+    "workflow5_byte_identity": true,
+    "archive_identity": true
+  },
+  "instructions": {
+    "searched_paths": [
+      "/workspace/golfhub-20261130",
+      "/workspace/.agents",
+      "/workspace/.codex"
+    ],
+    "root_AGENTS_exists": false,
+    "matches": [],
+    "rg_exit": 1,
+    "new_source_instruction_paths": [],
+    "named_guides": "Parent explicitly resolved Nov27; not reopened."
+  },
+  "workflow_scope": "All5 workflow bytes unchanged fromPR35/previous reviewed trigger configuration. Normal fix/desktop-* push/PR and cachePR tests remain separate from main-only productionpush paths, independent schedules/manual dispatch and alert-specific workflow_run chain. No workflow/CI execution/query performed.",
+  "prior_evidence_not_rerun": [
+    "Nov27:85regressions and10real-main journeys117assertions102pass15fail.",
+    "Nov28:27purebundle diagnostics;7validatorcases4differences;4premerged desktopcases82/86;11datedBOOKhandoffs.",
+    "Nov29PR35:377aggregate passes and35/35actual-main assertions; identity guard only.",
+    "Nov30PR36:397aggregate passes, sameharness82/86\u219286/86, frozenQt22/28\u219228/28,13puremethods84subcases; display-only age adapter."
+  ],
+  "remaining_limits": [
+    "Same-date/same-round selected-subset successful live saves still overwrite unqueried saved course results; this is an existing confirmed gap requiring compatible adaptation and real-entry-point regressions.",
+    "No-card coverage, idle label aging and canonical desktop/mobile/runtime/release integration remain open.",
+    "Archived helper semantics are established prior work; full raw snapshot/public DTO schema substitution is not justified.",
+    "Historical Windows cache_close unresolved; no repeated Linux diagnosis or weakened tests.",
+    "No installed Windows/Android/native UI, provider/live availability/cache health, booking/hold/browser, notification delivery, updater/signature/assets, or weather-horizon validation."
+  ],
+  "restrictions_respected": [
+    "No denied production-history endpoint, restricted release manifest asset, restricted temp directory, optional encoded branch endpoint or denied docs-onlyPR route retried/rerouted.",
+    "No tests/runtime/ZIPexecution/provider/cachehealthwatch/CI/workflowdispatch.",
+    "No source/worktree/remote changes, merge/deploy/release/security/credentials/forcepush/spend/outreach/livebooking/delivery."
+  ],
+  "pagination": {
+    "per_page": 100,
+    "branches_returned": 41,
+    "pulls_returned": 34,
+    "issues_including_prs_returned": 34,
+    "each_page_below_limit": true
+  },
+  "failed_actions": [],
+  "denials": [],
+  "blockers": []
+}

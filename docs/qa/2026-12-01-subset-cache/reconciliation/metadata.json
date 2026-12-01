@@ -1,0 +1,28 @@
+{
+  "date_perth": "2026-12-01",
+  "baseline_commit": "305523bffe8d92cb74258269757b8c59e48fc091",
+  "root": "/workspace/golfhub-20261130",
+  "files": {
+    "/workspace/golfhub-20261130/app/qt_golfhub_app.py": "c62ca6fe6cfaf409e49c387a456dd2ffb333b167de249ffc22178a79414a8b78",
+    "/workspace/golfhub-20261130/app/shared_cache.py": "550cf1022e2d298a6121d4e37568b00ba0aa87ffb00c2f770ad30ec661f74eb2",
+    "/workspace/golfhub-20261130/app/cache_observations.py": "5ce443ea9e47900e0aa527ee8570aecd2b16346e13ccbf575d94d70e2538a98e",
+    "/workspace/golfhub-20261130/app/golfhub_core.py": "9cf1a68e591357a5493f69e9df5ad7699c39b361e051531b4fda95a6d6c4ee41",
+    "/workspace/golfhub-20261130/docs/qa/2026-11-30-course-observation-age/REPORT.md": "a491634ead83b4f5a7f12b14aacced7eea8236e90a88a66fa8a502e5f81ce799",
+    "/workspace/golfhub-20261128/docs/qa/2026-11-28-bundle-parity/contract-tests/run-contract.py": "02bf93bf0f8f0f89a1c78a0c4ca39aeaf027c06319c8c853c3e67eb4f0691515"
+  },
+  "members": {
+    "app/cache_schema.py": "8daa2ec70e1187936a14f2712c1eb72cad28d0562c10ebca978d1cddbc56ae10",
+    "app/golfhub_core.py": "d3b21cd5975342182ccc3945af7feb48ab4cbb76898aa6234551dd2c96225945",
+    "service/checker_gate.py": "1f7b74ea34843ab516f9f7716ef011347095366aaa9587e8e81bc3990c26f5c0",
+    "service/push_worker.py": "8970222d32d76efcdfe64d45364fdda94721e5fa8a3d8c23be7c8b385b9b7104"
+  },
+  "runtime_tests": 0,
+  "source_edits": 0,
+  "remote_actions": 0,
+  "denials": [],
+  "report_sha256": "e27968bff283b2ded1ccb3c597c265203edbde44fafe7cc7b239d3ddbd97f9ca",
+  "decisions": [
+    "Retained falsy unknown-age record under a new envelope: conservative no-save vs reviewed representation",
+    "Future prior observation versus current checked-empty: keep existing ordering vs explicit correction"
+  ]
+}

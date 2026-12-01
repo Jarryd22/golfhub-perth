@@ -1,0 +1,10 @@
+{
+  "script_sha256": "fd621a01d59aba8307c081cc738172fddbe411474a12a85c2a06edb13b023f70",
+  "baseline_root": "/workspace/golfhub-20261130",
+  "baseline_head": "305523bffe8d92cb74258269757b8c59e48fc091",
+  "case_count": 11,
+  "prior_attempt": "baseline/summary.json",
+  "prior_script": "run-entrypoint.v1.py",
+  "prior_script_sha256": "cafbfde9ccd52328640f0d68a32c0c8823b79c8ae279300438d406a20e0ba648",
+  "correction": "One live-error wording oracle corrected from Availability incomplete to the existing explicit Availability could not be checked status. All other checks unchanged. Initial result retained: 138/174 pass, 36 failed including this fixture assertion; no execution/callback errors."
+}

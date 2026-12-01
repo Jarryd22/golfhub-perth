@@ -1,0 +1,199 @@
+{
+  "baseline_head": "305523bffe8d92cb74258269757b8c59e48fc091",
+  "script_sha256": "fd621a01d59aba8307c081cc738172fddbe411474a12a85c2a06edb13b023f70",
+  "counts": {
+    "cases": 11,
+    "assertions": 174,
+    "passed": 139,
+    "failed": 35,
+    "execution_errors": 0
+  },
+  "cases": [
+    {
+      "case": "subset_fresh_a",
+      "assertions": 16,
+      "passed": 11,
+      "failed_checks": [
+        "Unqueried course retains saved row and original observation",
+        "Offline Find retains expected saved row",
+        "Offline retained course shows original age despite new envelope",
+        "Offline BOOK reaches intercepted dated row handoff once",
+        "BOOK retains submitted group time round and date after pending edits"
+      ],
+      "source_before_after_equal": true,
+      "source_matches_clean_PR36": true,
+      "result_matches_summary": true,
+      "completed": true,
+      "callback_errors": [],
+      "execution_errors": [],
+      "book_handoffs": 0
+    },
+    {
+      "case": "subset_empty_a",
+      "assertions": 16,
+      "passed": 11,
+      "failed_checks": [
+        "Unqueried course retains saved row and original observation",
+        "Offline Find retains expected saved row",
+        "Offline retained course shows original age despite new envelope",
+        "Offline BOOK reaches intercepted dated row handoff once",
+        "BOOK retains submitted group time round and date after pending edits"
+      ],
+      "source_before_after_equal": true,
+      "source_matches_clean_PR36": true,
+      "result_matches_summary": true,
+      "completed": true,
+      "callback_errors": [],
+      "execution_errors": [],
+      "book_handoffs": 0
+    },
+    {
+      "case": "refresh_b",
+      "assertions": 15,
+      "passed": 14,
+      "failed_checks": [
+        "Unqueried course retains saved row and original observation"
+      ],
+      "source_before_after_equal": true,
+      "source_matches_clean_PR36": true,
+      "result_matches_summary": true,
+      "completed": true,
+      "callback_errors": [],
+      "execution_errors": [],
+      "book_handoffs": 1
+    },
+    {
+      "case": "empty_b",
+      "assertions": 14,
+      "passed": 13,
+      "failed_checks": [
+        "Unqueried course retains saved row and original observation"
+      ],
+      "source_before_after_equal": true,
+      "source_matches_clean_PR36": true,
+      "result_matches_summary": true,
+      "completed": true,
+      "callback_errors": [],
+      "execution_errors": [],
+      "book_handoffs": 0
+    },
+    {
+      "case": "provider_error_b",
+      "assertions": 18,
+      "passed": 11,
+      "failed_checks": [
+        "Failed B saves prior-good row marked stale rather than empty error",
+        "Unqueried course retains saved row and original observation",
+        "Offline Find retains expected saved row",
+        "Offline retained course shows original age despite new envelope",
+        "Offline fallback warning identifies saved result",
+        "Offline BOOK reaches intercepted dated row handoff once",
+        "BOOK retains submitted group time round and date after pending edits"
+      ],
+      "source_before_after_equal": true,
+      "source_matches_clean_PR36": true,
+      "result_matches_summary": true,
+      "completed": true,
+      "callback_errors": [],
+      "execution_errors": [],
+      "book_handoffs": 0
+    },
+    {
+      "case": "cancel_a",
+      "assertions": 16,
+      "passed": 16,
+      "failed_checks": [],
+      "source_before_after_equal": true,
+      "source_matches_clean_PR36": true,
+      "result_matches_summary": true,
+      "completed": true,
+      "callback_errors": [],
+      "execution_errors": [],
+      "book_handoffs": 1
+    },
+    {
+      "case": "scan_failure_a",
+      "assertions": 15,
+      "passed": 15,
+      "failed_checks": [],
+      "source_before_after_equal": true,
+      "source_matches_clean_PR36": true,
+      "result_matches_summary": true,
+      "completed": true,
+      "callback_errors": [],
+      "execution_errors": [],
+      "book_handoffs": 1
+    },
+    {
+      "case": "other_date",
+      "assertions": 16,
+      "passed": 11,
+      "failed_checks": [
+        "Unqueried course retains saved row and original observation",
+        "Offline Find retains expected saved row",
+        "Offline retained course shows original age despite new envelope",
+        "Offline BOOK reaches intercepted dated row handoff once",
+        "BOOK retains submitted group time round and date after pending edits"
+      ],
+      "source_before_after_equal": true,
+      "source_matches_clean_PR36": true,
+      "result_matches_summary": true,
+      "completed": true,
+      "callback_errors": [],
+      "execution_errors": [],
+      "book_handoffs": 0
+    },
+    {
+      "case": "other_holes",
+      "assertions": 16,
+      "passed": 11,
+      "failed_checks": [
+        "Unqueried course retains saved row and original observation",
+        "Offline Find retains expected saved row",
+        "Offline retained course shows original age despite new envelope",
+        "Offline BOOK reaches intercepted dated row handoff once",
+        "BOOK retains submitted group time round and date after pending edits"
+      ],
+      "source_before_after_equal": true,
+      "source_matches_clean_PR36": true,
+      "result_matches_summary": true,
+      "completed": true,
+      "callback_errors": [],
+      "execution_errors": [],
+      "book_handoffs": 0
+    },
+    {
+      "case": "cold_a",
+      "assertions": 15,
+      "passed": 15,
+      "failed_checks": [],
+      "source_before_after_equal": true,
+      "source_matches_clean_PR36": true,
+      "result_matches_summary": true,
+      "completed": true,
+      "callback_errors": [],
+      "execution_errors": [],
+      "book_handoffs": 1
+    },
+    {
+      "case": "unknown_carried_b",
+      "assertions": 17,
+      "passed": 11,
+      "failed_checks": [
+        "Protected outcome preserves every original saved file byte",
+        "Unknown carried B timestamp is not invented",
+        "Offline Find retains expected saved row",
+        "Offline unknown course age stays unavailable",
+        "Offline BOOK reaches intercepted dated row handoff once",
+        "BOOK retains submitted group time round and date after pending edits"
+      ],
+      "source_before_after_equal": true,
+      "source_matches_clean_PR36": true,
+      "result_matches_summary": true,
+      "completed": true,
+      "callback_errors": [],
+      "execution_errors": [],
+      "book_handoffs": 0
+    }
+  ]
+}

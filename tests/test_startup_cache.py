@@ -203,6 +203,57 @@ class CachedStartupTests(unittest.TestCase):
         self.assertTrue(self.window.header_status.text().startswith("SAVED CACHE /"))
         self.assertEqual(self.path.read_bytes(), original)
 
+    def test_live_subset_save_keeps_other_course_for_later_offline_filter(self):
+        now = datetime.now(timezone.utc)
+        old = (now - timedelta(hours=2, seconds=10)).isoformat()
+        maylands = self.result(site_name="Maylands", checked_at=old,
+                               decorated_rows=[{"time": "8:00 am", "minutes": 480, "spots": 4,
+                                                "source_url": f"https://example.invalid/Maylands?date={self.date}&holes=18"},
+                                               {"time": "11:00 am", "minutes": 660, "spots": 1}])
+        previous = self.snapshot(self.result(checked_at=old), maylands)
+        self.write_raw(previous)
+        self.window.players.setCurrentText("4")
+        self.window.context = self.window.params()
+        fresh = self.result(decorated_rows=[{"time": "9:00 am", "minutes": 540, "spots": 4}])
+        original_fresh = deepcopy(fresh)
+        self.window.scan_finished([fresh], False)
+        self.assertEqual(self.window.last_results, [original_fresh])
+        self.assertEqual(self.headline(), "1 matching time")
+        self.assertEqual(self.window.header_status.text(), "LIVE RESULTS / UPDATED NOW")
+        saved = cache.load_local_snapshot(self.date, "18")
+        retained = next(result for result in saved["results"] if result["site_name"] == "Maylands")
+        self.assertEqual(retained, maylands)
+        self.assertEqual(len(retained["decorated_rows"]), 2)
+        self.window.set_all(False)
+        next(row for row in self.window.course_rows if row.site.name == "Maylands").check.setChecked(True)
+        self.window.context = self.window.params()
+        saved_bytes = self.path.read_bytes()
+        with patch.object(self.window, "search_live", side_effect=AssertionError("Saved rows must avoid live recovery")):
+            self.window.cache_finished({self.date: None})
+        self.assertEqual(self.headline(), "1 matching time")
+        self.assertTrue(self.window.header_status.text().startswith("SAVED CACHE /"))
+        card = next(card for card in self.window.results_body.findChildren(ui.ResultCard)
+                    if card.result["site_name"] == "Maylands")
+        self.assertEqual([row["minutes"] for row in card.rows], [480])
+        self.assertIn("Last checked 2 hours ago", [label.text() for label in card.findChildren(QLabel)])
+        self.assertEqual(self.path.read_bytes(), saved_bytes)
+        self.assertEqual(fresh, original_fresh)
+
+    def test_unknown_carried_age_leaves_saved_bytes_while_live_results_remain_visible(self):
+        previous = self.snapshot(self.result(site_name="Maylands",
+                                             decorated_rows=[{"time": "8:00 am", "minutes": 480, "spots": 4}]))
+        previous["generated_at"] = None
+        self.write_raw(previous)
+        original = self.path.read_bytes()
+        self.window.context = self.window.params()
+        fresh = self.result(decorated_rows=[{"time": "9:00 am", "minutes": 540, "spots": 4}])
+        self.window.scan_finished([fresh], False)
+        self.assertEqual(self.path.read_bytes(), original)
+        self.assertEqual(cache.load_local_snapshot(self.date, "18"), previous)
+        self.assertEqual(self.window.last_results, [fresh])
+        self.assertEqual(self.headline(), "1 matching time")
+        self.assertEqual(self.window.header_status.text(), "LIVE RESULTS / UPDATED NOW")
+
 
 class StartupSearchSchedulingTests(unittest.TestCase):
     """Accepted searches supersede startup work without changing other timers."""
@@ -314,7 +365,7 @@ class StartupSearchSchedulingTests(unittest.TestCase):
         self.save.assert_called_once()
         payload = self.save.call_args.args[0]
         self.assertEqual((payload["date"], payload["holes"]), ("2033-01-03", "18"))
-        self.assertEqual(payload["results"], [self.result()])
+        self.assertEqual(payload["results"], [dict(self.result(), checked_at=payload["generated_at"])])
         self.assertEqual((self.window.context["date"], self.window.context["holes"], self.window.context["players"]),
                          ("2033-01-03", "18", 4))
         self.assertEqual(len(self.threads), 1)

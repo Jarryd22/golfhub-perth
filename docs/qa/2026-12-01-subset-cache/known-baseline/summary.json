@@ -1,0 +1,642 @@
+{
+  "root": "/workspace/golfhub-20261201",
+  "commit": "305523bffe8d92cb74258269757b8c59e48fc091",
+  "cases": [
+    {
+      "case": "subset_fresh_a",
+      "command": [
+        "/workspace/golfhub-perth/.venv/bin/python",
+        "-X",
+        "faulthandler",
+        "/workspace/scratch/golfhub-20261201-subset-cache/repro-known-subset.py",
+        "--root",
+        "/workspace/golfhub-20261201",
+        "--output",
+        "/workspace/scratch/golfhub-20261201-subset-cache/known-baseline/subset_fresh_a",
+        "--case",
+        "subset_fresh_a"
+      ],
+      "exit_code": 0,
+      "result": {
+        "case": "subset_fresh_a",
+        "entrypoint": "app.qt_golfhub_app.main()",
+        "checks": [
+          {
+            "name": "Startup saved A and B rows usable",
+            "passed": true,
+            "actual": null
+          },
+          {
+            "name": "Refresh action enabled",
+            "passed": true,
+            "actual": null
+          },
+          {
+            "name": "Only selected course/date/round queried",
+            "passed": true,
+            "actual": [
+              {
+                "site": "Araluen",
+                "date": "2026-11-28",
+                "holes": "18",
+                "from": 360,
+                "to": 690,
+                "players": 4
+              }
+            ]
+          },
+          {
+            "name": "Submitted group and time reach worker boundary",
+            "passed": true,
+            "actual": [
+              {
+                "site": "Araluen",
+                "date": "2026-11-28",
+                "holes": "18",
+                "from": 360,
+                "to": 690,
+                "players": 4
+              }
+            ]
+          },
+          {
+            "name": "Queried course gets new row",
+            "passed": true,
+            "actual": {
+              "decorated_rows": [
+                {
+                  "minutes": 540,
+                  "source_url": "https://example.invalid/araluen/2026-11-28/18/new",
+                  "spots": 4,
+                  "time": "9:00 am"
+                }
+              ],
+              "error": null,
+              "hole_label": "18 holes",
+              "site_name": "Araluen",
+              "url": "https://example.invalid/araluen/2026-11-28/18/new",
+              "weather": null
+            }
+          },
+          {
+            "name": "Unqueried course retains saved row",
+            "passed": false,
+            "actual": [
+              "Araluen"
+            ]
+          },
+          {
+            "name": "Unrelated date and round files byte-identical",
+            "passed": true,
+            "actual": null
+          },
+          {
+            "name": "Offline B-only Find retains old saved row",
+            "passed": false,
+            "actual": []
+          },
+          {
+            "name": "Offline B not falsely labelled just refreshed",
+            "passed": false,
+            "actual": "SAVED CACHE / LESS THAN A MINUTE AGO"
+          },
+          {
+            "name": "Offline Find does not launch extra live queries",
+            "passed": true,
+            "actual": null
+          },
+          {
+            "name": "Worker owners released",
+            "passed": true,
+            "actual": null
+          },
+          {
+            "name": "No browser handoff",
+            "passed": true,
+            "actual": null
+          },
+          {
+            "name": "Qt callbacks do not raise through app shutdown",
+            "passed": true,
+            "actual": []
+          }
+        ],
+        "states": {
+          "startup": {
+            "header": "SAVED CACHE / 2 HOURS AGO",
+            "status": "2 matching tee times across 2 courses",
+            "labels": [
+              {
+                "object": "SummaryValue",
+                "text": "2 matching times"
+              },
+              {
+                "object": "",
+                "text": "2 availability feeds"
+              },
+              {
+                "object": "",
+                "text": "0 official course links"
+              },
+              {
+                "object": "SourceBadge",
+                "text": "Saved on this device - updated 2 hours ago"
+              },
+              {
+                "object": "ResultTitle",
+                "text": "Araluen"
+              },
+              {
+                "object": "Muted",
+                "text": "1 matching tee time - 18 holes"
+              },
+              {
+                "object": "Muted",
+                "text": "Snapshot updated 2 hours ago"
+              },
+              {
+                "object": "WeatherIcon",
+                "text": ""
+              },
+              {
+                "object": "WeatherTitle",
+                "text": "Forecast unavailable"
+              },
+              {
+                "object": "TeeTimeValue",
+                "text": "8:00 am"
+              },
+              {
+                "object": "Muted",
+                "text": "4 spots"
+              },
+              {
+                "object": "ResultTitle",
+                "text": "Maylands"
+              },
+              {
+                "object": "Muted",
+                "text": "1 matching tee time - 18 holes"
+              },
+              {
+                "object": "Muted",
+                "text": "Snapshot updated 2 hours ago"
+              },
+              {
+                "object": "WeatherIcon",
+                "text": ""
+              },
+              {
+                "object": "WeatherTitle",
+                "text": "Forecast unavailable"
+              },
+              {
+                "object": "TeeTimeValue",
+                "text": "8:00 am"
+              },
+              {
+                "object": "Muted",
+                "text": "4 spots"
+              }
+            ],
+            "results": [
+              {
+                "site_name": "Araluen",
+                "url": "https://example.invalid/araluen/2026-11-28/18/saved",
+                "hole_label": "18 holes",
+                "error": null,
+                "weather": null,
+                "decorated_rows": [
+                  {
+                    "time": "8:00 am",
+                    "minutes": 480,
+                    "spots": 4,
+                    "source_url": "https://example.invalid/araluen/2026-11-28/18/saved"
+                  }
+                ]
+              },
+              {
+                "site_name": "Maylands",
+                "url": "https://example.invalid/maylands/2026-11-28/18/saved",
+                "hole_label": "18 holes",
+                "error": null,
+                "weather": null,
+                "decorated_rows": [
+                  {
+                    "time": "8:00 am",
+                    "minutes": 480,
+                    "spots": 4,
+                    "source_url": "https://example.invalid/maylands/2026-11-28/18/saved"
+                  }
+                ]
+              }
+            ],
+            "cards": [
+              {
+                "site": "Araluen",
+                "rows": [
+                  {
+                    "time": "8:00 am",
+                    "minutes": 480,
+                    "spots": 4,
+                    "source_url": "https://example.invalid/araluen/2026-11-28/18/saved"
+                  }
+                ],
+                "labels": [
+                  {
+                    "object": "ResultTitle",
+                    "text": "Araluen"
+                  },
+                  {
+                    "object": "Muted",
+                    "text": "1 matching tee time - 18 holes"
+                  },
+                  {
+                    "object": "Muted",
+                    "text": "Snapshot updated 2 hours ago"
+                  },
+                  {
+                    "object": "WeatherIcon",
+                    "text": ""
+                  },
+                  {
+                    "object": "WeatherTitle",
+                    "text": "Forecast unavailable"
+                  },
+                  {
+                    "object": "TeeTimeValue",
+                    "text": "8:00 am"
+                  },
+                  {
+                    "object": "Muted",
+                    "text": "4 spots"
+                  }
+                ],
+                "stale": null,
+                "stale_since": null
+              },
+              {
+                "site": "Maylands",
+                "rows": [
+                  {
+                    "time": "8:00 am",
+                    "minutes": 480,
+                    "spots": 4,
+                    "source_url": "https://example.invalid/maylands/2026-11-28/18/saved"
+                  }
+                ],
+                "labels": [
+                  {
+                    "object": "ResultTitle",
+                    "text": "Maylands"
+                  },
+                  {
+                    "object": "Muted",
+                    "text": "1 matching tee time - 18 holes"
+                  },
+                  {
+                    "object": "Muted",
+                    "text": "Snapshot updated 2 hours ago"
+                  },
+                  {
+                    "object": "WeatherIcon",
+                    "text": ""
+                  },
+                  {
+                    "object": "WeatherTitle",
+                    "text": "Forecast unavailable"
+                  },
+                  {
+                    "object": "TeeTimeValue",
+                    "text": "8:00 am"
+                  },
+                  {
+                    "object": "Muted",
+                    "text": "4 spots"
+                  }
+                ],
+                "stale": null,
+                "stale_since": null
+              }
+            ],
+            "context": {
+              "date": "2026-11-28",
+              "dates": [
+                "2026-11-28"
+              ],
+              "holes": "18",
+              "from": 360,
+              "to": 690,
+              "players": 4
+            },
+            "selected_sites": [
+              "Araluen",
+              "Maylands"
+            ]
+          },
+          "after-live": {
+            "header": "LIVE RESULTS / UPDATED NOW",
+            "status": "1 matching tee time across 1 course",
+            "labels": [
+              {
+                "object": "SummaryValue",
+                "text": "1 matching time"
+              },
+              {
+                "object": "",
+                "text": "1 availability feeds"
+              },
+              {
+                "object": "",
+                "text": "0 official course links"
+              },
+              {
+                "object": "SourceBadge",
+                "text": "Live results - updated now"
+              },
+              {
+                "object": "ResultTitle",
+                "text": "Araluen"
+              },
+              {
+                "object": "Muted",
+                "text": "1 matching tee time - 18 holes"
+              },
+              {
+                "object": "WeatherIcon",
+                "text": ""
+              },
+              {
+                "object": "WeatherTitle",
+                "text": "Forecast unavailable"
+              },
+              {
+                "object": "TeeTimeValue",
+                "text": "9:00 am"
+              },
+              {
+                "object": "Muted",
+                "text": "4 spots"
+              }
+            ],
+            "results": [
+              {
+                "decorated_rows": [
+                  {
+                    "minutes": 540,
+                    "source_url": "https://example.invalid/araluen/2026-11-28/18/new",
+                    "spots": 4,
+                    "time": "9:00 am"
+                  }
+                ],
+                "error": null,
+                "hole_label": "18 holes",
+                "site_name": "Araluen",
+                "url": "https://example.invalid/araluen/2026-11-28/18/new",
+                "weather": null
+              }
+            ],
+            "cards": [
+              {
+                "site": "Araluen",
+                "rows": [
+                  {
+                    "minutes": 540,
+                    "source_url": "https://example.invalid/araluen/2026-11-28/18/new",
+                    "spots": 4,
+                    "time": "9:00 am"
+                  }
+                ],
+                "labels": [
+                  {
+                    "object": "ResultTitle",
+                    "text": "Araluen"
+                  },
+                  {
+                    "object": "Muted",
+                    "text": "1 matching tee time - 18 holes"
+                  },
+                  {
+                    "object": "WeatherIcon",
+                    "text": ""
+                  },
+                  {
+                    "object": "WeatherTitle",
+                    "text": "Forecast unavailable"
+                  },
+                  {
+                    "object": "TeeTimeValue",
+                    "text": "9:00 am"
+                  },
+                  {
+                    "object": "Muted",
+                    "text": "4 spots"
+                  }
+                ],
+                "stale": null,
+                "stale_since": null
+              }
+            ],
+            "context": {
+              "date": "2026-11-28",
+              "dates": [
+                "2026-11-28"
+              ],
+              "holes": "18",
+              "from": 360,
+              "to": 690,
+              "players": 4
+            },
+            "selected_sites": [
+              "Araluen"
+            ]
+          },
+          "offline-find": {
+            "header": "SAVED CACHE / LESS THAN A MINUTE AGO",
+            "status": "0 matching tee times across 0 courses",
+            "labels": [
+              {
+                "object": "SummaryValue",
+                "text": "0 matching times"
+              },
+              {
+                "object": "",
+                "text": "0 availability feeds"
+              },
+              {
+                "object": "",
+                "text": "0 official course links"
+              },
+              {
+                "object": "SourceBadge",
+                "text": "Saved on this device - updated less than a minute ago"
+              },
+              {
+                "object": "EmptyTitle",
+                "text": "Find a round that fits your day"
+              },
+              {
+                "object": "Muted",
+                "text": "No live tee times matched these filters. Try Any time or Any players, or use Refresh Live."
+              },
+              {
+                "object": "EmptyTitle",
+                "text": "Find a round that fits your day"
+              },
+              {
+                "object": "Muted",
+                "text": "No results were returned for the selected courses."
+              }
+            ],
+            "results": [],
+            "cards": [],
+            "context": {
+              "date": "2026-11-28",
+              "dates": [
+                "2026-11-28"
+              ],
+              "holes": "18",
+              "from": 360,
+              "to": 690,
+              "players": 4
+            },
+            "selected_sites": [
+              "Maylands"
+            ]
+          }
+        },
+        "fetch_calls": [
+          {
+            "site": "Araluen",
+            "date": "2026-11-28",
+            "holes": "18",
+            "from": 360,
+            "to": 690,
+            "players": 4
+          }
+        ],
+        "shared_requests": [
+          "https://raw.githubusercontent.com/Jarryd22/golfhub-perth/cache/public/cache/2026-11-28/18.json",
+          "https://raw.githubusercontent.com/Jarryd22/golfhub-perth/cache/public/cache/2026-11-28/18.json"
+        ],
+        "execution_errors": [],
+        "callback_errors": [],
+        "browser_calls": [],
+        "source_sha256": {
+          "app/qt_golfhub_app.py": "c62ca6fe6cfaf409e49c387a456dd2ffb333b167de249ffc22178a79414a8b78",
+          "app/shared_cache.py": "550cf1022e2d298a6121d4e37568b00ba0aa87ffb00c2f770ad30ec661f74eb2",
+          "app/golfhub_core.py": "9cf1a68e591357a5493f69e9df5ad7699c39b361e051531b4fda95a6d6c4ee41"
+        },
+        "after_files": {
+          "2026-11-29/18.json": {
+            "schema": 1,
+            "generated_at": "2026-11-30T22:30:22.460104+00:00",
+            "date": "2026-11-29",
+            "holes": "18",
+            "results": [
+              {
+                "site_name": "Araluen",
+                "url": "https://example.invalid/araluen/2026-11-29/18/saved",
+                "hole_label": "18 holes",
+                "error": null,
+                "weather": null,
+                "decorated_rows": [
+                  {
+                    "time": "8:00 am",
+                    "minutes": 480,
+                    "spots": 4,
+                    "source_url": "https://example.invalid/araluen/2026-11-29/18/saved"
+                  }
+                ]
+              },
+              {
+                "site_name": "Maylands",
+                "url": "https://example.invalid/maylands/2026-11-29/18/saved",
+                "hole_label": "18 holes",
+                "error": null,
+                "weather": null,
+                "decorated_rows": [
+                  {
+                    "time": "8:00 am",
+                    "minutes": 480,
+                    "spots": 4,
+                    "source_url": "https://example.invalid/maylands/2026-11-29/18/saved"
+                  }
+                ]
+              }
+            ]
+          },
+          "2026-11-28/18.json": {
+            "schema": 1,
+            "generated_at": "2026-12-01T00:30:32+00:00",
+            "date": "2026-11-28",
+            "holes": "18",
+            "results": [
+              {
+                "decorated_rows": [
+                  {
+                    "minutes": 540,
+                    "source_url": "https://example.invalid/araluen/2026-11-28/18/new",
+                    "spots": 4,
+                    "time": "9:00 am"
+                  }
+                ],
+                "error": null,
+                "hole_label": "18 holes",
+                "site_name": "Araluen",
+                "url": "https://example.invalid/araluen/2026-11-28/18/new",
+                "weather": null
+              }
+            ]
+          },
+          "2026-11-28/9.json": {
+            "schema": 1,
+            "generated_at": "2026-11-30T22:30:22.460104+00:00",
+            "date": "2026-11-28",
+            "holes": "9",
+            "results": [
+              {
+                "site_name": "Araluen",
+                "url": "https://example.invalid/araluen/2026-11-28/9/saved",
+                "hole_label": "9 holes",
+                "error": null,
+                "weather": null,
+                "decorated_rows": [
+                  {
+                    "time": "8:00 am",
+                    "minutes": 480,
+                    "spots": 4,
+                    "source_url": "https://example.invalid/araluen/2026-11-28/9/saved"
+                  }
+                ]
+              },
+              {
+                "site_name": "Maylands",
+                "url": "https://example.invalid/maylands/2026-11-28/9/saved",
+                "hole_label": "9 holes",
+                "error": null,
+                "weather": null,
+                "decorated_rows": [
+                  {
+                    "time": "8:00 am",
+                    "minutes": 480,
+                    "spots": 4,
+                    "source_url": "https://example.invalid/maylands/2026-11-28/9/saved"
+                  }
+                ]
+              }
+            ]
+          }
+        },
+        "main_exit_code": 0
+      }
+    }
+  ],
+  "counts": {
+    "cases": 1,
+    "checks": 13,
+    "passed": 10,
+    "failed": 3,
+    "execution_errors": 0
+  }
+}
