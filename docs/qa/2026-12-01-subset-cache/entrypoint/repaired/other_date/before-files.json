@@ -1,0 +1,122 @@
+{
+  "2026-12-03/18.json": {
+    "schema": 1,
+    "generated_at": "2026-11-30T22:32:19.080575+00:00",
+    "date": "2026-12-03",
+    "holes": "18",
+    "results": [
+      {
+        "site_name": "Araluen",
+        "provider": "miclub",
+        "url": "https://example.invalid/araluen/course",
+        "hole_label": "18 holes",
+        "error": null,
+        "weather": null,
+        "decorated_rows": [
+          {
+            "time": "8:00 am",
+            "minutes": 480,
+            "spots": 4,
+            "source_url": "https://example.invalid/araluen/2026-12-03/18/saved"
+          }
+        ]
+      },
+      {
+        "site_name": "Maylands",
+        "provider": "miclub",
+        "url": "https://example.invalid/maylands/course",
+        "hole_label": "18 holes",
+        "error": null,
+        "weather": null,
+        "decorated_rows": [
+          {
+            "time": "8:00 am",
+            "minutes": 480,
+            "spots": 4,
+            "source_url": "https://example.invalid/maylands/2026-12-03/18/saved"
+          }
+        ]
+      }
+    ]
+  },
+  "2026-12-02/9.json": {
+    "schema": 1,
+    "generated_at": "2026-11-30T22:32:19.080575+00:00",
+    "date": "2026-12-02",
+    "holes": "9",
+    "results": [
+      {
+        "site_name": "Araluen",
+        "provider": "miclub",
+        "url": "https://example.invalid/araluen/course",
+        "hole_label": "9 holes",
+        "error": null,
+        "weather": null,
+        "decorated_rows": [
+          {
+            "time": "8:00 am",
+            "minutes": 480,
+            "spots": 4,
+            "source_url": "https://example.invalid/araluen/2026-12-02/9/saved"
+          }
+        ]
+      },
+      {
+        "site_name": "Maylands",
+        "provider": "miclub",
+        "url": "https://example.invalid/maylands/course",
+        "hole_label": "9 holes",
+        "error": null,
+        "weather": null,
+        "decorated_rows": [
+          {
+            "time": "8:00 am",
+            "minutes": 480,
+            "spots": 4,
+            "source_url": "https://example.invalid/maylands/2026-12-02/9/saved"
+          }
+        ]
+      }
+    ]
+  },
+  "2026-12-02/18.json": {
+    "schema": 1,
+    "generated_at": "2026-11-30T22:32:19.080575+00:00",
+    "date": "2026-12-02",
+    "holes": "18",
+    "results": [
+      {
+        "site_name": "Araluen",
+        "provider": "miclub",
+        "url": "https://example.invalid/araluen/course",
+        "hole_label": "18 holes",
+        "error": null,
+        "weather": null,
+        "decorated_rows": [
+          {
+            "time": "8:00 am",
+            "minutes": 480,
+            "spots": 4,
+            "source_url": "https://example.invalid/araluen/2026-12-02/18/saved"
+          }
+        ]
+      },
+      {
+        "site_name": "Maylands",
+        "provider": "miclub",
+        "url": "https://example.invalid/maylands/course",
+        "hole_label": "18 holes",
+        "error": null,
+        "weather": null,
+        "decorated_rows": [
+          {
+            "time": "8:00 am",
+            "minutes": 480,
+            "spots": 4,
+            "source_url": "https://example.invalid/maylands/2026-12-02/18/saved"
+          }
+        ]
+      }
+    ]
+  }
+}

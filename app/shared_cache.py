@@ -15,6 +15,7 @@ from pathlib import Path
 from typing import Any
 
 from app.golfhub_core import APP_ROOT
+from app.cache_observations import dated_results, timestamp
 
 
 CACHE_SCHEMA = 1
@@ -95,6 +96,44 @@ def load_local_snapshot(date_str: str, hole_type: str) -> dict[str, Any] | None:
         return validate_snapshot(json.loads(path.read_text(encoding="utf-8")), date_str, hole_type)
     except (OSError, ValueError, TypeError, json.JSONDecodeError):
         return None
+
+
+# merge_snapshots preserves the verified runtime helper from
+# alerts-runtime.zip/app/cache_schema.py (SHA256
+# 8daa2ec70e1187936a14f2712c1eb72cad28d0562c10ebca978d1cddbc56ae10).
+def merge_snapshots(previous, incoming):
+    """Merge per course; a failed/newly published cache must not erase good data."""
+    if not previous or (previous.get('date'), str(previous.get('holes'))) != (
+            incoming.get('date'), str(incoming.get('holes'))):
+        return dict(incoming, results=dated_results(incoming))
+    merged = {r['site_name']: r for r in dated_results(previous)}
+    for fresh in dated_results(incoming):
+        name = fresh['site_name']
+        prior = merged.get(name)
+        if prior:
+            old_time = timestamp(prior.get('checked_at'))
+            new_time = timestamp(fresh.get('checked_at'))
+            if fresh.get('error') and not prior.get('error'):
+                fresh = dict(prior, stale=True, stale_reason=str(fresh['error']),
+                             last_refresh_attempt_at=incoming.get('generated_at'))
+            elif old_time and (not new_time or old_time > new_time):
+                continue
+        merged[name] = fresh
+    return dict(incoming, results=list(merged.values()))
+
+
+def make_live_snapshot(date_str: str, hole_type: str, results: list[dict[str, Any]]) -> dict[str, Any]:
+    """Preserve other observations when saving a completed desktop live subset."""
+    incoming = validate_snapshot(make_snapshot(date_str, hole_type, results), date_str, hole_type)
+    previous = load_local_snapshot(date_str, hole_type)
+    if previous is None:
+        return incoming
+    merged = merge_snapshots(previous, incoming)
+    # A falsy carried time would inherit the new envelope time on the next read.
+    # Decline this best-effort save rather than invent freshness or lose old data.
+    if any(not result.get("checked_at") for result in merged["results"]):
+        raise ValueError("Cannot preserve an unknown course observation time")
+    return validate_snapshot(merged, date_str, hole_type)
 
 
 def fetch_shared_snapshot(date_str: str, hole_type: str, timeout: int = 5) -> dict[str, Any] | None:

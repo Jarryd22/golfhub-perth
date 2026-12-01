@@ -1,0 +1,116 @@
+{
+  "2026-11-29/18.json": {
+    "schema": 1,
+    "generated_at": "2026-11-30T22:30:22.460104+00:00",
+    "date": "2026-11-29",
+    "holes": "18",
+    "results": [
+      {
+        "site_name": "Araluen",
+        "url": "https://example.invalid/araluen/2026-11-29/18/saved",
+        "hole_label": "18 holes",
+        "error": null,
+        "weather": null,
+        "decorated_rows": [
+          {
+            "time": "8:00 am",
+            "minutes": 480,
+            "spots": 4,
+            "source_url": "https://example.invalid/araluen/2026-11-29/18/saved"
+          }
+        ]
+      },
+      {
+        "site_name": "Maylands",
+        "url": "https://example.invalid/maylands/2026-11-29/18/saved",
+        "hole_label": "18 holes",
+        "error": null,
+        "weather": null,
+        "decorated_rows": [
+          {
+            "time": "8:00 am",
+            "minutes": 480,
+            "spots": 4,
+            "source_url": "https://example.invalid/maylands/2026-11-29/18/saved"
+          }
+        ]
+      }
+    ]
+  },
+  "2026-11-28/9.json": {
+    "schema": 1,
+    "generated_at": "2026-11-30T22:30:22.460104+00:00",
+    "date": "2026-11-28",
+    "holes": "9",
+    "results": [
+      {
+        "site_name": "Araluen",
+        "url": "https://example.invalid/araluen/2026-11-28/9/saved",
+        "hole_label": "9 holes",
+        "error": null,
+        "weather": null,
+        "decorated_rows": [
+          {
+            "time": "8:00 am",
+            "minutes": 480,
+            "spots": 4,
+            "source_url": "https://example.invalid/araluen/2026-11-28/9/saved"
+          }
+        ]
+      },
+      {
+        "site_name": "Maylands",
+        "url": "https://example.invalid/maylands/2026-11-28/9/saved",
+        "hole_label": "9 holes",
+        "error": null,
+        "weather": null,
+        "decorated_rows": [
+          {
+            "time": "8:00 am",
+            "minutes": 480,
+            "spots": 4,
+            "source_url": "https://example.invalid/maylands/2026-11-28/9/saved"
+          }
+        ]
+      }
+    ]
+  },
+  "2026-11-28/18.json": {
+    "schema": 1,
+    "generated_at": "2026-11-30T22:30:22.460104+00:00",
+    "date": "2026-11-28",
+    "holes": "18",
+    "results": [
+      {
+        "site_name": "Araluen",
+        "url": "https://example.invalid/araluen/2026-11-28/18/saved",
+        "hole_label": "18 holes",
+        "error": null,
+        "weather": null,
+        "decorated_rows": [
+          {
+            "time": "8:00 am",
+            "minutes": 480,
+            "spots": 4,
+            "source_url": "https://example.invalid/araluen/2026-11-28/18/saved"
+          }
+        ]
+      },
+      {
+        "site_name": "Maylands",
+        "url": "https://example.invalid/maylands/2026-11-28/18/saved",
+        "hole_label": "18 holes",
+        "error": null,
+        "weather": null,
+        "decorated_rows": [
+          {
+            "time": "8:00 am",
+            "minutes": 480,
+            "spots": 4,
+            "source_url": "https://example.invalid/maylands/2026-11-28/18/saved"
+          }
+        ]
+      }
+    ]
+  }
+}

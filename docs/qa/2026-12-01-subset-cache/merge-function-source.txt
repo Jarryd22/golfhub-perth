@@ -1,0 +1,19 @@
+def merge_snapshots(previous, incoming):
+    """Merge per course; a failed/newly published cache must not erase good data."""
+    if not previous or (previous.get('date'), str(previous.get('holes'))) != (
+            incoming.get('date'), str(incoming.get('holes'))):
+        return dict(incoming, results=dated_results(incoming))
+    merged = {r['site_name']: r for r in dated_results(previous)}
+    for fresh in dated_results(incoming):
+        name = fresh['site_name']
+        prior = merged.get(name)
+        if prior:
+            old_time = timestamp(prior.get('checked_at'))
+            new_time = timestamp(fresh.get('checked_at'))
+            if fresh.get('error') and not prior.get('error'):
+                fresh = dict(prior, stale=True, stale_reason=str(fresh['error']),
+                             last_refresh_attempt_at=incoming.get('generated_at'))
+            elif old_time and (not new_time or old_time > new_time):
+                continue
+        merged[name] = fresh
+    return dict(incoming, results=list(merged.values()))

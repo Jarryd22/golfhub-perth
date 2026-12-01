@@ -1,0 +1,13 @@
+{
+  "compressed_logs": [],
+  "note": "Only logs with trailing whitespace compressed; decompression reproduces original exact bytes. All scratch originals retained. Other logs copied byte-for-byte.",
+  "compressed_evidence": [
+    {
+      "original": "repository-audit/PR36-runtime-diff.txt",
+      "preserved_as": "repository-audit/PR36-runtime-diff.txt.gz",
+      "raw_sha256": "2f765a8208772174ac5282938e3a871f8ab6e7f4ade21cafd6d512197759dd74",
+      "bytes": 10890,
+      "reason": "Seven whitespace-only diff context lines rejected by first whole-staged whitespace check; exact raw diff preserved by gzip."
+    }
+  ]
+}

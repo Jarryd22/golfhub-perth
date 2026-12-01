@@ -1,0 +1,14 @@
+{
+  "changed_existing_functions": [
+    "test_startup_cache.py:StartupSearchSchedulingTests.assert_live_context_survives_startup"
+  ],
+  "removed_existing_functions": [],
+  "added_functions_in_existing_modules": [
+    "test_startup_cache.py:CachedStartupTests.test_live_subset_save_keeps_other_course_for_later_offline_filter",
+    "test_startup_cache.py:CachedStartupTests.test_unknown_carried_age_leaves_saved_bytes_while_live_results_remain_visible"
+  ],
+  "test_file_sha256": {
+    "test_cache_subset_merge.py": "98c4f8386681dbab646ed7fd5c73a2f16612183fdc112c345fa077f76c14eed5",
+    "test_startup_cache.py": "f46da3374f25f8605267cfe67f61efb5f92262db295fc5ab138abf6537f2f82a"
+  }
+}

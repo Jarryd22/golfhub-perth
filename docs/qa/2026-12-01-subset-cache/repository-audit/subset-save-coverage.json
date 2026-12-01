@@ -1,0 +1,97 @@
+{
+  "schema_version": 1,
+  "recorded_at_utc": "2026-12-01T00:21:48.138221+00:00",
+  "scope": "Read-only immutable-source comparison reuse plus exact new PR36 runtime delta and nine relevant function ASTs. No reproduction/test/import/provider/worktree changes.",
+  "current_source_refs": 39,
+  "previous_source_refs_unchanged": 38,
+  "prior_audit": {
+    "path": "/workspace/golfhub-20261130/docs/qa/2026-11-30-course-observation-age/repository-audit/subset-age-coverage.json",
+    "sha256": "cb29d9f5973085dd7c924b447e5dd10de9d08a760aec8bd20eed5b68aaa577f6",
+    "coverage": "Prior complete remote-source comparisons reused after fresh38head identity check; no redundant full scan."
+  },
+  "new_PR36": {
+    "head": "305523bffe8d92cb74258269757b8c59e48fc091",
+    "base": "8198afad08f4cf6297c2a143d37484d44387d09f",
+    "report": "/workspace/golfhub-20261130/docs/qa/2026-11-30-course-observation-age/REPORT.md",
+    "report_sha256": "a491634ead83b4f5a7f12b14aacced7eea8236e90a88a66fa8a502e5f81ce799",
+    "runtime_diff": "PR36-runtime-diff.txt",
+    "runtime_diff_sha256": "2f765a8208772174ac5282938e3a871f8ab6e7f4ade21cafd6d512197759dd74",
+    "source_hashes": {
+      "app/cache_observations.py": "5ce443ea9e47900e0aa527ee8570aecd2b16346e13ccbf575d94d70e2538a98e",
+      "app/qt_golfhub_app.py": "c62ca6fe6cfaf409e49c387a456dd2ffb333b167de249ffc22178a79414a8b78",
+      "app/shared_cache.py": "550cf1022e2d298a6121d4e37568b00ba0aa87ffb00c2f770ad30ec661f74eb2"
+    },
+    "scope": "Display-only observation-time adapter. Existing timestamp/dated_results helpers preserve course observation versus publication wording. No live-save or subset merge change."
+  },
+  "function_comparison": {
+    "app/shared_cache.py:make_snapshot": {
+      "line": 53,
+      "ast_sha256": "a08794504447e0a40e82b4444fe2fa68bea094075624eec38fdf7a44dfb4d579",
+      "same_as_PR35": true
+    },
+    "app/shared_cache.py:validate_snapshot": {
+      "line": 63,
+      "ast_sha256": "3674b9f919cbeabee811b551a1d27f7cf94a2f7a3b81229b6b0a62679df2fade",
+      "same_as_PR35": true
+    },
+    "app/shared_cache.py:save_local_snapshot": {
+      "line": 83,
+      "ast_sha256": "c5185bbf67f13fc3efb35a3296044d9db5d5ff4b0f831619a48b3c0523022bce",
+      "same_as_PR35": true
+    },
+    "app/shared_cache.py:load_local_snapshot": {
+      "line": 92,
+      "ast_sha256": "9c383064c9d393c293c2e92e54a89d4b064f250be1e93197e2cefb01174636d3",
+      "same_as_PR35": true
+    },
+    "app/shared_cache.py:fetch_shared_snapshot": {
+      "line": 100,
+      "ast_sha256": "08ea70cff4150eac5f3e26a8dddfd996f6da074359b22ad4f87992721ba2361f",
+      "same_as_PR35": true
+    },
+    "app/shared_cache.py:cache_age_label": {
+      "line": 123,
+      "ast_sha256": "22353e99a64ad5a5efefa6accbb61f3e0aed8c6070293e15468bda20a45b7873",
+      "same_as_PR35": true
+    },
+    "app/qt_golfhub_app.py:render_snapshot": {
+      "line": 1604,
+      "ast_sha256": "d3932ce5aff397641183531a500b2d5ba96ceb88c0ccb7c5734a29532801027b",
+      "same_as_PR35": false
+    },
+    "app/qt_golfhub_app.py:render_snapshot_batch": {
+      "line": 1613,
+      "ast_sha256": "d989582e740c35723b688cac1eccbc46d02e58b31386cf44a269c0817bc1b6a1",
+      "same_as_PR35": false
+    },
+    "app/qt_golfhub_app.py:scan_finished": {
+      "line": 1694,
+      "ast_sha256": "dea8a4b5cd6c1704fe157ca31985d37d8c26f919e47f266fd063aadfa55598fc",
+      "same_as_PR35": true
+    }
+  },
+  "existing_coverage": {
+    "PR19": "Snapshot/result/row shape guard; optional/null rows retained.",
+    "PR20": "Captured displayed BOOK/search context.",
+    "PR24": "Cancelled/failed live refresh preserves prior display and avoids partial save.",
+    "PR30": "Valid shared download remains usable if local persistence fails; no merge.",
+    "PR34": "Malformed generated_at unknown-age fallback.",
+    "PR35": "String course identity validation.",
+    "PR36": "Cached displayed card observation time separated from publication age; no subset/save algorithm, no-card coverage or idle update."
+  },
+  "live_save_findings": [
+    "PR36 scan_finished is AST-identical toPR35: cancellation returns before save; success saves make_snapshot(context date, holes, returned results) wholesale.",
+    "make_snapshot/save_local_snapshot are unchanged: no same-date/same-round merge at desktop persistence boundary.",
+    "Shared download replacement path remains unchanged and distinct; no justification here for changing it.",
+    "Existing archived merge helper semantics and Nov27/28 actual-entry-point failures are prior work. A focused compatible live-save adaptation would require preserved unqueried courses, queried-empty replacement, error/cancel behavior, date/round isolation and old observation-time assertions."
+  ],
+  "verdict": {
+    "new_competing_desktop_subset_live_save_repair_found": false,
+    "known_gap": "Successful selected-course live saves can still replace the complete same-date/same-round snapshot; previously reproduced, not rediscovered by this source-only audit.",
+    "historical_candidate_limit": "Unavailable historical Windows checkout3450207 desktop integration remains a provenance limit; no broader unavailable-source completeness claim.",
+    "remaining": "No-card freshness/coverage, idle label aging, canonical integration, historical Windows cache_close and installed-device/live-service verification remain separate."
+  },
+  "failed_actions": [],
+  "denials": [],
+  "blockers": []
+}

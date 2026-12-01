@@ -57,7 +57,7 @@ from app.shared_cache import (
     cache_age_label,
     fetch_shared_snapshot,
     load_local_snapshot,
-    make_snapshot,
+    make_live_snapshot,
     save_local_snapshot,
 )
 
@@ -1709,7 +1709,7 @@ class GolfHub(QMainWindow):
             return
         self.last_results = results
         try:
-            save_local_snapshot(make_snapshot(self.context["date"], self.context["holes"], results))
+            save_local_snapshot(make_live_snapshot(self.context["date"], self.context["holes"], results))
         except Exception:
             pass
         self.render_results(results, "Live results - updated now")

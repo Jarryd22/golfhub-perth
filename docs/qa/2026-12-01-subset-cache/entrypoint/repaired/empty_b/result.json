@@ -1,0 +1,488 @@
+{
+  "case": "empty_b",
+  "entrypoint": "app.qt_golfhub_app.main()",
+  "script_sha256": "fd621a01d59aba8307c081cc738172fddbe411474a12a85c2a06edb13b023f70",
+  "checks": [
+    {
+      "name": "Startup saved A and B rows usable",
+      "passed": true,
+      "actual": null
+    },
+    {
+      "name": "Refresh action enabled",
+      "passed": true,
+      "actual": null
+    },
+    {
+      "name": "Only intended external course query executed",
+      "passed": true,
+      "actual": [
+        {
+          "site": "Maylands",
+          "date": "2026-12-02",
+          "holes": "18",
+          "from": 360,
+          "to": 690,
+          "players": 4
+        }
+      ]
+    },
+    {
+      "name": "Submitted group and time reach worker boundary",
+      "passed": true,
+      "actual": [
+        {
+          "site": "Maylands",
+          "date": "2026-12-02",
+          "holes": "18",
+          "from": 360,
+          "to": 690,
+          "players": 4
+        }
+      ]
+    },
+    {
+      "name": "Checked-empty replaces queried old rows",
+      "passed": true,
+      "actual": {
+        "decorated_rows": [],
+        "error": null,
+        "hole_label": "18 holes",
+        "provider": "miclub",
+        "site_name": "Maylands",
+        "url": "https://example.invalid/maylands/course",
+        "weather": null,
+        "checked_at": "2026-12-01T00:32:25+00:00"
+      }
+    },
+    {
+      "name": "Unqueried course retains saved row and original observation",
+      "passed": true,
+      "actual": {
+        "site_name": "Araluen",
+        "provider": "miclub",
+        "url": "https://example.invalid/araluen/course",
+        "hole_label": "18 holes",
+        "error": null,
+        "weather": null,
+        "decorated_rows": [
+          {
+            "time": "8:00 am",
+            "minutes": 480,
+            "spots": 4,
+            "source_url": "https://example.invalid/araluen/2026-12-02/18/saved"
+          }
+        ],
+        "checked_at": "2026-11-30T22:32:15.361763+00:00"
+      }
+    },
+    {
+      "name": "Unrelated date and round files remain byte-identical",
+      "passed": true,
+      "actual": null
+    },
+    {
+      "name": "Offline checked-empty retains its observed feed without old times",
+      "passed": true,
+      "actual": [
+        {
+          "decorated_rows": [],
+          "error": null,
+          "hole_label": "18 holes",
+          "provider": "miclub",
+          "site_name": "Maylands",
+          "url": "https://example.invalid/maylands/course",
+          "weather": null,
+          "checked_at": "2026-12-01T00:32:25+00:00"
+        }
+      ]
+    },
+    {
+      "name": "Checked-empty exposes no BOOK action",
+      "passed": true,
+      "actual": null
+    },
+    {
+      "name": "Offline Find launches no extra live queries",
+      "passed": true,
+      "actual": null
+    },
+    {
+      "name": "Worker owners released",
+      "passed": true,
+      "actual": null
+    },
+    {
+      "name": "No socket browser assist or unexpected external boundary invoked",
+      "passed": true,
+      "actual": []
+    },
+    {
+      "name": "Qt callbacks remain exception-free through shutdown",
+      "passed": true,
+      "actual": []
+    },
+    {
+      "name": "Application and runtime archive bytes unchanged by probe",
+      "passed": true,
+      "actual": null
+    }
+  ],
+  "states": {
+    "startup": {
+      "header": "SAVED CACHE / 2 HOURS AGO",
+      "status": "2 matching tee times across 2 courses",
+      "results": [
+        {
+          "site_name": "Araluen",
+          "provider": "miclub",
+          "url": "https://example.invalid/araluen/course",
+          "hole_label": "18 holes",
+          "error": null,
+          "weather": null,
+          "decorated_rows": [
+            {
+              "time": "8:00 am",
+              "minutes": 480,
+              "spots": 4,
+              "source_url": "https://example.invalid/araluen/2026-12-02/18/saved"
+            }
+          ]
+        },
+        {
+          "site_name": "Maylands",
+          "provider": "miclub",
+          "url": "https://example.invalid/maylands/course",
+          "hole_label": "18 holes",
+          "error": null,
+          "weather": null,
+          "decorated_rows": [
+            {
+              "time": "8:00 am",
+              "minutes": 480,
+              "spots": 4,
+              "source_url": "https://example.invalid/maylands/2026-12-02/18/saved"
+            }
+          ]
+        }
+      ],
+      "context": {
+        "sites": [
+          "Araluen",
+          "Maylands"
+        ],
+        "date": "2026-12-02",
+        "dates": [
+          "2026-12-02"
+        ],
+        "holes": "18",
+        "from": 360,
+        "to": 690,
+        "players": 4
+      },
+      "cards": [
+        {
+          "site": "Araluen",
+          "rows": [
+            {
+              "time": "8:00 am",
+              "minutes": 480,
+              "spots": 4,
+              "source_url": "https://example.invalid/araluen/2026-12-02/18/saved"
+            }
+          ],
+          "result": {
+            "site_name": "Araluen",
+            "provider": "miclub",
+            "url": "https://example.invalid/araluen/course",
+            "hole_label": "18 holes",
+            "error": null,
+            "weather": null,
+            "decorated_rows": [
+              {
+                "time": "8:00 am",
+                "minutes": 480,
+                "spots": 4,
+                "source_url": "https://example.invalid/araluen/2026-12-02/18/saved"
+              }
+            ]
+          },
+          "labels": [
+            "Araluen",
+            "1 matching tee time - 18 holes",
+            "Snapshot updated 2 hours ago",
+            "",
+            "Forecast unavailable",
+            "8:00 am",
+            "4 spots"
+          ]
+        },
+        {
+          "site": "Maylands",
+          "rows": [
+            {
+              "time": "8:00 am",
+              "minutes": 480,
+              "spots": 4,
+              "source_url": "https://example.invalid/maylands/2026-12-02/18/saved"
+            }
+          ],
+          "result": {
+            "site_name": "Maylands",
+            "provider": "miclub",
+            "url": "https://example.invalid/maylands/course",
+            "hole_label": "18 holes",
+            "error": null,
+            "weather": null,
+            "decorated_rows": [
+              {
+                "time": "8:00 am",
+                "minutes": 480,
+                "spots": 4,
+                "source_url": "https://example.invalid/maylands/2026-12-02/18/saved"
+              }
+            ]
+          },
+          "labels": [
+            "Maylands",
+            "1 matching tee time - 18 holes",
+            "Snapshot updated 2 hours ago",
+            "",
+            "Forecast unavailable",
+            "8:00 am",
+            "4 spots"
+          ]
+        }
+      ]
+    },
+    "after-live": {
+      "header": "LIVE RESULTS / UPDATED NOW",
+      "status": "0 matching tee times across 0 courses",
+      "results": [
+        {
+          "decorated_rows": [],
+          "error": null,
+          "hole_label": "18 holes",
+          "provider": "miclub",
+          "site_name": "Maylands",
+          "url": "https://example.invalid/maylands/course",
+          "weather": null
+        }
+      ],
+      "context": {
+        "sites": [
+          "Maylands"
+        ],
+        "date": "2026-12-02",
+        "dates": [
+          "2026-12-02"
+        ],
+        "holes": "18",
+        "from": 360,
+        "to": 690,
+        "players": 4
+      },
+      "cards": []
+    },
+    "offline-find": {
+      "header": "SAVED CACHE / LESS THAN A MINUTE AGO",
+      "status": "0 matching tee times across 0 courses",
+      "results": [
+        {
+          "decorated_rows": [],
+          "error": null,
+          "hole_label": "18 holes",
+          "provider": "miclub",
+          "site_name": "Maylands",
+          "url": "https://example.invalid/maylands/course",
+          "weather": null,
+          "checked_at": "2026-12-01T00:32:25+00:00"
+        }
+      ],
+      "context": {
+        "sites": [
+          "Maylands"
+        ],
+        "date": "2026-12-02",
+        "dates": [
+          "2026-12-02"
+        ],
+        "holes": "18",
+        "from": 360,
+        "to": 690,
+        "players": 4
+      },
+      "cards": []
+    }
+  },
+  "fetch_calls": [
+    {
+      "site": "Maylands",
+      "date": "2026-12-02",
+      "holes": "18",
+      "from": 360,
+      "to": 690,
+      "players": 4
+    }
+  ],
+  "shared_requests": [
+    "https://raw.githubusercontent.com/Jarryd22/golfhub-perth/cache/public/cache/2026-12-02/18.json",
+    "https://raw.githubusercontent.com/Jarryd22/golfhub-perth/cache/public/cache/2026-12-02/18.json"
+  ],
+  "handoffs": [],
+  "blocked_calls": [],
+  "critical_messages": [],
+  "execution_errors": [],
+  "callback_errors": [],
+  "completed": true,
+  "source_sha256": {
+    "app/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "app/booking_assist.py": "47bd676f59e8015b43df2956c492398d395835e8a798fe7a8c5283124f90e531",
+    "app/booking_dialog.py": "675029201721f1efb8dad5e89b5b23f23b414dad26ef2956714afdd75e241c00",
+    "app/cache_observations.py": "5ce443ea9e47900e0aa527ee8570aecd2b16346e13ccbf575d94d70e2538a98e",
+    "app/course_results.py": "b90a832dcdf83c03bdbf2932b5fc3bbae4f19bce8f62929863e3aba237d486fb",
+    "app/golfhub_core.py": "9cf1a68e591357a5493f69e9df5ad7699c39b361e051531b4fda95a6d6c4ee41",
+    "app/qt_golfhub_app.py": "da766e05e7b636f8746efb50566a5f936b20bf9267df3ac8466aa11537c8312f",
+    "app/shared_cache.py": "ea75f88fb03832c891a54d93b083211a2fff7ddd8b6b3a0ba59fbdd9ab58b4b4",
+    ".github/alerts-runtime.zip": "63d7b944607ff8ce29f293adb64d647cbb6636f227da63971c0c1a181cfdaf30"
+  },
+  "saved_sha256_before": {
+    "2026-12-03/18.json": "17745fa0bf14d61bb16021681e84039b8acd0d6e31162e5f9151a7058fc502c0",
+    "2026-12-02/9.json": "70005a8c41c7135e48ebab3ab1bbcfdd33d3d4ae1d56a79448fedba89067891a",
+    "2026-12-02/18.json": "050e564fb9a85687f8c23892aba94bf2543af61f14a8d0c67e74982f3100e04b"
+  },
+  "after_files": {
+    "2026-12-03/18.json": {
+      "schema": 1,
+      "generated_at": "2026-11-30T22:32:15.361763+00:00",
+      "date": "2026-12-03",
+      "holes": "18",
+      "results": [
+        {
+          "site_name": "Araluen",
+          "provider": "miclub",
+          "url": "https://example.invalid/araluen/course",
+          "hole_label": "18 holes",
+          "error": null,
+          "weather": null,
+          "decorated_rows": [
+            {
+              "time": "8:00 am",
+              "minutes": 480,
+              "spots": 4,
+              "source_url": "https://example.invalid/araluen/2026-12-03/18/saved"
+            }
+          ]
+        },
+        {
+          "site_name": "Maylands",
+          "provider": "miclub",
+          "url": "https://example.invalid/maylands/course",
+          "hole_label": "18 holes",
+          "error": null,
+          "weather": null,
+          "decorated_rows": [
+            {
+              "time": "8:00 am",
+              "minutes": 480,
+              "spots": 4,
+              "source_url": "https://example.invalid/maylands/2026-12-03/18/saved"
+            }
+          ]
+        }
+      ]
+    },
+    "2026-12-02/18.json": {
+      "schema": 1,
+      "generated_at": "2026-12-01T00:32:25+00:00",
+      "date": "2026-12-02",
+      "holes": "18",
+      "results": [
+        {
+          "site_name": "Araluen",
+          "provider": "miclub",
+          "url": "https://example.invalid/araluen/course",
+          "hole_label": "18 holes",
+          "error": null,
+          "weather": null,
+          "decorated_rows": [
+            {
+              "time": "8:00 am",
+              "minutes": 480,
+              "spots": 4,
+              "source_url": "https://example.invalid/araluen/2026-12-02/18/saved"
+            }
+          ],
+          "checked_at": "2026-11-30T22:32:15.361763+00:00"
+        },
+        {
+          "decorated_rows": [],
+          "error": null,
+          "hole_label": "18 holes",
+          "provider": "miclub",
+          "site_name": "Maylands",
+          "url": "https://example.invalid/maylands/course",
+          "weather": null,
+          "checked_at": "2026-12-01T00:32:25+00:00"
+        }
+      ]
+    },
+    "2026-12-02/9.json": {
+      "schema": 1,
+      "generated_at": "2026-11-30T22:32:15.361763+00:00",
+      "date": "2026-12-02",
+      "holes": "9",
+      "results": [
+        {
+          "site_name": "Araluen",
+          "provider": "miclub",
+          "url": "https://example.invalid/araluen/course",
+          "hole_label": "9 holes",
+          "error": null,
+          "weather": null,
+          "decorated_rows": [
+            {
+              "time": "8:00 am",
+              "minutes": 480,
+              "spots": 4,
+              "source_url": "https://example.invalid/araluen/2026-12-02/9/saved"
+            }
+          ]
+        },
+        {
+          "site_name": "Maylands",
+          "provider": "miclub",
+          "url": "https://example.invalid/maylands/course",
+          "hole_label": "9 holes",
+          "error": null,
+          "weather": null,
+          "decorated_rows": [
+            {
+              "time": "8:00 am",
+              "minutes": 480,
+              "spots": 4,
+              "source_url": "https://example.invalid/maylands/2026-12-02/9/saved"
+            }
+          ]
+        }
+      ]
+    }
+  },
+  "saved_sha256_after": {
+    "2026-12-03/18.json": "17745fa0bf14d61bb16021681e84039b8acd0d6e31162e5f9151a7058fc502c0",
+    "2026-12-02/18.json": "54af3d4f309e80d9589023839c7e31395b3d33cbdb321b4bb3a9d867a87f47f2",
+    "2026-12-02/9.json": "70005a8c41c7135e48ebab3ab1bbcfdd33d3d4ae1d56a79448fedba89067891a"
+  },
+  "main_exit_code": 0,
+  "source_sha256_after": {
+    "app/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "app/booking_assist.py": "47bd676f59e8015b43df2956c492398d395835e8a798fe7a8c5283124f90e531",
+    "app/booking_dialog.py": "675029201721f1efb8dad5e89b5b23f23b414dad26ef2956714afdd75e241c00",
+    "app/cache_observations.py": "5ce443ea9e47900e0aa527ee8570aecd2b16346e13ccbf575d94d70e2538a98e",
+    "app/course_results.py": "b90a832dcdf83c03bdbf2932b5fc3bbae4f19bce8f62929863e3aba237d486fb",
+    "app/golfhub_core.py": "9cf1a68e591357a5493f69e9df5ad7699c39b361e051531b4fda95a6d6c4ee41",
+    "app/qt_golfhub_app.py": "da766e05e7b636f8746efb50566a5f936b20bf9267df3ac8466aa11537c8312f",
+    "app/shared_cache.py": "ea75f88fb03832c891a54d93b083211a2fff7ddd8b6b3a0ba59fbdd9ab58b4b4",
+    ".github/alerts-runtime.zip": "63d7b944607ff8ce29f293adb64d647cbb6636f227da63971c0c1a181cfdaf30"
+  }
+}
