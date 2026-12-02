@@ -1,0 +1,14 @@
+{
+  "tests": {
+    "test_cache_subset_merge.py": {
+      "sha256": "c361e8c00fa0fb363142a5e25ace139a9f8cb4b69179df6828aa7a39573765dc",
+      "methods": 24
+    },
+    "test_startup_cache.py": {
+      "sha256": "8fdaea5aa4ee0225a10f820af2bc75ae44aa4c9300240e4dab6e49daf5c408ad",
+      "methods": 32
+    }
+  },
+  "status": "Frozen before first baseline/candidate execution",
+  "baseline_commit": "b800958434d72f4c0107b4750fdda0eda5382ce8"
+}

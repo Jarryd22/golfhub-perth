@@ -1,0 +1,165 @@
+{
+  "app_files_changed": [
+    "app/shared_cache.py"
+  ],
+  "sharedcache_old_functions_changed": [
+    "make_live_snapshot"
+  ],
+  "sharedcache_functions_added": [
+    "_previous_for_live_snapshot"
+  ],
+  "workflow_files_unchanged": true,
+  "tests": {
+    "tests/test_cache_subset_merge.py": {
+      "sha256": "c361e8c00fa0fb363142a5e25ace139a9f8cb4b69179df6828aa7a39573765dc",
+      "old_methods_helpers_changed": [
+        "LiveSubsetSnapshotTests.test_future_prior_is_retained_by_ordering_and_still_labelled_as_future"
+      ],
+      "old_methods_helpers_removed": [],
+      "added": [
+        "LiveSubsetSnapshotTests.test_desktop_success_replaces_only_the_matching_future_observation",
+        "LiveSubsetSnapshotTests.test_explicit_observation_times_take_precedence_over_future_envelopes",
+        "LiveSubsetSnapshotTests.test_full_precision_now_preserves_valid_same_second_prior_observations",
+        "LiveSubsetSnapshotTests.test_nonexact_or_failed_current_results_do_not_override_future_prior_rows",
+        "LiveSubsetSnapshotTests.test_omitted_and_failed_queries_preserve_future_rows_and_original_time",
+        "LiveSubsetSnapshotTests.test_omitted_extreme_aware_prior_does_not_acquire_a_new_conversion_failure",
+        "LiveSubsetSnapshotTests.test_untrusted_incoming_times_keep_the_existing_global_ordering_policy"
+      ]
+    },
+    "tests/test_startup_cache.py": {
+      "sha256": "8fdaea5aa4ee0225a10f820af2bc75ae44aa4c9300240e4dab6e49daf5c408ad",
+      "old_methods_helpers_changed": [],
+      "old_methods_helpers_removed": [],
+      "added": [
+        "CachedStartupTests.test_current_live_empty_result_does_not_revive_future_rows_on_offline_reload",
+        "CachedStartupTests.test_failed_refresh_keeps_future_observation_until_successful_current_retry"
+      ]
+    }
+  },
+  "archive_ast_parity": {
+    "merge_snapshots": true,
+    "timestamp": true,
+    "dated_results": true
+  },
+  "archive_bytes_unchanged": true,
+  "source_hashes": {
+    "app/booking_assist.py": "47bd676f59e8015b43df2956c492398d395835e8a798fe7a8c5283124f90e531",
+    "app/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "app/golfhub_core.py": "9cf1a68e591357a5493f69e9df5ad7699c39b361e051531b4fda95a6d6c4ee41",
+    "app/booking_dialog.py": "675029201721f1efb8dad5e89b5b23f23b414dad26ef2956714afdd75e241c00",
+    "app/qt_golfhub_app.py": "da766e05e7b636f8746efb50566a5f936b20bf9267df3ac8466aa11537c8312f",
+    "app/shared_cache.py": "f06a0fcaec318dd223013de7bee6d9328d0df3131899a82f9b5b15bf707652ac",
+    "app/cache_observations.py": "5ce443ea9e47900e0aa527ee8570aecd2b16346e13ccbf575d94d70e2538a98e",
+    "app/course_results.py": "b90a832dcdf83c03bdbf2932b5fc3bbae4f19bce8f62929863e3aba237d486fb"
+  },
+  "regression_results": {
+    "pure-baseline": {
+      "run": 24,
+      "failures": 9,
+      "errors": 0,
+      "skipped": 0,
+      "exit_code": 1,
+      "source_files_changed": [],
+      "test_unchanged": true,
+      "successful_methods": 21,
+      "subtest_count": 65,
+      "subtests_passed": 56
+    },
+    "pure-repaired": {
+      "run": 24,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0,
+      "exit_code": 0,
+      "source_files_changed": [],
+      "test_unchanged": true,
+      "successful_methods": 24,
+      "subtest_count": 65,
+      "subtests_passed": 65
+    },
+    "startup-baseline": {
+      "totals": {
+        "run": 32,
+        "failures": 2,
+        "errors": 0,
+        "skipped": 0
+      },
+      "tracked_files_changed": []
+    },
+    "startup-repaired": {
+      "totals": {
+        "run": 32,
+        "failures": 0,
+        "errors": 0,
+        "skipped": 0
+      },
+      "tracked_files_changed": []
+    }
+  },
+  "aggregate": {
+    "processes": 28,
+    "counts": {
+      "run": 425,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0
+    },
+    "all_exit_zero": true,
+    "summary_sha256": "7b17efcc4b4616f35f48ed702f2fbb3d771e68db74ecaa6f2c482fff2f82dd77",
+    "cache_source_matches": true,
+    "all_37_test_hashes_match": true
+  },
+  "entrypoint": {
+    "baseline": {
+      "counts": {
+        "cases": 10,
+        "assertions": 186,
+        "passed": 152,
+        "failed": 34,
+        "execution_errors": 0
+      },
+      "script_sha256": "82fd93fb74a7edd158510c47e42eb4f3d4da2c9ed71ecab34dd02826c215f565",
+      "all_completed_exit_zero": true,
+      "callback_errors": 0,
+      "blocked_calls": 0,
+      "source_hashes_unchanged": true,
+      "source_matches_expected": true
+    },
+    "baseline-final": {
+      "counts": {
+        "cases": 10,
+        "assertions": 186,
+        "passed": 152,
+        "failed": 34,
+        "execution_errors": 0
+      },
+      "script_sha256": "b8dc26e46954d07843c81221beebd4dc4231721df3b0a7b022390b77f29f0717",
+      "all_completed_exit_zero": true,
+      "callback_errors": 0,
+      "blocked_calls": 0,
+      "source_hashes_unchanged": true,
+      "source_matches_expected": true
+    },
+    "repaired": {
+      "counts": {
+        "cases": 10,
+        "assertions": 186,
+        "passed": 186,
+        "failed": 0,
+        "execution_errors": 0
+      },
+      "script_sha256": "b8dc26e46954d07843c81221beebd4dc4231721df3b0a7b022390b77f29f0717",
+      "all_completed_exit_zero": true,
+      "callback_errors": 0,
+      "blocked_calls": 0,
+      "source_hashes_unchanged": true,
+      "source_matches_expected": true
+    }
+  },
+  "review_images": [
+    "entrypoint/baseline-final/two_live_empty_b/offline-find.png",
+    "entrypoint/repaired/two_live_empty_b/offline-find.png"
+  ],
+  "review_scope": "Read-only source/AST/log/JSON/screenshot inspection; no tests, runtime execution or remote actions performed by reviewer. Only scratch review files written.",
+  "inspection_note": "A final read-only hash-check initially treated bare aggregate test filenames as repository-root paths, producing FileNotFoundError before any write or test execution. Corrected the known tests/ prefix; no application/test failures or access denials involved."
+}

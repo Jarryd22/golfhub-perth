@@ -122,12 +122,31 @@ def merge_snapshots(previous, incoming):
     return dict(incoming, results=list(merged.values()))
 
 
+def _previous_for_live_snapshot(previous, incoming, now):
+    """Allow completed exact responses to replace history ahead of our clock."""
+    fresh_by_name = {result["site_name"]: result for result in dated_results(incoming)}
+    kept = []
+    for original, prior in zip(previous["results"], dated_results(previous)):
+        fresh = fresh_by_name.get(prior["site_name"])
+        if (fresh and isinstance(fresh.get("decorated_rows"), list)
+                and not any(fresh.get(key) for key in ("error", "stale", "direct_booking", "not_configured"))
+                and "calendar_availability" not in fresh):
+            prior_time = timestamp(prior.get("checked_at"))
+            fresh_time = timestamp(fresh.get("checked_at"))
+            if prior_time and fresh_time and fresh_time <= now < prior_time:
+                continue
+        kept.append(original)
+    return dict(previous, results=kept)
+
+
 def make_live_snapshot(date_str: str, hole_type: str, results: list[dict[str, Any]]) -> dict[str, Any]:
     """Preserve other observations when saving a completed desktop live subset."""
     incoming = validate_snapshot(make_snapshot(date_str, hole_type, results), date_str, hole_type)
     previous = load_local_snapshot(date_str, hole_type)
     if previous is None:
         return incoming
+    # Compare with the full clock, not the second-rounded publication time.
+    previous = _previous_for_live_snapshot(previous, incoming, datetime.now(timezone.utc))
     merged = merge_snapshots(previous, incoming)
     # A falsy carried time would inherit the new envelope time on the next read.
     # Decline this best-effort save rather than invent freshness or lose old data.

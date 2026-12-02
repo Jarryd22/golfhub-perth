@@ -1,0 +1,184 @@
+{
+  "head": "b800958434d72f4c0107b4750fdda0eda5382ce8",
+  "script_sha256": "82fd93fb74a7edd158510c47e42eb4f3d4da2c9ed71ecab34dd02826c215f565",
+  "counts": {
+    "cases": 10,
+    "assertions": 186,
+    "passed": 152,
+    "failed": 34,
+    "execution_errors": 0
+  },
+  "cases": [
+    {
+      "case": "two_live_empty_b",
+      "failed": [
+        "Current successful empty B persists without future old rows",
+        "Queried successful B records corrected current observation time",
+        "Offline B remains checked-empty without resurrected future row",
+        "Offline checked-empty exposes no tee-time BOOK row",
+        "Offline successful B shows current check and no future warning"
+      ],
+      "source_matches_PR37": true,
+      "source_stable": true,
+      "result_matches_summary": true,
+      "same_cache_key_set": true,
+      "blocked_calls": [],
+      "callback_errors": [],
+      "execution_errors": [],
+      "cache_read_interceptions": 2,
+      "synthetic_provider_calls": 2
+    },
+    {
+      "case": "empty_b",
+      "failed": [
+        "Current successful empty B persists without future old rows",
+        "Queried successful B records corrected current observation time",
+        "Offline B remains checked-empty without resurrected future row",
+        "Offline checked-empty exposes no tee-time BOOK row",
+        "Offline successful B shows current check and no future warning"
+      ],
+      "source_matches_PR37": true,
+      "source_stable": true,
+      "result_matches_summary": true,
+      "same_cache_key_set": true,
+      "blocked_calls": [],
+      "callback_errors": [],
+      "execution_errors": [],
+      "cache_read_interceptions": 2,
+      "synthetic_provider_calls": 1
+    },
+    {
+      "case": "positive_b",
+      "failed": [
+        "Current successful positive B replaces future old row",
+        "Queried successful B records corrected current observation time",
+        "Offline B displays expected current or retained dated row",
+        "Offline successful B shows current check and no future warning"
+      ],
+      "source_matches_PR37": true,
+      "source_stable": true,
+      "result_matches_summary": true,
+      "same_cache_key_set": true,
+      "blocked_calls": [],
+      "callback_errors": [],
+      "execution_errors": [],
+      "cache_read_interceptions": 2,
+      "synthetic_provider_calls": 1
+    },
+    {
+      "case": "provider_error_b",
+      "failed": [],
+      "source_matches_PR37": true,
+      "source_stable": true,
+      "result_matches_summary": true,
+      "same_cache_key_set": true,
+      "blocked_calls": [],
+      "callback_errors": [],
+      "execution_errors": [],
+      "cache_read_interceptions": 2,
+      "synthetic_provider_calls": 1
+    },
+    {
+      "case": "omitted_b",
+      "failed": [],
+      "source_matches_PR37": true,
+      "source_stable": true,
+      "result_matches_summary": true,
+      "same_cache_key_set": true,
+      "blocked_calls": [],
+      "callback_errors": [],
+      "execution_errors": [],
+      "cache_read_interceptions": 2,
+      "synthetic_provider_calls": 1
+    },
+    {
+      "case": "cancel_b",
+      "failed": [],
+      "source_matches_PR37": true,
+      "source_stable": true,
+      "result_matches_summary": true,
+      "same_cache_key_set": true,
+      "blocked_calls": [],
+      "callback_errors": [],
+      "execution_errors": [],
+      "cache_read_interceptions": 2,
+      "synthetic_provider_calls": 1
+    },
+    {
+      "case": "other_date",
+      "failed": [
+        "Current successful empty B persists without future old rows",
+        "Queried successful B records corrected current observation time",
+        "Offline B remains checked-empty without resurrected future row",
+        "Offline checked-empty exposes no tee-time BOOK row",
+        "Offline successful B shows current check and no future warning"
+      ],
+      "source_matches_PR37": true,
+      "source_stable": true,
+      "result_matches_summary": true,
+      "same_cache_key_set": true,
+      "blocked_calls": [],
+      "callback_errors": [],
+      "execution_errors": [],
+      "cache_read_interceptions": 2,
+      "synthetic_provider_calls": 1
+    },
+    {
+      "case": "other_holes",
+      "failed": [
+        "Current successful empty B persists without future old rows",
+        "Queried successful B records corrected current observation time",
+        "Offline B remains checked-empty without resurrected future row",
+        "Offline checked-empty exposes no tee-time BOOK row",
+        "Offline successful B shows current check and no future warning"
+      ],
+      "source_matches_PR37": true,
+      "source_stable": true,
+      "result_matches_summary": true,
+      "same_cache_key_set": true,
+      "blocked_calls": [],
+      "callback_errors": [],
+      "execution_errors": [],
+      "cache_read_interceptions": 2,
+      "synthetic_provider_calls": 1
+    },
+    {
+      "case": "envelope_empty_b",
+      "failed": [
+        "Current successful empty B persists without future old rows",
+        "Queried successful B records corrected current observation time",
+        "Offline B remains checked-empty without resurrected future row",
+        "Offline checked-empty exposes no tee-time BOOK row",
+        "Offline successful B shows current check and no future warning"
+      ],
+      "source_matches_PR37": true,
+      "source_stable": true,
+      "result_matches_summary": true,
+      "same_cache_key_set": true,
+      "blocked_calls": [],
+      "callback_errors": [],
+      "execution_errors": [],
+      "cache_read_interceptions": 2,
+      "synthetic_provider_calls": 1
+    },
+    {
+      "case": "pending_empty_b",
+      "failed": [
+        "Current successful empty B persists without future old rows",
+        "Queried successful B records corrected current observation time",
+        "Offline B remains checked-empty without resurrected future row",
+        "Offline checked-empty exposes no tee-time BOOK row",
+        "Offline successful B shows current check and no future warning"
+      ],
+      "source_matches_PR37": true,
+      "source_stable": true,
+      "result_matches_summary": true,
+      "same_cache_key_set": true,
+      "blocked_calls": [],
+      "callback_errors": [],
+      "execution_errors": [],
+      "cache_read_interceptions": 2,
+      "synthetic_provider_calls": 1
+    }
+  ]
+}

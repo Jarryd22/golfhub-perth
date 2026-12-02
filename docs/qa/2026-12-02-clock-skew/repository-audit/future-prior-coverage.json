@@ -1,0 +1,75 @@
+{
+  "schema_version": 1,
+  "recorded_at_utc": "2026-12-02T00:14:59.696981+00:00",
+  "scope": "Read-only current PR37 source/test and prior report inspection after fresh unchanged-head verification. No reproduction or executed test claim.",
+  "current_source_refs": 40,
+  "prior_unchanged_source_refs": 39,
+  "new_PR37": {
+    "head": "b800958434d72f4c0107b4750fdda0eda5382ce8",
+    "base": "305523bffe8d92cb74258269757b8c59e48fc091",
+    "scope": "Subset-save adapter reuses archived ordering; no future-time upper bound added."
+  },
+  "source_functions": {
+    "app/shared_cache.py:merge_snapshots": {
+      "line": 104,
+      "ast_sha256": "7ef89aa60d800c4afbe468b99a94dc0835b5241b5ab231031394808ef8457cee",
+      "source": "def merge_snapshots(previous, incoming):\n    \"\"\"Merge per course; a failed/newly published cache must not erase good data.\"\"\"\n    if not previous or (previous.get('date'), str(previous.get('holes'))) != (\n            incoming.get('date'), str(incoming.get('holes'))):\n        return dict(incoming, results=dated_results(incoming))\n    merged = {r['site_name']: r for r in dated_results(previous)}\n    for fresh in dated_results(incoming):\n        name = fresh['site_name']\n        prior = merged.get(name)\n        if prior:\n            old_time = timestamp(prior.get('checked_at'))\n            new_time = timestamp(fresh.get('checked_at'))\n            if fresh.get('error') and not prior.get('error'):\n                fresh = dict(prior, stale=True, stale_reason=str(fresh['error']),\n                             last_refresh_attempt_at=incoming.get('generated_at'))\n            elif old_time and (not new_time or old_time > new_time):\n                continue\n        merged[name] = fresh\n    return dict(incoming, results=list(merged.values()))"
+    },
+    "app/shared_cache.py:make_live_snapshot": {
+      "line": 125,
+      "ast_sha256": "31ae5375a162e9b737ddf9c841135746d07f5780981a9831d1d809eb98704ba3",
+      "source": "def make_live_snapshot(date_str: str, hole_type: str, results: list[dict[str, Any]]) -> dict[str, Any]:\n    \"\"\"Preserve other observations when saving a completed desktop live subset.\"\"\"\n    incoming = validate_snapshot(make_snapshot(date_str, hole_type, results), date_str, hole_type)\n    previous = load_local_snapshot(date_str, hole_type)\n    if previous is None:\n        return incoming\n    merged = merge_snapshots(previous, incoming)\n    # A falsy carried time would inherit the new envelope time on the next read.\n    # Decline this best-effort save rather than invent freshness or lose old data.\n    if any(not result.get(\"checked_at\") for result in merged[\"results\"]):\n        raise ValueError(\"Cannot preserve an unknown course observation time\")\n    return validate_snapshot(merged, date_str, hole_type)"
+    },
+    "app/cache_observations.py:timestamp": {
+      "line": 12,
+      "ast_sha256": "b752fd7a3aae5731cb5584251a4ea2db66a69568f512d33af409f06ab5b80874",
+      "source": "def timestamp(value):\n    try:\n        stamp = datetime.fromisoformat(value.replace('Z', '+00:00'))\n        return stamp.astimezone(timezone.utc) if stamp.tzinfo else None\n    except (AttributeError, TypeError, ValueError):\n        return None"
+    },
+    "app/cache_observations.py:dated_results": {
+      "line": 20,
+      "ast_sha256": "845bb3cb32e4a67f31fa778430da80c0c6eadf1dfc3ebc543b9b4c8dcfc53071",
+      "source": "def dated_results(payload):\n    \"\"\"Carry the actual observation time through partial cache merges.\"\"\"\n    return [dict(result, checked_at=(result.get('checked_at') or\n            result.get('stale_since') or payload.get('generated_at')))\n            for result in payload.get('results', [])]"
+    },
+    "tests/test_cache_subset_merge.py:test_older_or_unknown_incoming_time_cannot_replace_newer_known_observation": {
+      "line": 158,
+      "ast_sha256": "b1549d3816099db67123a2e5c2add911841df1bc81b14145b4a4c554be2e217e",
+      "source": "def test_older_or_unknown_incoming_time_cannot_replace_newer_known_observation(self):\n        prior = self.result(checked_at=\"2033-01-02T11:00:00Z\")\n        for incoming_time in (\"2033-01-02T10:30:00Z\", \"invalid timestamp\", \"2033-01-02T11:30:00\"):\n            with self.subTest(incoming_time=incoming_time):\n                self.previous(prior)\n                merged = self.merge([self.result(minutes=600, checked_at=incoming_time)])\n                self.assertEqual(merged[\"results\"], [prior])"
+    },
+    "tests/test_cache_subset_merge.py:test_equal_or_newer_aware_observation_replaces_previous_without_using_clock_order": {
+      "line": 166,
+      "ast_sha256": "6280e7fa2e86dd41426ec6c73dbe5ce6595bc04033bb5a418cd3efe92de18bc0",
+      "source": "def test_equal_or_newer_aware_observation_replaces_previous_without_using_clock_order(self):\n        prior = self.result(checked_at=\"2033-01-02T11:00:00Z\")\n        for incoming_time in (\"2033-01-02T19:00:00+08:00\", \"2033-01-02T11:01:00Z\"):\n            with self.subTest(incoming_time=incoming_time):\n                self.previous(prior)\n                fresh = self.result(minutes=600, checked_at=incoming_time)\n                self.assertEqual(self.merge([fresh])[\"results\"], [fresh])"
+    },
+    "tests/test_cache_subset_merge.py:test_future_prior_is_retained_by_ordering_and_still_labelled_as_future": {
+      "line": 186,
+      "ast_sha256": "2c0f57d3e36377fe09a5b00f4dd16b26fc0985d89acb77e643877a5b0f6927ab",
+      "source": "def test_future_prior_is_retained_by_ordering_and_still_labelled_as_future(self):\n        prior = self.result(checked_at=\"2033-01-03T12:00:00Z\")\n        self.previous(prior)\n        for empty_time in (None, \"\"):\n            with self.subTest(empty_time=empty_time):\n                merged = self.merge([self.result(decorated_rows=[], checked_at=empty_time)])\n                self.assertEqual(merged[\"results\"], [prior])\n                self.assertEqual(observation_label(snapshot_results(merged)[0], now=self.now),\n                                 \"Check time is in the future\")"
+    }
+  },
+  "source_hashes": {
+    "app/shared_cache.py": "ea75f88fb03832c891a54d93b083211a2fff7ddd8b6b3a0ba59fbdd9ab58b4b4",
+    "app/cache_observations.py": "5ce443ea9e47900e0aa527ee8570aecd2b16346e13ccbf575d94d70e2538a98e",
+    "app/qt_golfhub_app.py": "da766e05e7b636f8746efb50566a5f936b20bf9267df3ac8466aa11537c8312f",
+    "tests/test_cache_subset_merge.py": "98c4f8386681dbab646ed7fd5c73a2f16612183fdc112c345fa077f76c14eed5"
+  },
+  "prior_notes": {
+    "docs/QA_CHECKLIST.md": "105d3646fc94f28f696825a723e04013e9d3632f7067a5b7399d91831d7b749a",
+    "docs/IMPROVEMENT_BACKLOG.md": "55ba1536bfdf6b116cf2120980fa19b637e086c33bceb144ce7e88ddd447a43a",
+    "docs/qa/2026-12-01-subset-cache/REPORT.md": "83226e58a0be64ee08a806b0aa8b2a80ca3186cd5974a1c8ef1061727f9e69db"
+  },
+  "finding": "merge_snapshots prefers old_time over new_time without bounding old_time against incoming publication/current observation. make_live_snapshot guards unknown carried times but not future ordering. Existing explicit future-prior test retains the old course despite fresh checked-empty data; report/checklist/backlog disclose that edge.",
+  "duplicate_verdict": {
+    "new_competing_future_prior_desktop_ordering_repair_found": false,
+    "reason": "All39 earlier source heads/draft identities unchanged; sole new PR37 adapter explicitly retains existing future-prior ordering. No exhaustive identical-blob scan repeated.",
+    "scope_limit": "Known current/preserved source coverage only; unavailable historical Windows canonical integration remains a provenance limit. No live occurrence, device behavior or new reproduced defect inferred."
+  },
+  "related_repairs": {
+    "PR36": "Displays future course time honestly, does not determine merge ordering.",
+    "PR37": "Same-key subset preservation, queried-empty/error/cancel/date/holes compatibility; preserves original time ordering and unknown-time decline.",
+    "PR19/35": "Shape/course identity guards, not clock policy.",
+    "PR30/34": "Persistence best effort and malformed envelope age fallback, not course merge time ordering."
+  },
+  "failed_actions": [],
+  "denials": [],
+  "blockers": []
+}

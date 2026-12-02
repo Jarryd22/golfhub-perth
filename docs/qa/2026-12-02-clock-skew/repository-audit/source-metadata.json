@@ -1,0 +1,809 @@
+{
+  "schema_version": 1,
+  "reads": [
+    {
+      "url": "https://api.github.com/repos/Jarryd22/golfhub-perth/branches?per_page=100",
+      "observed_at_utc": "2026-12-02T00:13:05.970Z",
+      "isError": false
+    },
+    {
+      "url": "https://api.github.com/repos/Jarryd22/golfhub-perth/pulls?state=open&per_page=100",
+      "observed_at_utc": "2026-12-02T00:13:04.267Z",
+      "isError": false
+    },
+    {
+      "url": "https://api.github.com/repos/Jarryd22/golfhub-perth/issues?state=open&per_page=100",
+      "observed_at_utc": "2026-12-02T00:13:04.518Z",
+      "isError": false
+    },
+    {
+      "url": "https://api.github.com/repos/Jarryd22/golfhub-perth/pulls/37",
+      "observed_at_utc": "2026-12-02T00:13:04.436Z",
+      "isError": false
+    }
+  ],
+  "branches": [
+    {
+      "name": "agent/golfhub-v5-final-20260729",
+      "sha": "da17f97bb41a362dfd6f3c27d8d4f6b05dc5d356"
+    },
+    {
+      "name": "cache",
+      "sha": "75039a66a4314ba00b76d6f48385bb6c29eca259"
+    },
+    {
+      "name": "docs/qa-20261114",
+      "sha": "78e49768652d59b9ff64b69728c28a4d5e9a6edc"
+    },
+    {
+      "name": "fix/alerts-runtime-integrity-20261026",
+      "sha": "4ce2be23255edc9d7579d8529ef2f7e366c304ca"
+    },
+    {
+      "name": "fix/cache-refresh-heartbeat",
+      "sha": "2942c98afcde252a69dc99d8945ff2a02fec742a"
+    },
+    {
+      "name": "fix/cache-refresh-incomplete-weather",
+      "sha": "cd70fd63bad89bed73b12a60d7c5d14c30c29da6"
+    },
+    {
+      "name": "fix/cache-refresh-provider-circuit",
+      "sha": "cb901e9c601fa4f001ed8110215340a25bd594ec"
+    },
+    {
+      "name": "fix/cache-refresh-resilience",
+      "sha": "f97ef6634b7bd948826baf18358d54aed7e4f10f"
+    },
+    {
+      "name": "fix/cache-refresh-weather-cooldown",
+      "sha": "e84985a713d008301cdef96db7582c420b712d61"
+    },
+    {
+      "name": "fix/cache-refresh-weather-timeouts",
+      "sha": "a5555824cfc5123efcfcc3ca1eae7860855f1d66"
+    },
+    {
+      "name": "fix/cache-refresh-wembley-fallback",
+      "sha": "982c243b7e2645a87ecccedef4d50c93b1ebfc16"
+    },
+    {
+      "name": "fix/cache-refresh-wembley-rendered",
+      "sha": "f1e0eb01170e70eda14cbf7b9030b25de751365d"
+    },
+    {
+      "name": "fix/desktop-booking-context-20261020",
+      "sha": "93d4763451358be608bff06fd0013936af36764c"
+    },
+    {
+      "name": "fix/desktop-browser-handoff-20261120",
+      "sha": "4fe841359f1d0b3e4a261649c286f04d0bfbac54"
+    },
+    {
+      "name": "fix/desktop-cache-age-metadata-20261121",
+      "sha": "0966d186d70a70313697293174010ebb58eff789"
+    },
+    {
+      "name": "fix/desktop-cache-completion-20261112",
+      "sha": "8dff803ebc6e61b1a309d7c17c5277909392f5d2"
+    },
+    {
+      "name": "fix/desktop-cache-course-identity-20261129",
+      "sha": "8198afad08f4cf6297c2a143d37484d44387d09f"
+    },
+    {
+      "name": "fix/desktop-cache-live-handoff-20261117",
+      "sha": "23defe0efec9cd98e31c65af3744d5730a1391d2"
+    },
+    {
+      "name": "fix/desktop-cache-persistence-20261113",
+      "sha": "a3e522b5e2d79856f994fb342a7c6b1253a1143d"
+    },
+    {
+      "name": "fix/desktop-cache-shape-20261030",
+      "sha": "ba1faeae0dc9cf3314e8dc884f79b13e2520d22c"
+    },
+    {
+      "name": "fix/desktop-cache-thread-lifecycle-20261020",
+      "sha": "8b01866f3783d9ef021e114c81c139dede1facc1"
+    },
+    {
+      "name": "fix/desktop-calendar-mouse-20261102",
+      "sha": "bddf4ff537c4e2e5d6d18ab061fa6011cba5430d"
+    },
+    {
+      "name": "fix/desktop-course-controls-20261019",
+      "sha": "6d60354a90d7a32807a3f7867cb9180d449433ce"
+    },
+    {
+      "name": "fix/desktop-course-count-20261108",
+      "sha": "4616694b65bf50d481dfd985b94e0fc213c38f0a"
+    },
+    {
+      "name": "fix/desktop-course-observation-age-20261130",
+      "sha": "305523bffe8d92cb74258269757b8c59e48fc091"
+    },
+    {
+      "name": "fix/desktop-empty-link-guidance-20261106",
+      "sha": "2fa359011391f5307aeb60c0f18ba9370190d77f"
+    },
+    {
+      "name": "fix/desktop-keyboard-date-selection",
+      "sha": "99057788e335fa8d50e0e353c2ca5613917bf600"
+    },
+    {
+      "name": "fix/desktop-live-button-state-20261105",
+      "sha": "0d09ee3dbbb16b8a2a53851b532e6e59b7c16269"
+    },
+    {
+      "name": "fix/desktop-live-recovery-20261104",
+      "sha": "53cbfd463af717b3e1e7670af1911e0cd11c4714"
+    },
+    {
+      "name": "fix/desktop-matching-course-count-20261028",
+      "sha": "d7da8b8b02f58b319a5db1178a49839ec2a009bd"
+    },
+    {
+      "name": "fix/desktop-missing-cache-20261027",
+      "sha": "62d1b1c569e3a47004ef85eb6de9133054f354d2"
+    },
+    {
+      "name": "fix/desktop-offline-course-links-20261103",
+      "sha": "50ae64a00b4372d1f8c33dd787c2d5406510da2e"
+    },
+    {
+      "name": "fix/desktop-perth-midnight-20261021",
+      "sha": "55579cb135f360b114f7705516d3b21bbd8e1632"
+    },
+    {
+      "name": "fix/desktop-provider-error-wording-20261029",
+      "sha": "eb6697c76a38e4e5c2117ed4444ef1f61cc619d3"
+    },
+    {
+      "name": "fix/desktop-provider-exception-20261101",
+      "sha": "9aa16f733458db871c2452a18a247536ab348498"
+    },
+    {
+      "name": "fix/desktop-responsive-grid-20261107",
+      "sha": "405cbec95ed5b9fc84e23dba9fb64a7df98a29bf"
+    },
+    {
+      "name": "fix/desktop-retained-search-context-20261031",
+      "sha": "63c910556c4f4dc210e41c3e6db665845436a8f0"
+    },
+    {
+      "name": "fix/desktop-search-dates-and-times",
+      "sha": "6da0074de11999a5382d00822ee9cacfc1def0a4"
+    },
+    {
+      "name": "fix/desktop-startup-search-20261119",
+      "sha": "66eaf00f76e748cf6f76ef6a758574a3d996360c"
+    },
+    {
+      "name": "fix/desktop-subset-cache-20261201",
+      "sha": "b800958434d72f4c0107b4750fdda0eda5382ce8"
+    },
+    {
+      "name": "main",
+      "sha": "25de15b65af6f9dcad4a4d13788fb87ab976df31"
+    },
+    {
+      "name": "news",
+      "sha": "43a631ea919781c70a9689a93d6bcb49d07347ed"
+    }
+  ],
+  "pull_requests": [
+    {
+      "number": 37,
+      "title": "Preserve saved courses after a desktop subset refresh",
+      "url": "https://github.com/Jarryd22/golfhub-perth/pull/37",
+      "state": "open",
+      "draft": true,
+      "head": {
+        "ref": "fix/desktop-subset-cache-20261201",
+        "sha": "b800958434d72f4c0107b4750fdda0eda5382ce8"
+      },
+      "base": {
+        "ref": "fix/desktop-course-observation-age-20261130",
+        "sha": "305523bffe8d92cb74258269757b8c59e48fc091"
+      },
+      "updated_at": "2026-12-01T00:43:33Z",
+      "body": "Refreshing only course A could overwrite the same date/round cache and remove saved B, so a later offline B search lost a previously observed time. The completed live-save path now reuses the preserved per-course merge function, retaining unqueried rows, original observation times and dated booking URLs.\n\nStacked on #36 (`305523bffe8d92cb74258269757b8c59e48fc091`). Current desktop validation, shared-download replacement and live error rendering remain unchanged. Ordinary newer checked-empty results replace that course; failed queries retain marked prior-good data for later offline use. Raw live/BOOK context is preserved.\n\nValidation of `b800958434d72f4c0107b4750fdda0eda5382ce8`:\n\n- Frozen real `main()` probe: **139/174 → 174/174 assertions**, 11 journeys, zero execution/callback errors. Real Qt event loop/workers and isolated cache files; external boundaries substituted. Ten actual BOOK clicks stop at the application handoff boundary and preserve dated URL plus submitted group/time/date/round.\n- Frozen Qt startup suite: **26/30 → 30/30 methods**. Three baseline failures/one error retained; two failures are the intentional new persisted `checked_at` expectation in existing save-context tests.\n- New pure suite: **17 methods / 33 subtests pass**.\n- Final local aggregate: **416 passed = 244 desktop + 135 cache/integrity + 37 additional**, 28 isolated processes, zero failures/errors/skips.\n- Compile, actionlint, staged whitespace checks, visual inspection and independent implementation/evidence review passed. All three exact-head CI runs passed on attempt 1. The complete all-event query returned no failed, cancelled or incomplete runs.\n\n[Full report and before/after evidence](https://github.com/Jarryd22/golfhub-perth/blob/b800958434d72f4c0107b4750fdda0eda5382ce8/docs/qa/2026-12-01-subset-cache/REPORT.md). Cumulative checklist/backlog updated. The runtime merge function is AST-identical to the vetted archive; no schema transplant, workflow change or competing merge implementation.\n\nExplicit limits: a falsy unknown carried time declines the best-effort save, preserving old disk bytes while current live results remain visible; that fresh subset is not durable in this edge case. Existing newer/future-prior ordering remains, including a future prior overriding a current checked-empty response. No-card coverage, idle aging, multi-process writers, canonical-source integration and historical Windows `cache_close` diagnosis remain open. No desktop per-course circuit-skip shape was found; omission and whole-scan cancel/failure controls are tested without inventing one.\n\nFailed/intermediate evidence remains: the preliminary 10/13 known-bug probe, initial 138/174 baseline with one corrected fixture wording oracle, default-Python setup failure before tests, the first pure stage before a stronger review subcase, and the initial staged-whitespace rejection of raw diff evidence (now preserved byte-exact in gzip).\n\nInstalled Windows/Android, real provider/weather/bookability, browser/booking/holds, notification delivery, updater/assets and native accessibility were not tested. Original dirty checkout and prior QA worktrees are preserved. No merge, deploy, release, production/manual workflow dispatch, force push, security change, spending, outreach or denied-route retry.\n\nExact-head CI:\n\n- [Windows desktop push](https://github.com/Jarryd22/golfhub-perth/actions/runs/46547014557/job/142300326574): **244 tests**, 21 isolated modules.\n- [Windows desktop PR](https://github.com/Jarryd22/golfhub-perth/actions/runs/46547108717/job/142300656595): **244 tests**, 21 isolated modules.\n- [Linux cache PR](https://github.com/Jarryd22/golfhub-perth/actions/runs/46547108679/job/142300655793): **135 tests** plus actionlint.\n\nRemote branch and PR head are `b800958434d72f4c0107b4750fdda0eda5382ce8`. PR jobs checked out virtual merge `8ee88612efdb0fc87faa481c828d2230abc96f35`, with expected PR36/head parents and tree `bd6a464d6386e5b757e5263ab460edb87d1f68d5`, identical to the reviewed repair. All 37 test files and five unique source files match final local validation.\n\nThe repair checkout is clean; original dirty 14 files and prior QA worktrees remain preserved. Main is unchanged. Expected synthetic weather-fault and runner deprecation warnings are retained in successful logs. Hosted Windows CI is source/offscreen evidence, not installed-device testing or resolution of historical `cache_close`. No new denied action or publication blocker remains."
+    },
+    {
+      "number": 36,
+      "title": "Show each cached course’s recorded observation age",
+      "url": "https://github.com/Jarryd22/golfhub-perth/pull/36",
+      "state": "open",
+      "draft": true,
+      "head": {
+        "ref": "fix/desktop-course-observation-age-20261130",
+        "sha": "305523bffe8d92cb74258269757b8c59e48fc091"
+      },
+      "base": {
+        "ref": "fix/desktop-cache-course-identity-20261129",
+        "sha": "8198afad08f4cf6297c2a143d37484d44387d09f"
+      },
+      "updated_at": "2026-11-30T00:27:30Z",
+      "body": "A cached course could carry a two-hour-old observation under a newly updated snapshot without any distinction on its card. This display-only adapter now shows the course's recorded age and existing saved-result marker. It reuses the verified runtime timestamp helpers while preserving the desktop's snapshot contract.\n\nStacked on #35 (`8198afad08f4cf6297c2a143d37484d44387d09f`). Explicit course times say “Last checked”; envelope-only times say “Snapshot updated”. Unknown, naive and future timestamps are labelled explicitly. Direct links and unannotated live results make no new observation claim. Separate display metadata leaves raw result dictionaries, BOOK arguments, counts, filters, card eligibility and saving unchanged.\n\nValidation of `305523bffe8d92cb74258269757b8c59e48fc091`:\n\n- Same real app-entrypoint harness: **82/86 → 86/86 assertions**, correcting four previously documented age-display failures. Four journeys per source use real timers/cache workers and isolated files with an offline HTTP substitute. Eleven dated BOOK clicks and five navigation-only modal plans per run remain correct.\n- Same frozen startup module: **22/28 → 28/28 methods**; six baseline failing methods/20 assertion records retained. All 44 prior class methods/helpers unchanged.\n- New pure adapter suite: **13 methods / 84 subcases passed** first run, including aware offsets across Perth midnight, invalid/future times, copy preservation and direct/live exclusions.\n- Final local aggregate: **397 passed = 242 desktop + 118 cache/integrity + 37 additional**, 28 isolated processes; zero failures/errors/skips.\n- Compilation, actionlint, whole-patch whitespace/artifact checks, visual inspection and independent code/evidence review passed. All three exact-head CI runs passed on attempt 1; the complete all-event query returned no failed, cancelled or incomplete runs.\n\n[Full report and before/after evidence](https://github.com/Jarryd22/golfhub-perth/blob/305523bffe8d92cb74258269757b8c59e48fc091/docs/qa/2026-11-30-course-observation-age/REPORT.md). Cumulative checklist/backlog separate this partial fix from remaining work.\n\nThe premerged fixtures do not demonstrate desktop merge/save integration. **Subset overwrite remains open**, as do coverage for courses without displayed cards, idle label aging, canonical-source integration and the historical Windows `cache_close` timeout. No new expiry threshold, provider/weather change, workflow edit or competing merge implementation is included.\n\nExpected baseline failures and three corrected/premature file-lookup errors are retained. No test was loosened or retried after a failed repaired execution. Installed Windows/Android, live cache/provider/weather/bookability, actual browser/booking/holds, notification delivery, updater/signatures and native accessibility were not tested. Original dirty files and prior QA worktrees are preserved. No merge, deployment, release, production/manual dispatch or denied-route retry.\n\nExact-head CI:\n\n- [Windows desktop push](https://github.com/Jarryd22/golfhub-perth/actions/runs/46328667309/job/141553197491): **242 tests**, 21 isolated modules.\n- [Windows desktop PR](https://github.com/Jarryd22/golfhub-perth/actions/runs/46328705183/job/141553315883): **242 tests**, 21 isolated modules.\n- [Linux cache PR](https://github.com/Jarryd22/golfhub-perth/actions/runs/46328705176/job/141553315932): **118 tests** plus actionlint.\n\nRemote branch and PR head are `305523bffe8d92cb74258269757b8c59e48fc091`. The PR jobs checked out virtual merge `d18cec26f21fbb66a6ae3692a298af22b1e1a16c`, with the expected PR35/head parents and tree `10a440d39762b3952b882d09e4543edabeb5ac85`, identical to the reviewed repair tree. All 41 committed source/test hashes match final local validation.\n\nIndependent publication/preservation checks passed: main remains unchanged; this PR is draft/unmerged; repair checkout is clean; original dirty 14 files and November 27–29 QA worktrees remain preserved. Hosted Windows CI is source/offscreen evidence, not installed-device testing or a resolution of historical cache_close. Expected synthetic weather-fault and runner deprecation warnings are retained in the successful logs. No new denied action or publication blocker remains."
+    },
+    {
+      "number": 35,
+      "title": "Reject malformed cache course identities before startup and saving",
+      "url": "https://github.com/Jarryd22/golfhub-perth/pull/35",
+      "state": "open",
+      "draft": true,
+      "head": {
+        "ref": "fix/desktop-cache-course-identity-20261129",
+        "sha": "8198afad08f4cf6297c2a143d37484d44387d09f"
+      },
+      "base": {
+        "ref": "fix/desktop-cache-age-metadata-20261121",
+        "sha": "0966d186d70a70313697293174010ebb58eff789"
+      },
+      "updated_at": "2026-11-29T00:38:05Z",
+      "body": "Malformed `site_name` values passed desktop snapshot validation. A list/object identity then raised during startup before the scheduled shared-cache check; a malformed shared response could also replace usable saved bytes before its UI callback failed. One condition now requires the existing runtime contract's string identity before rendering or saving, allowing the current recovery paths to work.\n\nStacked on #34 (`0966d186d70a70313697293174010ebb58eff789`). This preserves optional/null row collections, nested-row validation, unknown-age labels, save-failure handling and unknown/empty string names. No whole-bundle transplant, public-search DTO conversion, subset merge, freshness policy, provider, UI, booking or workflow change.\n\nValidation at `8198afad08f4cf6297c2a143d37484d44387d09f`:\n\n- Same actual-main/offscreen probe: baseline **19/35** assertions, four callback TypeErrors; repaired **35/35** across five cases. Real timers, cache workers and disk persistence use a local HTTP substitute; no live services or booking path executes.\n- Ten new pure regression methods: baseline 4 pass / 6 fail (29 failing subtests); repaired **10/10**, 54 subcases. Startup module: baseline 20 pass / one errored method (two subcases); repaired **21/21**.\n- Final local aggregate: **377 passed = 235 desktop + 105 cache/integrity + 37 additional**, 28 isolated processes; zero failures/errors/skips. All prior startup methods/helpers unchanged.\n- Compilation, actionlint, final whole-patch whitespace/artifact checks and independent code review passed. All three exact-head CI runs passed on attempt 1; the complete all-event query returned no failed, cancelled or incomplete runs.\n\n[Full dated report and before/after evidence](https://github.com/Jarryd22/golfhub-perth/blob/8198afad08f4cf6297c2a143d37484d44387d09f/docs/qa/2026-11-29-course-identity/REPORT.md). Cumulative checklist/backlog include the preserved local-only November 27–28 findings.\n\nBaseline failures are retained. The first staged whitespace check failed on six raw baseline-log spaces; exact bytes are retained compressed and the final check passes. No test was loosened or rerun for that correction. The main probe's zero process exit is completion evidence, not baseline success.\n\nNo natural production corruption is claimed. Installed Windows/Android, live provider/weather/bookability, real browser/booking/holds, notification delivery and native accessibility were not tested. Subset overwrite, per-course stale-age presentation, canonical-source integration and historical Windows `cache_close` remain unresolved. Original dirty checkout and prior QA evidence are preserved. No merge, deploy, release, production/manual dispatch or denied-route retry.\n\nExact-head CI:\n\n- [Windows desktop push](https://github.com/Jarryd22/golfhub-perth/actions/runs/46206888605/job/141171524026): **235 tests**, 21 isolated modules.\n- [Windows desktop PR](https://github.com/Jarryd22/golfhub-perth/actions/runs/46206921864/job/141171628755): **235 tests**, 21 isolated modules.\n- [Linux cache PR](https://github.com/Jarryd22/golfhub-perth/actions/runs/46206921847/job/141171628954): **105 tests** plus actionlint.\n\nRemote branch and PR head both match `8198afad08f4cf6297c2a143d37484d44387d09f`. The PR jobs checked out virtual merge `7f91eeec55efd9ca57b386d595e9b1431371542c`, with the expected PR34/head parents and tree `679b6dcbcfe26bd0f5b6e6c74fb2b3aec800b26e`, identical to the reviewed repair tree. All 38 recorded committed source/test hashes match final local validation. Independent publication/preservation checks passed; main remains unchanged and this PR remains draft/unmerged. Repair worktree is clean; original dirty 14 files and November 27–28 QA commits are preserved.\n\nHosted Windows CI is source/offscreen evidence, not an installed-Windows test or resolution of the historical cache-close timeout. Expected fault-fixture weather warnings and runner Node deprecation notices are retained in logs; there are no failed test outcomes. No new denial or outstanding publication blocker.\n\nFinal local bookkeeping also retained an upstream-lookup failure and a stopped record script: the checkout's fetch mapping initially covered main only. Materializing the repair ref and adding its branch-specific local fetch mapping resolved the lookup; head/upstream agree and the worktree is clean. Existing main mapping, source files, tests and remote state were unchanged by that recovery."
+    },
+    {
+      "number": 34,
+      "title": "Keep cached results usable with malformed age metadata",
+      "url": "https://github.com/Jarryd22/golfhub-perth/pull/34",
+      "state": "open",
+      "draft": true,
+      "head": {
+        "ref": "fix/desktop-cache-age-metadata-20261121",
+        "sha": "0966d186d70a70313697293174010ebb58eff789"
+      },
+      "base": {
+        "ref": "fix/desktop-browser-handoff-20261120",
+        "sha": "4fe841359f1d0b3e4a261649c286f04d0bfbac54"
+      },
+      "updated_at": "2026-11-21T00:35:47Z",
+      "body": "A saved snapshot with valid tee-time rows but a non-string `generated_at` value passed validation, then raised AttributeError while formatting its age. On first launch this prevented both saved-result rendering and the scheduled shared refresh. One guard now uses the existing “saved earlier” label for unsupported metadata, preserving usable rows and saved bytes without inventing freshness.\n\nStacked on #33 (`4fe841359f1d0b3e4a261649c286f04d0bfbac54`). Schema, timestamp/timezone policy, provider/weather behavior, Qt UI, booking safeguards and all five workflows are unchanged.\n\nValidation at `0966d186d70a70313697293174010ebb58eff789`:\n- Actual JSON/initial Qt-timer probe: baseline 3/7 recovery cases pass; repair 7/7. Four AttributeError callbacks disappear and normal intercepted start(100) scheduling returns. No worker/provider executes.\n- Same final regression file: baseline 16 passed/four errored methods (11 AttributeError records); repair **20/20**. Five added methods, original 15 methods/helpers unchanged.\n- Final local aggregate: **366 passed = 234 desktop + 95 cache/integrity + 37 additional**, 28 isolated processes; zero failures/errors/skips.\n- Separate controlled mixed-date/offline/live/Stop/filter/retry journey: 43/43 recorded assertions, two intercepted BOOK callbacks, zero persistence calls. Its launcher exit-status field was not retained; complete JSON/log and process completion were verified.\n- Compilation, actionlint, final whole-patch whitespace/artifact checks and independent review passed. All three exact-head CI runs passed on attempt 1; the complete all-event query returned no failed/cancelled runs.\n\n[Full report and cumulative evidence](https://github.com/Jarryd22/golfhub-perth/blob/0966d186d70a70313697293174010ebb58eff789/docs/qa/2026-11-21-cache-age/REPORT.md).\n\nPreserved history: an initial lazy-handler fixture correction, a 19-pass/one-failed test run with an incorrect per-day range-context expectation, and a staged whitespace failure on three raw log spaces. The final oracle checks the submitted range plus each exact per-day URL/row; original raw logs are retained as gzip archives. No application behavior or test bound was weakened for these corrections.\n\nNo natural malformed-cache incidence is claimed. Installed Windows/Android, live cache/weather/provider/bookability, actual browser/booking/hold, notification delivery and native accessibility were not tested. Historical Windows `cache_close`, offscreen/native modal focus and canonical source integration remain unresolved. No merge, deployment, release or production/manual dispatch.\n\nExact-head CI:\n- [Windows desktop push](https://github.com/Jarryd22/golfhub-perth/actions/runs/44844526869/job/136660859716): 234 tests, 21 isolated modules.\n- [Windows desktop PR](https://github.com/Jarryd22/golfhub-perth/actions/runs/44844598456/job/136661087907): 234 tests, 21 isolated modules.\n- [Linux cache PR](https://github.com/Jarryd22/golfhub-perth/actions/runs/44844598535/job/136661087830): 95 tests plus actionlint.\n\nRemote branch/PR head is `0966d186d70a70313697293174010ebb58eff789`. The PR merge `b34f306c52d217f6a6aef90955c67ac7151e3dbb` has the expected PR33/head parents and tree `b173d996ff44515619ef602c85ba0b99fc9e3e65`, identical to the reviewed repair tree. Main remains unchanged; PR34 remains draft/unmerged. Independent publication checks passed without denied or failed lookups. Hosted Windows CI is source-test evidence, not installed-device validation. The repair worktree is clean and the original dirty checkout is preserved."
+    },
+    {
+      "number": 33,
+      "title": "Fix desktop browser handoff failure feedback",
+      "url": "https://github.com/Jarryd22/golfhub-perth/pull/33",
+      "state": "open",
+      "draft": true,
+      "head": {
+        "ref": "fix/desktop-browser-handoff-20261120",
+        "sha": "4fe841359f1d0b3e4a261649c286f04d0bfbac54"
+      },
+      "base": {
+        "ref": "fix/desktop-startup-search-20261119",
+        "sha": "66eaf00f76e748cf6f76ef6a758574a3d996360c"
+      },
+      "updated_at": "2026-11-20T01:11:51Z",
+      "body": "Golf Hub silently ignored a browser launch returning false, while launch exceptions escaped eight course/booking button paths. A shared handoff now attempts the same URL once and displays a parented, readable warning with the exact plain-text address for manual opening. Successful launches, destinations, player/date context, cancellation and booking consent remain unchanged.\n\nStacked on #32 (`66eaf00f76e748cf6f76ef6a758574a3d996360c`). This is a desktop source repair; canonical source integration and installed-device validation remain pending.\n\nValidation at `4fe841359f1d0b3e4a261649c286f04d0bfbac54`:\n- Same final test file: baseline 11 passed / eight failed methods (24 assertion records); repair 19/19. Eleven added methods cover 32 browser-outcome subscenarios and missing-link/cancel/confirmed-plan guards. Original eight methods remain unchanged.\n- Final local aggregate: **361 passed = 229 desktop + 95 cache/integrity + 37 additional**, 28 isolated processes; zero failures/errors/skips.\n- Four actual offscreen modal cases: 68 assertions, short/long URLs at 980×640 and 1280×800. Separate keyboard expansion verification on PR32: 84 assertions and four intercepted BOOK callbacks; no expansion repair needed.\n- Compile, actionlint, whitespace/artifact checks and independent review passed. All five workflows unchanged; only normal repair push/PR CI. All three exact-head CI runs passed on attempt 1; no failed/cancelled runs were returned by the complete all-event query.\n\n[Full report and cumulative evidence](https://github.com/Jarryd22/golfhub-perth/blob/4fe841359f1d0b3e4a261649c286f04d0bfbac54/docs/qa/2026-11-20-browser-handoff/REPORT.md).\n\nPreserved failures: three initial fixture ownership errors; a visually unreadable early warning despite passing tests; 24 intermediate selection-order failures, corrected without weakening tests; two automatic-focus failures also reproduced in plain Qt. Final retry probes explicitly reactivate the host. Native focus, clipboard, real browser/page loading, live bookings/holds and notification delivery were not tested. Historical Windows `cache_close` and canonical desktop/mobile reconciliation remain unresolved. No merge, release, deployment or production dispatch.\n\nExact-head CI:\n- [Windows desktop push](https://github.com/Jarryd22/golfhub-perth/actions/runs/44651318146/job/136006627165): 229 tests, 21 isolated modules.\n- [Windows desktop PR](https://github.com/Jarryd22/golfhub-perth/actions/runs/44651385641/job/136006857096): 229 tests, 21 isolated modules.\n- [Linux cache PR](https://github.com/Jarryd22/golfhub-perth/actions/runs/44651385696/job/136006857485): 95 tests plus actionlint.\n\nThe pushed branch and PR head match `4fe841359f1d0b3e4a261649c286f04d0bfbac54`. PR merge `0308ba5ba253c7544bb63ea631e783f64daa90bb` has the expected parents and tree `4af8d47da7c848ef6d7549d273bfea80e8b71910`, equal to the tested repair tree. Main is unchanged; this PR remains draft/unmerged. Hosted Windows CI is source-test evidence, not installed-device QA.\n\nPublication audit retained two optional encoded branch-metadata lookups rejected with HTTP400 INVALID_ARGUMENT and a missing local merge-object lookup. None was retried; prior permitted ref metadata, independent PR metadata and distinct Git commit/tree metadata verified the required publication facts. These were read-only lookup failures, not approval denials or uncertain writes."
+    },
+    {
+      "number": 32,
+      "title": "Cancel deferred startup refresh after explicit searches",
+      "url": "https://github.com/Jarryd22/golfhub-perth/pull/32",
+      "state": "open",
+      "draft": true,
+      "head": {
+        "ref": "fix/desktop-startup-search-20261119",
+        "sha": "66eaf00f76e748cf6f76ef6a758574a3d996360c"
+      },
+      "base": {
+        "ref": "fix/desktop-cache-live-handoff-20261117",
+        "sha": "23defe0efec9cd98e31c65af3744d5730a1391d2"
+      },
+      "updated_at": "2026-11-19T01:04:35Z",
+      "body": "An early Refresh Live or Find request leaves the automatic startup cache search scheduled. If controls change afterward, that unsubmitted request can replace the accepted context: controlled PR31 reproduction passed January 3 / 18-hole live rows to saving in a January 4 / nine-hole envelope and labelled BOOK with January 4. An automatic request can also overwrite an explicitly queued Find.\n\nCancel only the two deferred startup timers after a valid search is accepted. Four stop calls preserve refused/invalid requests, explicit queues, normal startup, scrolling, Perth rollover and native ownership. Providers, persistence, timeouts and workflows are unchanged.\n\nStacked on #31 (`23defe0efec9cd98e31c65af3744d5730a1391d2`). Exact repair head: `66eaf00f76e748cf6f76ef6a758574a3d996360c`.\n\nValidation:\n- Final identical regression file: exact PR31 **10 passed / 5 failed**; repair **15/15 passed**. Eight methods added; the seven original methods/helpers are unchanged.\n- Final applicable aggregate: **350 passed** (218 desktop CI-selected + 95 cache/integrity + 37 additional), zero failures/errors/skips across 28 isolated processes.\n- Two actual Qt event-loop startup probes pass 14 recovery checks after repair. Three normal-startup/early-close controls retain 25 recorded assertions per source, plus a separate start-once check.\n- Compilation, actionlint 1.7.12, whitespace/artifact verification and independent source/evidence review pass.\n- Remote branch/PR head independently verified at the exact repair commit. Virtual merge `b95647367484a5da47c1a48b2630af1ffc7009ba` has the correct base/head parents and the same tree as the reviewed repair.\n- All **three exact-head CI runs passed on attempt 1**, with no failed/cancelled runs in the complete head-SHA query: [Windows push: 218 tests](https://github.com/Jarryd22/golfhub-perth/actions/runs/44433698394), [Windows PR: 218 tests](https://github.com/Jarryd22/golfhub-perth/actions/runs/44433788979), [Linux PR: 95 tests + actionlint](https://github.com/Jarryd22/golfhub-perth/actions/runs/44433788804). Test counts and checkout commits were checked in the job logs.\n\n[Full November 19 report, commands and preserved evidence](https://github.com/Jarryd22/golfhub-perth/blob/66eaf00f76e748cf6f76ef6a758574a3d996360c/docs/qa/2026-11-19-startup-search/REPORT.md). Cumulative checklist/backlog updated.\n\nThe new probes use real UI timers with inert worker threads and intercepted persistence; no actual incorrect cache write or natural production incidence is claimed. Three initial fixture-quit timeouts, intermediate test results and tool failures are retained. The unchanged real-thread lifecycle suite passed in the local aggregate and both hosted Windows CI runs; historical Windows `cache_close` diagnosis remains unresolved. Hosted Windows CI is automated/offscreen source testing, not installed-device verification. Declared desktop source is 5.0; installed Windows/Android, live providers/bookings, notification delivery and canonical-source integration were not verified. No merge, deployment, release or production/manual workflow dispatch."
+    },
+    {
+      "number": 31,
+      "title": "Resume live fallback after repeated searches",
+      "url": "https://github.com/Jarryd22/golfhub-perth/pull/31",
+      "state": "open",
+      "draft": true,
+      "head": {
+        "ref": "fix/desktop-cache-live-handoff-20261117",
+        "sha": "23defe0efec9cd98e31c65af3744d5730a1391d2"
+      },
+      "base": {
+        "ref": "fix/desktop-cache-persistence-20261113",
+        "sha": "a3e522b5e2d79856f994fb342a7c6b1253a1143d"
+      },
+      "updated_at": "2026-11-17T00:34:45Z",
+      "body": "A repeated single-date search can remain on “Checking the shared cache” after all work has ended: if the cache misses after a previous live result but before that worker's cleanup, the live fallback is rejected and lost.\n\nRetain the submitted fallback until old ownership is released, then start it once. New valid searches supersede it; invalid input preserves it; accepted close cancels it. Keep cached results immediately usable and retain busy controls while replacement results are pending. Provider logic, timeouts, persistence and workflows are unchanged.\n\nStacked on #30 (`a3e522b5e2d79856f994fb342a7c6b1253a1143d`). Exact repair head: `23defe0efec9cd98e31c65af3744d5730a1391d2`.\n\nValidation:\n- Same final regression file on exact PR30: 14 passed / 8 failed, with all ten original tests passing; repair: 22/22 passed.\n- Controlled offscreen journeys: four lost handoffs now resume once with the submitted date/holes/players/time context; both cache-hit and normal-fallback controls remain passing.\n- Aggregate: 342 passed (210 desktop CI-selected + 95 cache/integrity + 37 additional), zero failures/errors/skips across 28 isolated modules.\n- Compilation, actionlint 1.7.12 and independent source/evidence review passed. Original test assertions and timeout bounds are unchanged.\n- Remote branch and PR head independently verified at the exact repair head; PR checkout merge `baccb67de848a0a3606f76282b8db9b0577eaee5` has the correct base/head parents and the same tree as the repair.\n- All three exact-head CI runs completed successfully on attempt 1, with no failed/cancelled runs in the complete head-SHA query: [Windows push: 210 tests](https://github.com/Jarryd22/golfhub-perth/actions/runs/43988122302), [Windows PR: 210 tests](https://github.com/Jarryd22/golfhub-perth/actions/runs/43988504444), [Linux PR: 95 tests + actionlint](https://github.com/Jarryd22/golfhub-perth/actions/runs/43988504524). Counts and checkout SHAs were verified from job logs.\n\n[Full November 17 report and preserved evidence](https://github.com/Jarryd22/golfhub-perth/blob/23defe0efec9cd98e31c65af3744d5730a1391d2/docs/qa/2026-11-17-cache-live-handoff/REPORT.md). Cumulative checklist and backlog are updated. The initial diagnostic's eight fixture callback TypeErrors and earlier regression runs are retained, followed by clean baseline reproduction and final passing runs.\n\nLinux offscreen tests and Windows hosted offscreen CI use controlled QObject signals/inert thread stand-ins to establish the new handoff behavior. The unchanged real-thread lifecycle suite also passes in the local aggregate and both Windows CI runs; these green runs do not diagnose the historical Windows timeout. Installed-device behavior, natural native scheduling of this handoff, live providers/bookings and notification delivery were not tested. Historical Windows `cache_close` diagnosis and canonical desktop/mobile integration remain unresolved. No merge, deployment, release or production/manual workflow dispatch."
+    },
+    {
+      "number": 30,
+      "title": "Keep valid shared data when local saving fails",
+      "url": "https://github.com/Jarryd22/golfhub-perth/pull/30",
+      "state": "open",
+      "draft": true,
+      "head": {
+        "ref": "fix/desktop-cache-persistence-20261113",
+        "sha": "a3e522b5e2d79856f994fb342a7c6b1253a1143d"
+      },
+      "base": {
+        "ref": "fix/desktop-cache-completion-20261112",
+        "sha": "8dff803ebc6e61b1a309d7c17c5277909392f5d2"
+      },
+      "updated_at": "2026-11-13T00:33:55Z",
+      "body": "A valid shared-cache download currently becomes None if writing its local copy raises OSError. The search can then display previous saved data, unnecessarily request live data, or lose multi-date coverage despite already having valid results.\n\nCatch OSError only around save_local_snapshot and return the validated shared payload. Existing download/validation guards and atomic saving remain unchanged; Qt UI, workers, filtering, booking and workflows are untouched. Results remain labelled SHARED CACHE. Fresh data is not guaranteed saved for later offline use; this does not repair storage or alter permissions.\n\nStacked on unchanged #29 (`8dff803ebc6e61b1a309d7c17c5277909392f5d2`). No duplicate persistence fix found across 31 current source refs and 16 known local sources.\n\nValidation:\n- Identical final files on exact PR29: 21 methods, 15 pass / all six new methods fail, seven assertion records including subcases.\n- Final focused modules: 14/14 cache and 7/7 UI tests. **330/330 local aggregate tests** = 198 desktop + 95 cache/integrity + 37 additional, 28 isolated processes, zero failures/errors/skips.\n- Independent nine-case UI probe: four save-failure outcomes corrected, five normal-save/invalid/transport controls unchanged. Old saved bytes remain unchanged.\n- Separate rechecks: 50 filter combinations, five startup decisions and eight PR29 inert-completion cases pass. Compile, whitespace, actionlint 1.7.12 and independent source/evidence review pass.\n- Candidate tests passed first attempts. Expected baseline failures and the initial diagnostic age-fixture correction are retained; the original correction diff is preserved byte-exact in gzip.\n\n[Full report and before/after evidence](https://github.com/Jarryd22/golfhub-perth/blob/a3e522b5e2d79856f994fb342a7c6b1253a1143d/docs/qa/2026-11-13-cache-persistence/REPORT.md) · [Cumulative checklist](https://github.com/Jarryd22/golfhub-perth/blob/a3e522b5e2d79856f994fb342a7c6b1253a1143d/docs/QA_CHECKLIST.md) · [Prioritized backlog](https://github.com/Jarryd22/golfhub-perth/blob/a3e522b5e2d79856f994fb342a7c6b1253a1143d/docs/IMPROVEMENT_BACKLOG.md).\n\nTested/pushed/remote-verified commit: `a3e522b5e2d79856f994fb342a7c6b1253a1143d`. Base remains `8dff803ebc6e61b1a309d7c17c5277909392f5d2`. PR merge `ef3d078d0c73e6fa3e29f112397f197b16fe9eb0` has these exact parents and the same tree as the head (`7e1555208491ce06b7c3bf29b99748c8d3c925b3`). Committed source/test hashes match reviewed and locally tested files; worktree is clean.\n\nAll exact-head events enumerated: **3/3 terminal success**, each attempt 1, **zero failed/cancelled runs or reruns**. Job logs confirm:\n- [Windows push](https://github.com/Jarryd22/golfhub-perth/actions/runs/43337706548): **198 tests**, 21 isolated modules, including both new UI regressions.\n- [Windows PR](https://github.com/Jarryd22/golfhub-perth/actions/runs/43337787479): **198 tests**, 21 isolated modules, including both new UI regressions.\n- [Linux PR](https://github.com/Jarryd22/golfhub-perth/actions/runs/43337785151): **95 cache/integrity tests**, including four new persistence regressions, plus actionlint 1.7.12.\n\nWindows uses PySide6 6.12.0 with offscreen source tests, not installed-device validation. Normal push/PR CI only; no manual or production dispatch. Historical failures remain preserved in linked reports.\n\nTests inject storage/transport failures in isolated temporary paths; no actual permission change, disk exhaustion or production incident is claimed. Installed Windows/Android, live providers/bookings and notification delivery are untested. Historical Windows cache_close and canonical-source integration remain unresolved. The prior production-history denial was not retried. Optional archive discovery at /tmp/codex-daemon-1000 was denied by OS permissions and left untouched; all known-source comparisons completed. No merge, deploy, release, production/manual workflow dispatch or security change."
+    },
+    {
+      "number": 29,
+      "title": "Complete cache searches after executor failures",
+      "url": "https://github.com/Jarryd22/golfhub-perth/pull/29",
+      "state": "open",
+      "draft": true,
+      "head": {
+        "ref": "fix/desktop-cache-completion-20261112",
+        "sha": "8dff803ebc6e61b1a309d7c17c5277909392f5d2"
+      },
+      "base": {
+        "ref": "fix/desktop-course-count-20261108",
+        "sha": "4616694b65bf50d481dfd985b94e0fc213c38f0a"
+      },
+      "updated_at": "2026-11-12T01:08:24Z",
+      "body": "An exception while setting up or submitting the shared-cache executor, iterating completed futures, or leaving the executor bypasses CacheWorker.finished. Controlled baseline failures leave the UI on “Checking shared cache” and bypass its recovery/quit connections.\n\nCatch ordinary executor-orchestration exceptions before the existing single completion emission. Preserve already collected snapshots and use existing saved-cache, single-date live-fallback and multi-date unavailable/link recovery. No ownership, timeout, provider retry, workflow or failure-UI changes. This does not resolve work that hangs without returning.\n\nStacked on unchanged #28 (`4616694b65bf50d481dfd985b94e0fc213c38f0a`). Only CacheWorker.run changes; eight regressions are added to the existing CI-selected multi-day module.\n\nValidation:\n- Identical final test file on exact PR28: 20 methods, 14 pass / six new methods fail, nine assertion records including subcases, zero errors/skips.\n- Final focused module: 20/20 pass. **324/324 local aggregate tests** = 196 desktop + 91 cache/integrity + 37 additional, 28 isolated processes, zero failures/errors/skips.\n- Independent probes: five inert missing-completion failures become zero; all eight inert cases complete once. Three real-QThread failure/recovery/partial/queued-context scenarios pass on the repair; baseline required explicit test cleanup after the injected errors.\n- Separate replays: 50 filters, five startup decisions, 14 course-count states and four grid/booking controls pass. Compile, whitespace, actionlint and independent review pass.\n- Original failing baseline evidence is retained. Initial screenshot timing and its capture-only settling replay are documented; original captures/logs remain byte-exact. No regression-fixture correction or candidate test failure.\n\n[Full report and before/after evidence](https://github.com/Jarryd22/golfhub-perth/blob/8dff803ebc6e61b1a309d7c17c5277909392f5d2/docs/qa/2026-11-12-cache-completion/REPORT.md) · [Cumulative checklist](https://github.com/Jarryd22/golfhub-perth/blob/8dff803ebc6e61b1a309d7c17c5277909392f5d2/docs/QA_CHECKLIST.md) · [Prioritized backlog](https://github.com/Jarryd22/golfhub-perth/blob/8dff803ebc6e61b1a309d7c17c5277909392f5d2/docs/IMPROVEMENT_BACKLOG.md).\n\nTested/pushed/remote-verified commit: `8dff803ebc6e61b1a309d7c17c5277909392f5d2`. Base remains `4616694b65bf50d481dfd985b94e0fc213c38f0a`. PR merge `3aaa2d933b45938674b586c1b78737a66a9b359b` has these exact parents and the same tree as the head (`73978140e42fcb3c8cdd2cbb9ff3d79402145476`). Committed app/test hashes match the reviewed/local-tested source; worktree is clean.\n\nAll exact-head events enumerated: **3/3 terminal success**, each attempt 1, **zero failed/cancelled runs or reruns**. Job logs confirm:\n- [Windows push](https://github.com/Jarryd22/golfhub-perth/actions/runs/43132086018): **196 tests**, 21 isolated modules.\n- [Windows PR](https://github.com/Jarryd22/golfhub-perth/actions/runs/43132154739): **196 tests**, 21 isolated modules.\n- [Linux PR](https://github.com/Jarryd22/golfhub-perth/actions/runs/43132154657): **91 tests** plus actionlint 1.7.12.\n\nAll eight new methods pass in both Windows jobs. Windows uses PySide6 6.12.0 with offscreen source testing; this is not installed-device UI validation. Normal push/PR CI only; no manual or production dispatch. Historical failed executions remain preserved in the linked reports.\n\nEvidence is source/offscreen fault injection, not a production incident or frequency estimate. Historical Windows cache_close diagnosis, hung-work behavior and canonical-source integration remain unresolved. No installed Windows/Android, real provider outage, live booking/holds, native screen-reader or notification delivery testing. The previously denied production-history endpoint was not retried or routed around. No merge, deploy, release or production/manual workflow dispatch."
+    },
+    {
+      "number": 28,
+      "title": "Keep course counts visible after closing the picker",
+      "url": "https://github.com/Jarryd22/golfhub-perth/pull/28",
+      "state": "open",
+      "draft": true,
+      "head": {
+        "ref": "fix/desktop-course-count-20261108",
+        "sha": "4616694b65bf50d481dfd985b94e0fc213c38f0a"
+      },
+      "base": {
+        "ref": "fix/desktop-responsive-grid-20261107",
+        "sha": "405cbec95ed5b9fc84e23dba9fb64a7df98a29bf"
+      },
+      "updated_at": "2026-11-08T01:02:58Z",
+      "body": "Closing the course panel replaces its pending selection count with CHOOSE COURSES while hiding the separate count label. Reuse the existing count helper on close so zero, one, many and name-filtered selections remain visible. Opening still says HIDE COURSES; selection data, eligibility and search decisions are unchanged.\n\nStacked on #27, unchanged base `405cbec95ed5b9fc84e23dba9fb64a7df98a29bf`. This is the deferred P3 count-visibility repair, separate from PR11's selection-signal fix. Only `GolfHub.toggle_courses` changes; no workflow changes.\n\nValidation:\n- Exact PR27 with the identical final 12-method test file: eight existing methods pass, four new methods fail (seven assertion records including subcases).\n- Final source: 12/12 course-control methods and **316/316 aggregate tests** (188 desktop + 91 cache/integrity + 37 additional), 28 isolated processes, zero failures/errors/skips.\n- Actual-input probe: seven hidden-count closures become zero, across 14 recorded states. Six compatibility journeys and seven intercepted search decisions remain unchanged.\n- Separate diagnostics: 50 filter combinations, five startup decisions and four prior-grid controls pass. Compile, CRLF-aware whitespace, actionlint 1.7.12 and independent source/evidence review pass.\n- Candidate tests passed first attempt. Expected baseline failures and prior failed executions, including PR27's corrected initial sparse-grid regression, remain preserved.\n\n[Full report and before/after evidence](https://github.com/Jarryd22/golfhub-perth/blob/4616694b65bf50d481dfd985b94e0fc213c38f0a/docs/qa/2026-11-08-course-count/REPORT.md) · [Cumulative checklist](https://github.com/Jarryd22/golfhub-perth/blob/4616694b65bf50d481dfd985b94e0fc213c38f0a/docs/QA_CHECKLIST.md) · [Prioritized backlog](https://github.com/Jarryd22/golfhub-perth/blob/4616694b65bf50d481dfd985b94e0fc213c38f0a/docs/IMPROVEMENT_BACKLOG.md).\n\nTested/pushed/remote-verified commit: `4616694b65bf50d481dfd985b94e0fc213c38f0a`. Base remains `405cbec95ed5b9fc84e23dba9fb64a7df98a29bf`. GitHub PR merge `92287955290f2db81212acaf0c97a0ccba4a76b8` has those exact parents and the same tree as the head (`d6f13342f4bc15f52aec785818d2b8fb0ebc4ec2`). Committed app/test hashes match the reviewed and locally tested files; worktree is clean.\n\nAll exact-head workflow events enumerated: **3/3 successful**, each attempt 1, no failed/cancelled executions or reruns. Job logs confirm:\n- [Windows push](https://github.com/Jarryd22/golfhub-perth/actions/runs/42432318838): **188 tests**, 21 isolated modules, including all four new methods.\n- [Windows PR](https://github.com/Jarryd22/golfhub-perth/actions/runs/42432358301): **188 tests**, 21 isolated modules, including all four new methods.\n- [Linux PR](https://github.com/Jarryd22/golfhub-perth/actions/runs/42432358288): **91 cache/integrity tests** plus actionlint 1.7.12.\n\nWindows jobs use PySide6 6.12.0 with offscreen source tests; they do not establish installed-app or device behavior. Historical failures remain documented rather than erased by these passes. No manual workflow dispatch or production trigger was used.\n\nLocal tests are Linux Qt offscreen source checks with blocked external calls/intercepted handoffs. No installed Windows/Android, live provider/bookings, native screen-reader or notification-delivery testing. Historical Windows cache_close diagnosis and canonical-source/release integration remain pending. The prior denied production-history lookup was neither retried nor routed around. No merge, deployment, release or production dispatch."
+    },
+    {
+      "number": 27,
+      "title": "Reclaim unused responsive grid columns after narrowing",
+      "url": "https://github.com/Jarryd22/golfhub-perth/pull/27",
+      "state": "open",
+      "draft": true,
+      "head": {
+        "ref": "fix/desktop-responsive-grid-20261107",
+        "sha": "405cbec95ed5b9fc84e23dba9fb64a7df98a29bf"
+      },
+      "base": {
+        "ref": "fix/desktop-empty-link-guidance-20261106",
+        "sha": "2fa359011391f5307aeb60c0f18ba9370190d77f"
+      },
+      "updated_at": "2026-11-07T00:39:49Z",
+      "body": "Narrowing an existing result grid from three columns to two left an unused column consuming 173 pixels of a 683-pixel view. Cards stayed 250/250 pixels wide instead of the 337/336 pixels used by a fresh narrow view. Reset obsolete column stretch while preserving active-column allocation, sparse-card widths, visibility limits and booking behavior.\n\nThis is a small **P3 visual-consistency repair**, stacked on unchanged draft #26 (`2fa359011391f5307aeb60c0f18ba9370190d77f`). Baseline booking and show-all actions were already usable. Only two runtime lines change; all 28 inspected source refs and the loose checkout lack this repair.\n\n- Identical final eight-method file on exact #26: **3 pass / 5 fail methods**, ten assertion records including subcases. Corrected source: **8/8 pass**.\n- Final local aggregate **312/312 = 184 desktop + 91 cache/integrity + 37 additional**, zero failures/errors/skips.\n- Separate final diagnostics: four configured show-all/booking controls and resize geometry, **50 filters**, **five startup decisions**, plus independent **48-state grid geometry** review.\n- Independent review caught a sparse-card regression in the initial patch despite six/310 earlier tests passing. Expanded tests failed two methods/three records on that candidate; the corrected loop and added coverage preserve the prior sparse widths. Original source, failures and intermediate passes remain in the report.\n- Workflow triggers were inspected before pushing: normal repair test CI only; no manual dispatch or production side effects. Historical Windows `cache_close`, canonical integration and native/device/delivery limitations remain unresolved. A separate hidden course-selection count issue is deferred.\n\n[Full report](https://github.com/Jarryd22/golfhub-perth/blob/405cbec95ed5b9fc84e23dba9fb64a7df98a29bf/docs/qa/2026-11-07-responsive-grid/REPORT.md) · [Cumulative checklist](https://github.com/Jarryd22/golfhub-perth/blob/405cbec95ed5b9fc84e23dba9fb64a7df98a29bf/docs/QA_CHECKLIST.md) · [Prioritized backlog](https://github.com/Jarryd22/golfhub-perth/blob/405cbec95ed5b9fc84e23dba9fb64a7df98a29bf/docs/IMPROVEMENT_BACKLOG.md)\n\nFinal head: `405cbec95ed5b9fc84e23dba9fb64a7df98a29bf`. Remote branch verified by `git ls-remote` and PR metadata; base #26 remains unchanged. GitHub merge `4df7f8783f8fba468b0107d6338f63c109fbc447` has the expected base/head parents and tree `7134310ce5ddb1ace9c2b165e9bad9b191a88608`, identical to the repair tree.\n\nThe all-event exact-head query returned **three runs, all attempt 1 / success**, with **zero failed or cancelled runs**:\n\n| Event / check | Terminal result |\n|---|---|\n| [Push Windows desktop](https://github.com/Jarryd22/golfhub-perth/actions/runs/42319325601/job/128239749690) | 184 tests pass; checkout is exact repair head |\n| [PR Windows desktop](https://github.com/Jarryd22/golfhub-perth/actions/runs/42319387740/job/128239957856) | 184 tests pass; verified identical merge tree |\n| [PR Linux cache/integrity](https://github.com/Jarryd22/golfhub-perth/actions/runs/42319387741/job/128239957931) | 91 tests and actionlint pass; same merge tree |\n\nWindows CI uses Qt 6.12.0 and offscreen source widgets. These successes do not resolve PR14's historical Windows `cache_close` failure (76 passed / one child timeout), establish canonical integration or validate installed/native devices. No timeout or lifecycle assertion changed. The earlier failed sparse-card candidate and baseline tests are preserved; neither was published as a repair commit. Final staged whitespace checks pass after preserving the original raw unittest log compressed and normalizing its trailing space only in the readable view. No current publication or CI blocker remains. No merge, deploy, release, provider booking/hold, notification or denied production-history retry occurred."
+    },
+    {
+      "number": 26,
+      "title": "Keep empty-result guidance consistent with available course links",
+      "url": "https://github.com/Jarryd22/golfhub-perth/pull/26",
+      "state": "open",
+      "draft": true,
+      "head": {
+        "ref": "fix/desktop-empty-link-guidance-20261106",
+        "sha": "2fa359011391f5307aeb60c0f18ba9370190d77f"
+      },
+      "base": {
+        "ref": "fix/desktop-live-button-state-20261105",
+        "sha": "0d09ee3dbbb16b8a2a53851b532e6e59b7c16269"
+      },
+      "updated_at": "2026-11-06T01:10:27Z",
+      "body": "An integrated-only search with no matching times told golfers that official course links were available below, although no link card or action was rendered. Include that sentence only when selected direct-course cards will actually appear; preserve existing recovery advice, filters, cards and link destinations.\n\nStacked on unchanged draft #25 (`0d09ee3dbbb16b8a2a53851b532e6e59b7c16269`). Reviewed against all 23 existing drafts and 27 source refs; no duplicate repair.\n\n- Identical final regressions: exact PR25 **3 pass / 4 fail methods** (5 assertion records including subcases), repaired **7/7**.\n- Final local aggregate **304/304 = 176 desktop + 91 cache/integrity + 37 additional**, zero failures/errors/skips.\n- Separate final offscreen diagnostics: **4/4 configured cases, 50/50 filters, 5/5 startup decisions**, zero callbacks; independent review, compile, whitespace and actionlint pass.\n- Initial date/URL fixture mistakes and their failed executions are preserved. Historical Windows `cache_close`, canonical/release-candidate integration, native/device and notification-delivery limits remain unresolved.\n- No production/history dispatch, live booking/provider action, release or deployment. Prior denied history endpoint was not retried.\n\n[Full dated report](https://github.com/Jarryd22/golfhub-perth/blob/2fa359011391f5307aeb60c0f18ba9370190d77f/docs/qa/2026-11-06-empty-link-guidance/REPORT.md) · [Cumulative checklist](https://github.com/Jarryd22/golfhub-perth/blob/2fa359011391f5307aeb60c0f18ba9370190d77f/docs/QA_CHECKLIST.md) · [Backlog](https://github.com/Jarryd22/golfhub-perth/blob/2fa359011391f5307aeb60c0f18ba9370190d77f/docs/IMPROVEMENT_BACKLOG.md)\n\nFinal repair head: `2fa359011391f5307aeb60c0f18ba9370190d77f`. Remote branch verified with `git ls-remote` and PR metadata. Base #25 remains unchanged. GitHub merge `677a998d6258cc3bdcac00d12424dca1562a108d` has the expected base/head parents and tree `4b4ba5a3cd7ad186a4abea8868b65e39150b77f5`, identical to the repair head.\n\nAll-event exact-head Actions query returned **three runs**, all **attempt 1 / success**; **zero failed or cancelled runs**:\n\n| Event / check | Confirmed result |\n|---|---|\n| [Push Windows desktop](https://github.com/Jarryd22/golfhub-perth/actions/runs/42141672577/job/127643209337) | 176 tests pass; checkout is exact repair head |\n| [PR Windows desktop](https://github.com/Jarryd22/golfhub-perth/actions/runs/42141724927/job/127643388824) | 176 tests pass; checkout is the verified identical merge tree |\n| [PR Linux cache/integrity](https://github.com/Jarryd22/golfhub-perth/actions/runs/42141724766/job/127643388789) | 91 tests and actionlint pass; same verified merge tree |\n\nBoth Windows runs use Qt 6.12.0 and are offscreen source tests. They do **not** resolve PR14's historical Windows `cache_close` timeout (76 passed / one failed), nor validate an installed client. The current successful lifecycle module was unchanged, with no relaxed timeout.\n\nRetained tooling outcomes: the saved executor disconnected during initial read-only work and recovered before edits. A post-push connector lookup using a percent-encoded branch path returned HTTP400 invalid-repository-path; its wrapper then tried to parse absent content. No write was attempted by that script, the rejected endpoint was not retried, and the already-planned git/PR reads independently verified the authorized remote branch. Exact-head CI reads succeeded. This is separate from the older production workflow-history allow-list denial, which remains unqueried. No outstanding publication or CI blocker remains."
+    },
+    {
+      "number": 25,
+      "title": "Align live refresh availability and disabled appearance",
+      "url": "https://github.com/Jarryd22/golfhub-perth/pull/25",
+      "state": "open",
+      "draft": true,
+      "head": {
+        "ref": "fix/desktop-live-button-state-20261105",
+        "sha": "0d09ee3dbbb16b8a2a53851b532e6e59b7c16269"
+      },
+      "base": {
+        "ref": "fix/desktop-live-recovery-20261104",
+        "sha": "53cbfd463af717b3e1e7670af1911e0cd11c4714"
+      },
+      "updated_at": "2026-11-05T00:27:14Z",
+      "body": "If a golfer selects multiple dates during a live request, success, failure or cancellation re-enables Refresh Live even though multi-date live refresh is unsupported. It also becomes enabled while the old worker is still owned or the window is closing, when clicks are ignored. The existing OutlineButton style additionally overrides the intended disabled text color.\n\nThe repair recomputes availability from pending dates, request ownership and closing state, then restores eligible single-date retry after cleanup. One selector correction restores the existing disabled palette without changing colors or layout. Worker ownership, cleanup waits/timers, provider requests, successful persistence and submitted result/booking context are unchanged.\n\nStacked on unchanged draft #24 (`53cbfd463af717b3e1e7670af1911e0cd11c4714`). Repair head: `0d09ee3dbbb16b8a2a53851b532e6e59b7c16269`.\n\nValidation:\n- Identical final new test file on exact PR24: **1 passed / 9 failed**; repaired **10/10**, zero errors/skips.\n- Final local aggregate: **297/297 = 169 desktop CI-selected + 91 cache/integrity + 37 additional booking/rendering**, zero failures/errors/skips.\n- Final **50 filter + 5 startup diagnostics**, six state scenarios, closing and palette probes passed with zero callbacks. Multi-date action stays disabled in 3/3 completion outcomes; all six retained-cleanup states stay disabled; eligible single-date retries remain usable in 3/3.\n- Actual Qt disabled text changes from `#f6f6f6` to the existing `#7d7d7d`, restoring `#f6f6f6` when enabled. Before/after 1280×800 and 980×640 offscreen images inspected.\n- Compile, CRLF-aware whitespace, pinned actionlint and independent review pass. All four reviewed file hashes match tested/committed files.\n- Initial state-only **296-test** pass is preserved separately; the final suite/diagnostics reran after the selector change. Lifecycle tests/timeouts are byte-identical to PR24. Prior recovery assertions now explicitly check disabled-before/enabled-after cleanup. An archived-source whitespace issue and a reviewer-only JSON inspection error are retained and corrected; neither changed runtime code or test expectations.\n- Remote head `0d09ee3dbbb16b8a2a53851b532e6e59b7c16269` verified; **all three exact-head CI runs passed on attempt 1**, with no failed/cancelled runs or reruns:\n  - [Push Windows desktop](https://github.com/Jarryd22/golfhub-perth/actions/runs/41941007256): **169/169**.\n  - [PR Windows desktop](https://github.com/Jarryd22/golfhub-perth/actions/runs/41941099511): **169/169**.\n  - [PR Linux cache + workflow lint](https://github.com/Jarryd22/golfhub-perth/actions/runs/41941099534): **91/91**, actionlint passed.\n- Checkout logs confirm exact repair head for push and PR merge `6befaa8f7d616a49c47865806d59b0b460eb959b` for both PR runs. Merge parents are unchanged PR24 plus this head; head and merge trees equal `e0ed21239c6821078edd0b2793694063153393b8`.\n- Windows CI used Python 3.12.10 / PySide6 6.12.0; Linux cache CI used Python 3.12.16. Source/offscreen CI does not resolve the historical Windows timeout or establish installed-device behavior.\n\n[Full report and before/after evidence](https://github.com/Jarryd22/golfhub-perth/blob/0d09ee3dbbb16b8a2a53851b532e6e59b7c16269/docs/qa/2026-11-05-live-button/REPORT.md) · [Cumulative checklist](https://github.com/Jarryd22/golfhub-perth/blob/0d09ee3dbbb16b8a2a53851b532e6e59b7c16269/docs/QA_CHECKLIST.md) · [Prioritized backlog](https://github.com/Jarryd22/golfhub-perth/blob/0d09ee3dbbb16b8a2a53851b532e6e59b7c16269/docs/IMPROVEMENT_BACKLOG.md).\n\nHistorical Windows `cache_close` diagnosis and canonical-source/freshness integration remain unresolved. Installed/native Windows/Android UI, live provider/bookings and notification delivery were not tested. The previously denied production workflow-history lookup was not repeated or routed around; bounded publication/source-schedule inspection completed without inferring workflow health.\n\nNo merge, deploy, release, production/manual workflow dispatch, credentials/security change, spending, outreach, booking/hold or notification occurred."
+    },
+    {
+      "number": 24,
+      "title": "Show accurate recovery after live refresh failure or stop",
+      "url": "https://github.com/Jarryd22/golfhub-perth/pull/24",
+      "state": "open",
+      "draft": true,
+      "head": {
+        "ref": "fix/desktop-live-recovery-20261104",
+        "sha": "53cbfd463af717b3e1e7670af1911e0cd11c4714"
+      },
+      "base": {
+        "ref": "fix/desktop-offline-course-links-20261103",
+        "sha": "50ae64a00b4372d1f8c33dd787c2d5406510da2e"
+      },
+      "updated_at": "2026-11-04T01:05:44Z",
+      "body": "A cold live refresh can fail without any results, yet leave **Checking courses live...** on screen and claim cached results were preserved. Stopping before the first result has the same false cache claim. Clearing an earlier view also leaves its metadata behind, allowing invisible cards to count as retained results.\n\nThis repair replaces cold failure/stop states with truthful retry guidance, describes genuinely retained cards as previous results, and resets metadata when cards are removed. Captured booking/lazy-date context, successful persistence, provider requests/retries and worker ownership remain unchanged. Only three existing UI methods change.\n\nStacked on unchanged draft #23 (`50ae64a00b4372d1f8c33dd787c2d5406510da2e`). Repair head: `53cbfd463af717b3e1e7670af1911e0cd11c4714`.\n\nValidation:\n- Identical final new file on exact PR23: **2 passing / 9 failing methods**, ten failed assertion/subtest records, zero errors/skips. Repaired: **11/11**.\n- Final local aggregate: **287/287 = 159 desktop CI-selected + 91 cache/integrity + 37 additional booking/rendering**, zero failures/errors/skips.\n- Separate **50 filter** and **5 startup** scenarios passed. Before/after actual synchronous worker failed-signal probes and 1280×800 / 980×640 offscreen images confirm visible recovery guidance and reachable retry controls.\n- Python compile, CRLF-aware whitespace, checksum-verified actionlint and independent review passed. Reviewed file hashes match tested/committed files.\n- Initial baseline test-helper shadowing caused four failure records and six fixture errors; initial source/logs and the corrected final baseline are retained. No application workaround, relaxed assertion or timeout change. Existing lifecycle expectations are sharpened for their cold fixture; the standard suite ran once.\n- Remote head `53cbfd463af717b3e1e7670af1911e0cd11c4714` verified; **all three exact-head CI runs passed on attempt 1**, with no failed/cancelled runs or reruns:\n  - [Push Windows desktop](https://github.com/Jarryd22/golfhub-perth/actions/runs/41751340340): **159/159**.\n  - [PR Windows desktop](https://github.com/Jarryd22/golfhub-perth/actions/runs/41751403290): **159/159**.\n  - [PR Linux cache + workflow lint](https://github.com/Jarryd22/golfhub-perth/actions/runs/41751403221): **91/91**, actionlint passed.\n- Checkout logs confirm exact repair head for push and PR merge `bcf07f5821e9c2f09c58d722dd78c6cbdb42b15e` for both PR runs. Merge parents are unchanged PR23 plus this head; head and merge trees equal `7b89102fbb37fba7c903dcbb500b924c5eb76f1f`.\n- Windows CI used Python 3.12.10 / PySide6 6.12.0; Linux cache CI used Python 3.12.15. These green source/offscreen checks do not resolve the historical Windows timeout or establish installed-device behavior.\n\n[Full report and evidence](https://github.com/Jarryd22/golfhub-perth/blob/53cbfd463af717b3e1e7670af1911e0cd11c4714/docs/qa/2026-11-04-live-recovery/REPORT.md) · [Cumulative checklist](https://github.com/Jarryd22/golfhub-perth/blob/53cbfd463af717b3e1e7670af1911e0cd11c4714/docs/QA_CHECKLIST.md) · [Prioritized backlog](https://github.com/Jarryd22/golfhub-perth/blob/53cbfd463af717b3e1e7670af1911e0cd11c4714/docs/IMPROVEMENT_BACKLOG.md).\n\nHistorical Windows `cache_close` diagnosis and canonical-source/freshness integration remain unresolved. Installed/native Windows/Android UI, live providers/bookings and notification delivery were not tested. The optional production workflow-history read was denied by the connector URL allow-list and not retried; declared schedule and bounded immutable publication sampling completed. This does not affect repair CI verification.\n\nNo merge, deploy, release, production workflow dispatch, credentials/security change, spending or live booking/notification occurred."
+    },
+    {
+      "number": 23,
+      "title": "Retain official course links when multi-date cache is unavailable",
+      "url": "https://github.com/Jarryd22/golfhub-perth/pull/23",
+      "state": "open",
+      "draft": true,
+      "head": {
+        "ref": "fix/desktop-offline-course-links-20261103",
+        "sha": "50ae64a00b4372d1f8c33dd787c2d5406510da2e"
+      },
+      "base": {
+        "ref": "fix/desktop-calendar-mouse-20261102",
+        "sha": "bddf4ff537c4e2e5d6d18ab061fa6011cba5430d"
+      },
+      "updated_at": "2026-11-03T00:40:44Z",
+      "body": "When every selected date lacks a shared or saved snapshot, the desktop app hides configured official course links. The same selection shows them as soon as one empty snapshot loads. This repair retains selected official links once per date range while keeping **SHARED CACHE UNAVAILABLE** and the existing retry guidance.\n\nThe existing direct-link rendering block is extracted unchanged and reused by the all-missing path. It uses submitted course/round context, clears stale display references and preserves normal scrolling and keyboard access. It makes no provider or weather request and does not imply checked availability.\n\nStacked on draft #22 (`bddf4ff537c4e2e5d6d18ab061fa6011cba5430d`). Repair head: `50ae64a00b4372d1f8c33dd787c2d5406510da2e`.\n\nValidation:\n- Exact PR22 baseline: identical 10 new test methods produced 3 passes / 7 failures (eight assertion/subtest failure records). Repaired: 10/10.\n- Final local aggregate: **276/276** = 148 desktop CI-selected + 91 cache/integrity + 37 additional booking/rendering tests; no failures, errors or skips.\n- Separate diagnostics: 50/50 filter combinations, 5/5 startup decisions, five before/after link scenarios, and 980×640 offscreen Tab/Space/scroll checks. All-missing direct-only/mixed selections change from 0/0 to 1/2 configured links; loaded and integrated-only behavior is unchanged.\n- Python compile, CRLF-aware whitespace, checksum-verified actionlint and independent review passed. A final evidence checker initially used the wrong metadata key; its corrected hash/link check passed and both outcomes are retained.\n- Remote repair head verified; **all three exact-head CI runs passed on attempt 1**, with no failed/cancelled runs or reruns:\n  - [Push Windows desktop](https://github.com/Jarryd22/golfhub-perth/actions/runs/41554032403): 148/148.\n  - [PR Windows desktop](https://github.com/Jarryd22/golfhub-perth/actions/runs/41554311280): 148/148.\n  - [PR Linux cache + workflow lint](https://github.com/Jarryd22/golfhub-perth/actions/runs/41554311300): 91/91 and actionlint passed.\n- Checkout logs show the exact repair head for push and PR merge `831229788d6a8ca9b82296cf7e9b33f7e3eceb8f` for PR runs. The merge parents are unchanged PR22 plus this head; both head and merge trees equal `9d9200f1ab28ae784125a0062fbc8282f60079f8`. Reviewed application, test and workflow hashes match the committed files.\n- Windows CI used Python 3.12.10 / PySide6 6.12.0; Linux cache CI used Python 3.12.15. These are source/offscreen checks, not installed-device validation.\n\n[Full report](https://github.com/Jarryd22/golfhub-perth/blob/50ae64a00b4372d1f8c33dd787c2d5406510da2e/docs/qa/2026-11-03-offline-links/REPORT.md) · [Cumulative checklist](https://github.com/Jarryd22/golfhub-perth/blob/50ae64a00b4372d1f8c33dd787c2d5406510da2e/docs/QA_CHECKLIST.md) · [Prioritized backlog](https://github.com/Jarryd22/golfhub-perth/blob/50ae64a00b4372d1f8c33dd787c2d5406510da2e/docs/IMPROVEMENT_BACKLOG.md).\n\nNative/installed Windows and Android, live provider/browser/booking behavior and notification delivery were not tested. Historical Windows `cache_close` diagnosis and canonical-source reconciliation remain unresolved; later green CI does not resolve them. Earlier failed executions remain in the dated reports. No merge, deployment, release, production workflow dispatch or live booking occurred."
+    },
+    {
+      "number": 22,
+      "title": "Fix calendar mouse selection for months starting Monday",
+      "url": "https://github.com/Jarryd22/golfhub-perth/pull/22",
+      "state": "open",
+      "draft": true,
+      "head": {
+        "ref": "fix/desktop-calendar-mouse-20261102",
+        "sha": "bddf4ff537c4e2e5d6d18ab061fa6011cba5430d"
+      },
+      "base": {
+        "ref": "fix/desktop-provider-exception-20261101",
+        "sha": "9aa16f733458db871c2452a18a247536ab348498"
+      },
+      "updated_at": "2026-11-02T01:00:38Z",
+      "body": "When a month starts on Monday, the calendar ignores valid mouse clicks near the month's end: its hit-test formula misses Qt's complete preceding week. Three added application lines align the mapping, restoring date selection and preventing hidden adjacent-month padding from navigating unexpectedly. Keyboard activation, date bounds, workers/providers/cache and production workflows are unchanged.\n\nStacked on unchanged draft #21 (`9aa16f733458db871c2452a18a247536ab348498`). Head: `bddf4ff537c4e2e5d6d18ab061fa6011cba5430d`. Main and public releases remain unchanged.\n\nValidation: **266 local tests passed** (138 desktop + 91 cache/integrity + 37 additional booking/rendering), including eight new regressions. Identical tests on exact PR21: four pass/four fail, 24 assertion/subtest failure records, zero errors/skips. Settled popup clicks improve **23/36 → 36/36**; normal app popup clicks **4/8 → 8/8**. Separate **50 filter and five startup diagnostics pass**. Compile, whitespace, verified actionlint and independent review pass.\n\n[Full report and before/after evidence](https://github.com/Jarryd22/golfhub-perth/blob/bddf4ff537c4e2e5d6d18ab061fa6011cba5430d/docs/qa/2026-11-02-calendar-mouse/REPORT.md), [cumulative checklist](https://github.com/Jarryd22/golfhub-perth/blob/bddf4ff537c4e2e5d6d18ab061fa6011cba5430d/docs/QA_CHECKLIST.md), [prioritized backlog](https://github.com/Jarryd22/golfhub-perth/blob/bddf4ff537c4e2e5d6d18ab061fa6011cba5430d/docs/IMPROVEMENT_BACKLOG.md). Exact-head all-event CI query returned all **3/3 runs**, all successful on attempt 1, no failed execution or rerun:\n\n| Run | Result |\n|---|---|\n| [Windows push 41369957309](https://github.com/Jarryd22/golfhub-perth/actions/runs/41369957309/job/125038088769) | 138/138 tests; Python 3.12.10 / Qt 6.12.0 |\n| [Windows PR 41369986077](https://github.com/Jarryd22/golfhub-perth/actions/runs/41369986077/job/125038177073) | 138/138 tests; Python 3.12.10 / Qt 6.12.0 |\n| [Linux PR 41369985988](https://github.com/Jarryd22/golfhub-perth/actions/runs/41369985988/job/125038176705) | 91/91 cache/integrity tests + actionlint; Python 3.12.15 |\n\nPush logs check out the exact repair head. Both PR jobs check out `d3e298abd85bc470d5e3a7e2a7d43c7c400b4dcb`, whose tree `28470f2993eeeccddad2e4d74df3142be7b4ba87` equals the repair tree; parents are unchanged PR21 and the repair head. Remote ref and clean worktree verified. These are offscreen source checks, not installed Windows UI testing.\n\nA separate five-scenario reproduction confirms all-missing multi-date cache hides selected static official-course links; that gap is retained in the backlog and not repaired here. Initial missing-PySide6, duplicate-cell and unsettled-geometry exploratory failures are preserved separately from valid product evidence. The repaired window probe's subsequent Space deselection is expected; the dedicated regression independently verifies mouse→Apply→submitted dates.\n\nHistorical Windows PR14 `cache_close` timeout and canonical-source reconciliation remain unresolved. No installed/native Windows/Android UI, live-provider/booking/hold, updater, screen-reader/DPI/resume or notification-delivery test is claimed. No merge, deployment, release, production workflow dispatch or provider access."
+    },
+    {
+      "number": 21,
+      "title": "Preserve failures for message-less provider exceptions",
+      "url": "https://github.com/Jarryd22/golfhub-perth/pull/21",
+      "state": "open",
+      "draft": true,
+      "head": {
+        "ref": "fix/desktop-provider-exception-20261101",
+        "sha": "9aa16f733458db871c2452a18a247536ab348498"
+      },
+      "base": {
+        "ref": "fix/desktop-retained-search-context-20261031",
+        "sha": "63c910556c4f4dc210e41c3e6db665845436a8f0"
+      },
+      "updated_at": "2026-11-01T00:28:13Z",
+      "body": "An exception such as `TimeoutError()` became `error: \"\"`, so the desktop showed **0 matching times** and cache processing could count failed requests as fresh/recovered or skip usable stale data. Preserve informative messages exactly and use the exception class name for empty/whitespace messages at six existing producer catch points. Retry policy, health thresholds, rendering and production workflows are unchanged.\n\nStacked on unchanged draft #20 (`63c910556c4f4dc210e41c3e6db665845436a8f0`). Main and public releases remain unchanged. Existing cached blank-error records are not migrated.\n\nValidation: **258 local tests passed** (130 desktop + 91 cache/integrity + 37 additional booking/rendering), including 20 new regressions. The identical new files on exact PR20 had 6 passing / 14 failing methods, 22 assertion/subtest failures and no errors. Separate 50 filter, five startup and 153 synthetic configured-link diagnostics passed. Before/after offscreen images, compile, whitespace, verified actionlint and independent review passed.\n\n[Full report and before/after evidence](https://github.com/Jarryd22/golfhub-perth/blob/9aa16f733458db871c2452a18a247536ab348498/docs/qa/2026-11-01-provider-exceptions/REPORT.md). Exact head `9aa16f733458db871c2452a18a247536ab348498`; all-event CI verification completed successfully. The query returned all **3/3 runs**, all attempt 1, with no failures or reruns:\n\n| Run | Result |\n|---|---|\n| [Windows push 41256717261](https://github.com/Jarryd22/golfhub-perth/actions/runs/41256717261/job/124701323601) | 130/130 tests; Python 3.12.10 / Qt 6.12.0 |\n| [Windows PR 41256738461](https://github.com/Jarryd22/golfhub-perth/actions/runs/41256738461/job/124701386787) | 130/130 tests; Python 3.12.10 / Qt 6.12.0 |\n| [Linux PR 41256738462](https://github.com/Jarryd22/golfhub-perth/actions/runs/41256738462/job/124701386837) | 91/91 cache/integrity tests + actionlint; Python 3.12.15 |\n\nPush logs check out the exact head. Both PR jobs check out `aae59723ce84c62fe496da935a9598818e9c3def`, whose tree `3d08bad7b5a1ad52997ed34f6ab379b31313e5c9` equals the repair head; parents are unchanged PR20 and this head. Remote ref and clean worktree verified. [Cumulative checklist](https://github.com/Jarryd22/golfhub-perth/blob/9aa16f733458db871c2452a18a247536ab348498/docs/QA_CHECKLIST.md) and [prioritized backlog](https://github.com/Jarryd22/golfhub-perth/blob/9aa16f733458db871c2452a18a247536ab348498/docs/IMPROVEMENT_BACKLOG.md) updated.\n\nA post-commit CI-evidence formatting script initially had a syntax error before execution; it was corrected without any repeated remote write, test or workflow run.\n\nHistorical Windows PR14 `cache_close` timeout remains unresolved despite later green runs and Linux non-reproductions. Canonical desktop/mobile source remains pending. No installed/native Windows/Android, live-provider/booking/hold, updater, screen-reader/DPI/resume or notification-delivery test is claimed. No merge, deployment, release, production workflow dispatch or live provider access."
+    },
+    {
+      "number": 20,
+      "title": "Preserve displayed search context during live refresh",
+      "url": "https://github.com/Jarryd22/golfhub-perth/pull/20",
+      "state": "open",
+      "draft": true,
+      "head": {
+        "ref": "fix/desktop-retained-search-context-20261031",
+        "sha": "63c910556c4f4dc210e41c3e6db665845436a8f0"
+      },
+      "base": {
+        "ref": "fix/desktop-cache-shape-20261030",
+        "sha": "ba1faeae0dc9cf3314e8dc884f79b13e2520d22c"
+      },
+      "updated_at": "2026-10-31T00:27:45Z",
+      "body": "A new live refresh keeps old results visible but replaces the context their actions read. On exact PR19, an old one-player BOOK button builds a four-player plan for the old date after a new four-player request, including after failure/cancellation. Expanding an old date also applies new filters, leaving a “1 time” heading above an empty body.\n\nThis change binds copied render context to booking handlers and lazy date filtering. Active request context remains new, and successful replacement results use it for rendering, booking and saving. Existing direct helper calls, Any-player behavior, row URL/date identity, consent/hold safeguards, worker lifecycle and production workflows remain unchanged. An existing keyboard handoff assertion now also checks captured context.\n\nStacked on unchanged draft #19 (`ba1faeae0dc9cf3314e8dc884f79b13e2520d22c`). No duplicate protection was found across all 21 source refs.\n\nValidation:\n- Identical new module on exact #19: **3 pass / 7 fail**, no errors/skips.\n- Repair: **10/10 new regressions**, **238/238 aggregate** (121 desktop, 80 cache/integrity, 37 additional booking/rendering).\n- **50 filter + 5 startup diagnostics** pass separately; baseline course-control exploration passed 16/16 without an uncovered picker defect.\n- Sockets/browser blocked, workers substituted, pure booking plans intercepted/cancelled; no real holds or provider interactions.\n- Before/after offscreen images, compile, CRLF-aware whitespace, checksum-verified actionlint and independent review pass. Initial transient layout frame retained alongside settled/scrolled evidence.\n- Exact remote head `63c910556c4f4dc210e41c3e6db665845436a8f0` verified. The unfiltered all-event query returned **3 of 3 runs**, each attempt 1 and successful:\n  - Windows push [41150120761](https://github.com/Jarryd22/golfhub-perth/actions/runs/41150120761/job/124384397042): **121/121 tests**, exact branch-head checkout.\n  - Windows PR [41150159350](https://github.com/Jarryd22/golfhub-perth/actions/runs/41150159350/job/124384520821): **121/121 tests**.\n  - Linux PR [41150159338](https://github.com/Jarryd22/golfhub-perth/actions/runs/41150159338/job/124384520658): **80/80 tests + actionlint**.\n  - Both PR jobs checked out `1512e5498a66dd50134341dd89b593f40b19127f`; its tree `2cd8bffba21d8224eba1494c1faf035c7e3c16e5` equals this head tree, with unchanged #19 and this head as parents. Remote branch and clean local head verified. Windows runtime is Python 3.12.10 / Qt 6.12.0 offscreen, not installed-device QA. No failed current-head executions or manual reruns.\n\n[Full report and before/after evidence](https://github.com/Jarryd22/golfhub-perth/blob/63c910556c4f4dc210e41c3e6db665845436a8f0/docs/qa/2026-10-31-retained-context/REPORT.md), including updated cumulative checklist/backlog and journey/design limits.\n\nHistorical PR14 Windows push `cache_close` timeout remains unresolved: [39524383636](https://github.com/Jarryd22/golfhub-perth/actions/runs/39524383636/job/118975503438), 76 pass / 1 fail. Later green checks and 40 Linux non-reproductions do not establish cause or repair. Only the normal lifecycle module ran once; no paired Linux diagnosis or relaxed assertions. Earlier fixture/tooling and platform failures remain in dated reports.\n\nNative installed Windows/Android, real network/provider recovery, OS resume, screen readers/DPI, signed updater installation, live booking and notification delivery were not tested. No measured speed improvement or invented golfer feedback. Canonical-source and freshness integration remain pending; public releases remain Windows 5.1.17 / Android 0.1.19. Existing weather/Wembley drafts and hourly watch were not duplicated. No merge, deployment, release, production/manual dispatch, credentials/security change, spending or third-party contact."
+    },
+    {
+      "number": 19,
+      "title": "Reject malformed cache records before saving or rendering",
+      "url": "https://github.com/Jarryd22/golfhub-perth/pull/19",
+      "state": "open",
+      "draft": true,
+      "head": {
+        "ref": "fix/desktop-cache-shape-20261030",
+        "sha": "ba1faeae0dc9cf3314e8dc884f79b13e2520d22c"
+      },
+      "base": {
+        "ref": "fix/desktop-provider-error-wording-20261029",
+        "sha": "eb6697c76a38e4e5c2117ed4444ef1f61cc619d3"
+      },
+      "updated_at": "2026-10-30T00:44:33Z",
+      "body": "A structurally malformed saved snapshot can raise `AttributeError` during initial rendering before the shared-cache recovery timer starts. The same malformed mocked response is accepted and overwrites valid offline data. Eight validation lines now reject non-object course results and invalid decorated-row containers/items before rendering or persistence, preserving existing recovery and saved-cache fallback.\n\nStacked on unchanged draft #18 (`eb6697c76a38e4e5c2117ed4444ef1f61cc619d3`). Whole malformed snapshots are rejected; missing/null row lists and valid empty/error/calendar/direct results remain compatible. The shared publisher prior-cache reader also rejects malformed prior data; its valid stale metadata behavior is preserved. This is structural validation, not complete field-semantic validation, and no current production corruption is claimed. UI application and production workflows are unchanged.\n\nValidation:\n- Exact PR18, identical final tests: 5 passing / 10 failing-or-erroring methods (29 assertion/subtest failures and 6 exception subcases).\n- Repaired: **15/15 new tests** (10 pure-cache, 5 Qt startup) and **228/228 aggregate** (111 desktop, 80 cache/integrity, 37 additional booking/rendering).\n- **50 filter + 5 startup diagnostic scenarios** pass separately; offscreen compact image inspected. New startup regressions use real isolated files with recovery scheduling/HTTP intercepted.\n- Compile, CRLF-aware whitespace, checksum-verified actionlint and independent review pass.\n- Initial date-fixture failure and original test source retained; explicit selected date corrects fixture without weakening assertions. An initial CLI-argument error occurred before testing. Baseline logs retain raw bytes alongside whitespace-trimmed display copies.\n- Exact head `ba1faeae0dc9cf3314e8dc884f79b13e2520d22c` is verified remotely. Unfiltered `actions/runs?head_sha=…&per_page=100` returned **3 of 3 runs**, all attempt 1 and successful:\n  - Windows push [40981359088](https://github.com/Jarryd22/golfhub-perth/actions/runs/40981359088/job/123821935339): **111/111 tests**, exact branch-head checkout.\n  - Windows PR [40981413603](https://github.com/Jarryd22/golfhub-perth/actions/runs/40981413603/job/123822113930): **111/111 tests**.\n  - Linux PR [40981413609](https://github.com/Jarryd22/golfhub-perth/actions/runs/40981413609/job/123822113884): **80/80 tests + actionlint**.\n  - PR jobs checked out `400ea89d58618c2a57870325133ab155b1e0b437`; its tree `66c24b304ea1f76e18050f73f18ffe88e3e2935a` equals the head tree, with unchanged #18 and this head as parents. Clean local worktree and remote branch verified. Windows uses Python3.12.10/Qt6.12.0 offscreen; this is not installed-device QA. No failed current-head executions or manual reruns.\n\n[Full report and before/after evidence](https://github.com/Jarryd22/golfhub-perth/blob/ba1faeae0dc9cf3314e8dc884f79b13e2520d22c/docs/qa/2026-10-30-cache-shape/REPORT.md), including cumulative checklist/backlog, producer compatibility and scope limits.\n\nHistorical PR14 Windows push `cache_close` timeout remains unresolved: [39524383636](https://github.com/Jarryd22/golfhub-perth/actions/runs/39524383636/job/118975503438), 76 passed / 1 failed. Later green checks and 40 Linux non-reproductions do not prove a fix. Only the normal lifecycle module ran once; no paired Linux investigation or timeout relaxation.\n\nNo native installed Windows/Android, real network cold startup/recovery, screen readers/DPI/resume, signed updater installation, live booking/holds or notification delivery tested. Canonical-source/freshness integration remains pending. Release metadata unchanged (Windows5.1.17 / Android0.1.19). PR8 weather and PR5/7 Wembley remain existing unmerged work; no hourly watch duplication or provider access. No merge, deploy, release, production/manual dispatch, credentials/security change, spending or third-party contact."
+    },
+    {
+      "number": 18,
+      "title": "Distinguish provider failures from empty tee-time results",
+      "url": "https://github.com/Jarryd22/golfhub-perth/pull/18",
+      "state": "open",
+      "draft": true,
+      "head": {
+        "ref": "fix/desktop-provider-error-wording-20261029",
+        "sha": "eb6697c76a38e4e5c2117ed4444ef1f61cc619d3"
+      },
+      "base": {
+        "ref": "fix/desktop-matching-course-count-20261028",
+        "sha": "d7da8b8b02f58b319a5db1178a49839ec2a009bd"
+      },
+      "updated_at": "2026-10-29T00:19:46Z",
+      "body": "A loaded provider failure currently appears as zero matching times, failed multi-date groups say “No matching live times”, and Collier's error card also claims no public times are showing. This change shows incomplete availability and scoped course/day warnings while preserving positive matches, calendar information and official links.\n\nStacked on unchanged draft #17 (`d7da8b8b02f58b319a5db1178a49839ec2a009bd`). Application change: 30 added lines and one guarded metadata override; no provider, filter, cache, lifecycle or booking behavior change. New regression module joins existing test-only CI. Main and production workflows are unchanged.\n\nValidation:\n- Exact #17: 11 new methods, 2 pass / 9 fail; 13 failing assertions including subtests, zero errors/skips.\n- Repair: 11/11 new regressions; 213/213 aggregate tests (106 desktop, 70 cache/integrity, 37 additional booking/rendering).\n- 50 separate source-widget filter scenarios and 5 mocked startup/fallback scenarios pass; sockets/browser/workers intercepted as documented.\n- Compile, CRLF-aware whitespace, checksum-verified actionlint and independent review pass. Offscreen 1280×800 and 980×640 evidence retained.\n- Initial startup diagnostic had one fixture-date assertion failure (4/5); explicit date selection corrected the fixture without app changes (5/5). Initial transient compressed screenshot and settled geometry retained.\n- Exact-head CI verified for `eb6697c76a38e4e5c2117ed4444ef1f61cc619d3`. Unfiltered `actions/runs?head_sha=…&per_page=100` returned all **3 of 3** executions, each attempt 1 and successful:\n  - Windows push [40793089425](https://github.com/Jarryd22/golfhub-perth/actions/runs/40793089425/job/123182827756): **106/106 tests**, exact head checkout.\n  - Windows PR [40793134581](https://github.com/Jarryd22/golfhub-perth/actions/runs/40793134581/job/123182980933): **106/106 tests**.\n  - Linux PR [40793134472](https://github.com/Jarryd22/golfhub-perth/actions/runs/40793134472/job/123182980497): **70/70 tests + actionlint**.\n  - Both PR jobs checked out merge `a2790cb2df50686a6ecdf0bd791ffcd1e13c54f7`; its tree `8bd84568fe2de97553042bf01b1a7e1387e1300c` equals the head tree, with unchanged #17 and this head as parents. Remote branch and clean local head verified. Windows runtime: Python 3.12.10 / PySide6 6.12.0; hosted offscreen checks, not installed-device QA. No failed current-head runs or manual reruns.\n\n[Full dated report](https://github.com/Jarryd22/golfhub-perth/blob/eb6697c76a38e4e5c2117ed4444ef1f61cc619d3/docs/qa/2026-10-29-provider-errors/REPORT.md), with before/after JSON/screenshots, cumulative checklist/backlog and source-scope limits.\n\nHistorical PR14 Windows push `cache_close` timeout remains unresolved: [39524383636](https://github.com/Jarryd22/golfhub-perth/actions/runs/39524383636/job/118975503438), 76 pass / 1 fail. Later green checks and 40 Linux non-reproductions do not establish a fix. No paired Linux diagnosis or timeout relaxation repeated. Earlier Qt/WebEngine/fixture failures remain recorded.\n\nNative installed Windows/Android, full disk/network cold startup, screen readers/DPI/resume, installed updater/signatures, live availability/bookings and notification delivery were not tested. Windows 5.1.17 / Android 0.1.19 release metadata unchanged; canonical-source reconciliation remains pending. Separate PR8 weather and PR5/7 Wembley work remain draft/unmerged. No merge, deployment, release, production/manual dispatch, credentials/security change or third-party contact."
+    },
+    {
+      "number": 17,
+      "title": "Count only courses with matching exact tee times",
+      "url": "https://github.com/Jarryd22/golfhub-perth/pull/17",
+      "state": "open",
+      "draft": true,
+      "head": {
+        "ref": "fix/desktop-matching-course-count-20261028",
+        "sha": "d7da8b8b02f58b319a5db1178a49839ec2a009bd"
+      },
+      "base": {
+        "ref": "fix/desktop-missing-cache-20261027",
+        "sha": "62d1b1c569e3a47004ef85eb6de9133054f354d2"
+      },
+      "updated_at": "2026-10-28T00:15:54Z",
+      "body": "A search with one exact Araluen tee time plus Wembley's calendar-only available/full/unreleased result reported **“1 matching tee time across 2 courses”**, although only Araluen had a tee-time card. Count courses with filtered exact rows, matching the existing multi-day rule. The same row-derived count fixes full/unreleased-only status. Calendar cards, available-calendar-only wording, filtering and links remain unchanged.\n\n**Dependency:** stacked on unchanged [#16](https://github.com/Jarryd22/golfhub-perth/pull/16), `62d1b1c569e3a47004ef85eb6de9133054f354d2`. All 18 non-cache/news refs and 14 existing drafts were inspected; no duplicate repair. Original worktrees preserved. The application change is **six added / two removed lines**, with no provider, cache, worker or notification change.\n\nValidation:\n- **Eight new regression methods pass.** Exact #16: **3 methods pass / 5 fail**, with **8 failing assertions including subtests**, zero errors/skips. Tests compare the status with actual tee-time cards and cover calendar states, filters, many rows per course, Show all, direct/error/Collier exclusions, submitted context and single/multi parity.\n- **202/202 aggregate local tests pass:** 95 desktop CI-selected + 70 cache/integrity + 37 additional booking/rendering checks. Linux/Python 3.12.14/Qt 6.11.2; separate processes, sockets/browser blocked. PR15 integrity and PR16 missing-cache fixes are revalidated.\n- **50 separate source-widget filter scenarios pass** across 9/18 holes, Any/1–4 players and five time presets, with intercepted worker launch. These are diagnostic scenarios, not additional unit tests.\n- Current 1280×800 before/after and 980×640 compact images inspected. Python compile, CRLF-aware whitespace, checksum-verified actionlint 1.7.12 and independent review pass. Test-only desktop CI now includes this module.\n- **Historical Windows #14 timeout remains unresolved:** [push 39524383636](https://github.com/Jarryd22/golfhub-perth/actions/runs/39524383636/job/118975503438), 76 pass / 1 `cache_close` timeout. The missing Windows paired run/child stack cannot be supplied by this Linux executor. No paired Linux investigation repeated, tests loosened or runtime fix inferred from later passes.\n- Newly reproduced loaded-provider-error summary and Collier empty/error text contradictions are retained in the backlog, outside this count fix. Existing Qt manual-pump stall, WebEngine sandbox blocks and obsolete cron assertion remain documented.\n- Canonical desktop/mobile reconciliation, native installed Windows/Android, screen readers/DPI/resume, updater/signatures, live bookings and notification delivery remain unverified. Windows 5.1.17 / Android 0.1.19 metadata unchanged. Supplied November 12 false-zero weather belongs to unmerged #4→#6→#8; PR3 is Quick18-specific. No hourly watch or competing fix.\n\n[Report and before/after evidence](https://github.com/Jarryd22/golfhub-perth/blob/d7da8b8b02f58b319a5db1178a49839ec2a009bd/docs/qa/2026-10-28-result-counts/REPORT.md) · [Checklist](https://github.com/Jarryd22/golfhub-perth/blob/d7da8b8b02f58b319a5db1178a49839ec2a009bd/docs/QA_CHECKLIST.md) · [Backlog](https://github.com/Jarryd22/golfhub-perth/blob/d7da8b8b02f58b319a5db1178a49839ec2a009bd/docs/IMPROVEMENT_BACKLOG.md).\n\nRemote head `d7da8b8b02f58b319a5db1178a49839ec2a009bd`, tree `93d2fbef4a3ded6a6c155aade40c5d969c2be3ba`; repair worktree clean. **Exact-head CI: all three executions passed**, each attempt 1. Unfiltered all-event enumeration returns exactly three runs with no remaining pagination:\n- [Windows push 40607383940](https://github.com/Jarryd22/golfhub-perth/actions/runs/40607383940): **95/95** desktop tests.\n- [Windows PR 40607434235](https://github.com/Jarryd22/golfhub-perth/actions/runs/40607434235): **95/95** desktop tests.\n- [Linux PR 40607434195](https://github.com/Jarryd22/golfhub-perth/actions/runs/40607434195): **70/70** cache/integrity tests and actionlint.\n\nJob logs confirm the push checked out this exact head and both PR jobs checked out merge `7f96db974f91bd4b54ccb6ef1747dce4b313f415`, with unchanged #16 and this head as parents. Its tree matches `93d2fbef4a3ded6a6c155aade40c5d969c2be3ba`. Windows runs use Python 3.12 / Qt 6.12.0 offscreen; these are hosted source tests, not installed-device verification. No current-head CI failures or manual reruns occurred. The historical #14 timeout remains unresolved.\n\nDraft only. No merge, deploy, release, production trigger, manual CI rerun, credentials/security change, spending, third-party contact, booking/hold or real notification."
+    },
+    {
+      "number": 16,
+      "title": "Distinguish missing date cache from empty tee times",
+      "url": "https://github.com/Jarryd22/golfhub-perth/pull/16",
+      "state": "open",
+      "draft": true,
+      "head": {
+        "ref": "fix/desktop-missing-cache-20261027",
+        "sha": "62d1b1c569e3a47004ef85eb6de9133054f354d2"
+      },
+      "base": {
+        "ref": "fix/alerts-runtime-integrity-20261026",
+        "sha": "4ce2be23255edc9d7579d8529ef2f7e366c304ca"
+      },
+      "updated_at": "2026-10-27T00:33:07Z",
+      "body": "A partially loaded multi-date search labelled a missing snapshot “No matching live times” and counted that date among searched days. Show **Availability not checked** with retry/single-date Refresh Live guidance, and scope match totals to **loaded days**. Saved-device fallback, genuine loaded-empty results, submitted filters, lazy dates, provider/calendar cards and deduplicated official links retain their behavior.\n\nStacked on unchanged [#15](https://github.com/Jarryd22/golfhub-perth/pull/15), `4ce2be23255edc9d7579d8529ef2f7e366c304ca`, preserving cumulative history. This completes the recovered October 22 partial work; its original dirty cloud checkout is preserved. No duplicate fix found across 17 source refs and all 13 prior drafts. The #15 validator and production workflows are unchanged.\n\nValidation:\n- **10 new offline regressions pass**; identical exact-#15 baseline: **3 pass / 7 fail**, zero errors/skips.\n- **157/157 aggregate local checks: 87 desktop + 70 cache/integrity**, Linux/Python 3.12.14/Qt 6.11.2, fresh module processes with sockets/browser blocked.\n- **50 separate source-widget scenarios pass** across 9/18 holes, Any/1–4 players and five time presets; worker launch is intercepted. Current 1280×800 before/after and 980×640 compact images inspected. These are not device, live availability or extra unit-test claims.\n- Python compile, CRLF-aware whitespace, checksum-verified actionlint v1.7.12 and independent review pass. Test-only desktop CI includes the new module.\n- The first journey fixture failed because it converted 6:30 pm to 1170 instead of 1110 minutes. Failed script/log retained; correction yields 50 passes without changing the app. October 22 usage-limit interruption and tooling failures remain disclosed.\n- **Historical #14 Windows push failure remains unresolved:** [39524383636](https://github.com/Jarryd22/golfhub-perth/actions/runs/39524383636/job/118975503438), 76 pass / 1 `cache_close` timeout. Later green runs/40 Linux non-reproductions do not clear it. No paired Linux investigation repeated or timeout/assertion relaxed.\n- Canonical desktop/mobile reconciliation, native Windows/Android, screen readers/DPI, installed updater/signatures, live booking and notification delivery remain unverified. Prior Qt manual-pump stall, WebEngine sandbox blocks and obsolete cron assertion remain documented. November 11 false-zero weather already belongs to unmerged #4→#6→#8; no duplication or deployment.\n\n[Report and before/after evidence](https://github.com/Jarryd22/golfhub-perth/blob/62d1b1c569e3a47004ef85eb6de9133054f354d2/docs/qa/2026-10-27-cache-availability/REPORT.md) · [Checklist](https://github.com/Jarryd22/golfhub-perth/blob/62d1b1c569e3a47004ef85eb6de9133054f354d2/docs/QA_CHECKLIST.md) · [Backlog](https://github.com/Jarryd22/golfhub-perth/blob/62d1b1c569e3a47004ef85eb6de9133054f354d2/docs/IMPROVEMENT_BACKLOG.md).\n\nRemote branch verified at `62d1b1c569e3a47004ef85eb6de9133054f354d2`, tree `3c2a59d0398d690c2a7b0663d1b18206628ff880`; repair worktree clean. **Exact-head CI: all three executions passed**, each attempt 1, with an unfiltered all-event query returning exactly three runs (no pagination remaining):\n- [Windows push 40426906069](https://github.com/Jarryd22/golfhub-perth/actions/runs/40426906069): **87/87** desktop tests.\n- [Windows PR 40426959128](https://github.com/Jarryd22/golfhub-perth/actions/runs/40426959128): **87/87** desktop tests.\n- [Linux PR 40426959123](https://github.com/Jarryd22/golfhub-perth/actions/runs/40426959123): **70/70** cache/integrity tests plus actionlint.\nJob logs confirm the push checked out the exact head and both PR jobs checked out merge `2310667b854302b197e57ae8edbfab810b674fe0`, whose parents are unchanged #15 and this exact head and whose tree matches `3c2a59d0398d690c2a7b0663d1b18206628ff880`. Windows uses Python 3.12 / Qt 6.12.0 offscreen; this is hosted source testing, not installed-device validation. There are no failed current-head CI executions or manual reruns. The historical #14 Windows failure above remains unresolved.\n\nDraft only. No production dispatch, manual CI rerun, merge, deployment, release, credential/security change, spending, third-party message, booking/hold, notification or sandbox bypass."
+    },
+    {
+      "number": 15,
+      "title": "Validate alert runtime ZIP integrity without executing it",
+      "url": "https://github.com/Jarryd22/golfhub-perth/pull/15",
+      "state": "open",
+      "draft": true,
+      "head": {
+        "ref": "fix/alerts-runtime-integrity-20261026",
+        "sha": "4ce2be23255edc9d7579d8529ef2f7e366c304ca"
+      },
+      "base": {
+        "ref": "fix/desktop-perth-midnight-20261021",
+        "sha": "55579cb135f360b114f7705516d3b21bbd8e1632"
+      },
+      "updated_at": "2026-10-26T00:57:34Z",
+      "body": "The alert workflow extracts a committed runtime ZIP without consulting its manifest. A structurally valid ZIP can contain altered bytes while still passing CRC checks. This adds a separate, standard-library-only **offline QA validator** that checks the archive hash, exact member set and member hashes without extracting, importing, installing or executing bundled code.\n\nThe helper rejects duplicate manifest keys/members, unsafe paths and Windows aliases, file/directory conflicts, nonregular/encrypted entries, unsupported/corrupt compression and bounded-size violations. It reads expected hashes afresh and parses the same byte snapshot it hashes. JSON and exit status clearly report failure.\n\n**Scope:** stacked on unchanged [#14](https://github.com/Jarryd22/golfhub-perth/pull/14), `55579cb135f360b114f7705516d3b21bbd8e1632`, to preserve cumulative QA history. No runtime dependency on the desktop changes. Workflows, archive, manifest, settings and credentials are unchanged. This helper is **not wired into production**; matching editable hashes are not independent authenticity or delivery proof. Existing CI filters do not cover ZIP/manifest-only edits.\n\nEvidence:\n- Current ZIP SHA-256 `63d7b944607ff8ce29f293adb64d647cbb6636f227da63971c0c1a181cfdaf30` matches the freshly read manifest. All **16 members** match; no unsafe paths, duplicates, extras, omissions or integrity mismatches found.\n- **27/27 new offline regressions** and **70/70 aggregate cache/integrity tests** pass locally on Windows/Python 3.12.14. Network/extraction are blocked in integrity tests; poisonous fixture source remains inert.\n- Before/after: a synthetic changed ZIP passes ordinary CRC validation; the new validator rejects its archive/member hashes. No production bundle changed.\n- Independent source review found no blocker. Corrupt-deflate CLI rejection, actionlint v1.7.12 and CRLF-aware whitespace validation pass.\n- Initial test-agent/reviewer attempts hit denied sandbox AC\\\\Temp fixture writes (23 tests/72 setup-cleanup errors; 27 tests/80 errors). Those are retained as environment failures, not passes. The blocked target was abandoned; explicitly authorized workspace TEMP/TMP resolved test execution. No current local access/usage blocker.\n- Final head `4ce2be23255edc9d7579d8529ef2f7e366c304ca`: **70/70 tests and actionlint v1.7.12 pass** in [CI 40251762795](https://github.com/Jarryd22/golfhub-perth/actions/runs/40251762795). Unfiltered all-event query returns exactly one run, pull_request event, attempt 1, completed successfully. Tested merge `513016253675eb8eeae670bd1bfe56b5cf149078` has the same tree as this head: `6acf5d73a28297fa6980a4fc7a6fa1d685600fbe`.\n- Original code head `da38c62f217c3c21e36896b2cf53cb141cad78f6` also passed all 70 tests and actionlint in [CI 40251406904](https://github.com/Jarryd22/golfhub-perth/actions/runs/40251406904). Final follow-up changes documentation/evidence only. Current filters produce no push-event or desktop run for this diff; no workflow was manually dispatched or rerun. Weather warning annotations come from mocked failure fixtures; runner/action version notices remain informational.\n\n[Report, hashes and before/after evidence](https://github.com/Jarryd22/golfhub-perth/blob/4ce2be23255edc9d7579d8529ef2f7e366c304ca/docs/qa/2026-10-26-alerts-runtime/REPORT.md) · [Cumulative checklist](https://github.com/Jarryd22/golfhub-perth/blob/4ce2be23255edc9d7579d8529ef2f7e366c304ca/docs/QA_CHECKLIST.md) · [Backlog](https://github.com/Jarryd22/golfhub-perth/blob/4ce2be23255edc9d7579d8529ef2f7e366c304ca/docs/IMPROVEMENT_BACKLOG.md)\n\nOriginal dirty checkout preserved: 24 modified tracked, 666 untracked, 269 recorded source hashes unchanged during this pass. Current local mobile is 0.1.23+24. October 22 cloud history reveals unfinished missing-cache wording work; it was not duplicated or represented as completed. Historical #14 Windows cache_close timeout remains unresolved.\n\nFinal remote head `4ce2be23255edc9d7579d8529ef2f7e366c304ca`; tree `6acf5d73a28297fa6980a4fc7a6fa1d685600fbe`. Remote branch and PR head match; worktree is clean.\n\nDraft only. No archive-runtime execution, live alerts, notification delivery, bookings, UI/device/Play Console work, merge, deployment, release, production dispatch, credentials/security changes, spending or third-party contact."
+    },
+    {
+      "number": 14,
+      "title": "Refresh desktop booking dates across Perth midnight",
+      "url": "https://github.com/Jarryd22/golfhub-perth/pull/14",
+      "state": "open",
+      "draft": true,
+      "head": {
+        "ref": "fix/desktop-perth-midnight-20261021",
+        "sha": "55579cb135f360b114f7705516d3b21bbd8e1632"
+      },
+      "base": {
+        "ref": "fix/desktop-cache-thread-lifecycle-20261020",
+        "sha": "8b01866f3783d9ef021e114c81c139dede1facc1"
+      },
+      "updated_at": "2026-10-21T01:16:03Z",
+      "body": "Leaving the desktop open across Perth midnight kept yesterday labelled Today, left the 28-day window one day behind, and submitted yesterday on a new search. Refresh editable dates every 30 seconds while idle and immediately on activation/search/picker actions. Retain valid absolute selections, remove expired dates, fall back to today only when none remain, and preserve submitted cache/live contexts and displayed/lazy result dates. No automatic search starts.\n\n**CI qualification — unresolved lifecycle timeout:** the original code head `9ed31ad463e00637732162e0592442ae3f66668a` has a **failed Windows push execution** alongside two later successful PR checks. The first summary omitted the push run after relying on a PR-event-only helper. The report and checklist now require an all-event audit. Later passes do not clear the failure, and its cause has not been attributed to #14 or established as the earlier #13 stall.\n\n**Dependency:** separate draft stacked on unchanged [#13](https://github.com/Jarryd22/golfhub-perth/pull/13), `8b01866f3783d9ef021e114c81c139dede1facc1`, after #9→#10→#11→#12. Main and previous repairs are unchanged. No duplicate rollover repair was found in the PR/15-ref audit. Canonical-source reconciliation remains pending; unavailable newer dirty desktop/mobile source is untouched.\n\nValidation and investigation:\n- **15 new midnight regressions pass**. Exact #13 baseline: **4 pass, 10 failing methods (12 assertions including subcases), 1 missing-timer error**. **120 focused local checks passed** on clean code head `9ed31ad`: 77 desktop + 43 cache, Python 3.12.14 / Qt 6.11.2. Before/after widget probes and 980×640 offscreen captures are retained.\n- Original code-head CI: [Windows push **FAILED**](https://github.com/Jarryd22/golfhub-perth/actions/runs/39524383636/job/118975503438), **76 pass / 1 fail**, `cache_close` exceeded the unchanged 30-second limit at 08:58:42 Perth. All 15 midnight tests passed. [Later PR Windows](https://github.com/Jarryd22/golfhub-perth/actions/runs/39524443056) passed 77; [PR Linux cache](https://github.com/Jarryd22/golfhub-perth/actions/runs/39524443135) passed 43 + actionlint. The failed child has no captured stack.\n- Follow-up: **40 fixed-cohort cache-close invocations passed**, 10 each on exact #13 and #14 under Linux Qt 6.11.2 and 6.12.0. **Two full lifecycle-module runs passed 11 tests each** under Qt 6.12.0. These are repeated existing tests, not new unique regressions. Every outcome is retained; no retries, relaxed checks or discarded failures.\n- The lifecycle harness is byte-identical and nine relevant methods are AST-identical. The new midnight timer is stopped before the failing scenario starts, but timing/allocation effects cannot be excluded. The prior #13 observation was a different Linux Qt 6.11.1 journey/qWait stall; **equivalence is unproven**. A Windows paired comparison with bounded failing-child stack/phase capture remains pending because this coding environment is Linux-only.\n- No runtime fix is justified by current evidence. This follow-up changes documentation/evidence only; application, tests, workflows, timeouts and dependency requirements are unchanged. Source/test hashes match the original tested code head. Independent evidence review and whitespace checks pass.\n- Windows 5.1.17 / Android 0.1.19 release metadata remains unchanged. Installed updater, native devices, screen readers/DPI and real notification delivery remain unverified. Prior WebEngine sandbox-helper blocks, obsolete cron assertion and canonical freshness/subset reconciliation remain open.\n\n[Corrected daily report](https://github.com/Jarryd22/golfhub-perth/blob/55579cb135f360b114f7705516d3b21bbd8e1632/docs/qa/2026-10-21-midnight/REPORT.md) · [CI failure investigation and full evidence](https://github.com/Jarryd22/golfhub-perth/blob/55579cb135f360b114f7705516d3b21bbd8e1632/docs/qa/2026-10-21-midnight/ci-followup/REPORT.md) · [Checklist](https://github.com/Jarryd22/golfhub-perth/blob/55579cb135f360b114f7705516d3b21bbd8e1632/docs/QA_CHECKLIST.md) · [Backlog](https://github.com/Jarryd22/golfhub-perth/blob/55579cb135f360b114f7705516d3b21bbd8e1632/docs/IMPROVEMENT_BACKLOG.md).\n\nCurrent documentation head `55579cb135f360b114f7705516d3b21bbd8e1632`; tree `20d0c084d364fbc02011b368da05910047c19283`. Remote matches; checkout clean. GitHub automatically scheduled PR checks for documentation heads because the full PR diff still includes application changes. The automatic PR checks on this final documentation head passed: [Windows — 77 tests](https://github.com/Jarryd22/golfhub-perth/actions/runs/39526112574) and [Linux — 43 tests + actionlint](https://github.com/Jarryd22/golfhub-perth/actions/runs/39526112563). Checkout logs confirm merge `5724b45a53191997da441c7254ca4a8ffb47b4a6`, with unchanged #13 and this exact head as parents; merge tree matches the head. The intermediate documentation head `cfe609f475373096b74985e68bd93e032a23236f` also has two passing PR checks: [Windows](https://github.com/Jarryd22/golfhub-perth/actions/runs/39526053228), [Linux](https://github.com/Jarryd22/golfhub-perth/actions/runs/39526053324). All-event API enumeration finds **seven executions across these three heads: the original push failure and six successful PR executions**, each attempt 1. No manual workflow rerun was requested. These additional passes do not resolve or erase the original Windows timeout.\n\nDraft only. No merge, deployment, release, production dispatch, credentials/security change, spending, third-party message, booking/hold, real notification or sandbox bypass."
+    },
+    {
+      "number": 13,
+      "title": "Retain desktop workers until native thread cleanup completes",
+      "url": "https://github.com/Jarryd22/golfhub-perth/pull/13",
+      "state": "open",
+      "draft": true,
+      "head": {
+        "ref": "fix/desktop-cache-thread-lifecycle-20261020",
+        "sha": "8b01866f3783d9ef021e114c81c139dede1facc1"
+      },
+      "base": {
+        "ref": "fix/desktop-booking-context-20261020",
+        "sha": "93d4763451358be608bff06fd0013936af36764c"
+      },
+      "updated_at": "2026-10-20T00:31:20Z",
+      "body": "The desktop can release its cache or live-worker wrappers while native thread cleanup is still running, causing a crash or GUI stall and allowing close/restart to race cleanup. Retain both wrappers until `wait(0)` succeeds, retry through one owned 10 ms timer per pipeline without blocking the GUI, then delete the QThread and continue. Closing waits for outstanding references; search entry points reject closing/replacement work.\n\n**Dependency:** separate draft stacked on unchanged [#12](https://github.com/Jarryd22/golfhub-perth/pull/12), `93d4763451358be608bff06fd0013936af36764c`, after #9–#11. Main and existing repair branches are unchanged. A fresh audit of 13 repair/agent refs found no duplicate runtime lifecycle repair; #10's cleanup was test-only.\n\nValidation:\n- **11 new real-QThread subprocess regressions pass on Qt 6.12.0 and 6.11.1.** The identical suite on untouched #12 has **5 passes / 6 failures**: five GUI stalls during a bounded native-cleanup barrier and one live refresh accepted during close. Tests cover exact destruction counts, latest queued search, responsive timers while `isRunning()==false` but `wait(0)==false`, live success/error/cancel, rapid refresh and close guards. Sockets/browser calls are blocked.\n- **105 focused checks pass on final commit:** 62 desktop + 43 cache. Compile, CRLF-aware whitespace and actionlint v1.7.12 pass. Independent implementation/evidence review found no blocker.\n- The identical original asynchronous **18-journey harness passes in 3/3 fresh Qt 6.12 processes** on the final application source, with no synchronous-cache or retained-wrapper workaround. It passes again on final commit `8b01866` (1.055 seconds, zero callback errors). Includes 25 player/time combinations and 28-day lazy expansion.\n- Earlier exact paired #11/#12 runs both spontaneously SIGSEGV at `cache_thread_done`; a standalone QtCore reproducer also fails under both Qt versions. The last final-commit comparison also passed on untouched #12, confirming the original crash is intermittent; no crash-rate claim is made. The deterministic six baseline failures remain separate evidence.\n- Four real `QApplication.exec()` probes pass cache/live work on both Qt versions: **20 completions total**, zero callback errors. These repetitions are not additional unique regression tests.\n- **Remaining limitation:** the original Qt 6.11 journey passes once, then stalls in `QTest.qWait` on its second run. Its owned process was diagnostically aborted after 25 seconds; the exact native cause remains unresolved. No retry-until-green or universal asynchronous-recovery claim. The failed run is retained in the report/backlog.\n- These are offline/offscreen source checks, not installed Windows/Android, native screen-reader or device delivery tests. Existing WebEngine sandbox-helper blocks and obsolete cron assertion remain outside this focused suite. No dependencies or sandbox settings changed.\n\n[Report, reproduction and evidence](https://github.com/Jarryd22/golfhub-perth/blob/8b01866f3783d9ef021e114c81c139dede1facc1/docs/qa/2026-10-20-thread-lifecycle/REPORT.md). Cumulative checklist/backlog updated. Head `8b01866f3783d9ef021e114c81c139dede1facc1`; tree `8cb1722439a7cbd3e4f41ee76888b13ba5482b0a`. Remote commit/tree verified and checkout clean. **CI passed**: [Windows desktop — 62 tests](https://github.com/Jarryd22/golfhub-perth/actions/runs/39347972111), [Linux cache — 43 tests + actionlint](https://github.com/Jarryd22/golfhub-perth/actions/runs/39347972091). Both logs checked out PR merge `ae4c00ad494dee5bf9f7b8aa5ccb70e081c04ae2`, whose parents are the unchanged #12 base and this exact head; its tree matches `8cb1722439a7cbd3e4f41ee76888b13ba5482b0a`. Windows CI used Python 3.12 and PySide6 6.12.0 in offscreen mode.\n\nDraft for review only. No merge, deployment, release, production workflow dispatch, booking/hold, notification, credential/security change or canonical-source integration. The unavailable newer desktop/mobile checkout remains untouched; integration into the supported source and packaged-client validation remain separate decisions."
+    },
+    {
+      "number": 12,
+      "title": "Identify booking actions and label custom time controls",
+      "url": "https://github.com/Jarryd22/golfhub-perth/pull/12",
+      "state": "open",
+      "draft": true,
+      "head": {
+        "ref": "fix/desktop-booking-context-20261020",
+        "sha": "93d4763451358be608bff06fd0013936af36764c"
+      },
+      "base": {
+        "ref": "fix/desktop-course-controls-20261019",
+        "sha": "6d60354a90d7a32807a3f7867cb9180d449433ce"
+      },
+      "updated_at": "2026-10-20T00:14:31Z",
+      "body": "Repeated tee-time actions exposed only “BOOK” through Qt accessibility. They now identify the displayed course, time, round and submitted date; course/calendar and Show all/first actions also retain context. Lazy multi-day sections capture their own dates, while range-wide direct links omit a single date. Start/End custom controls now have visible labels and actual Qt Label relationships. Visible action text, URLs, handler objects and booking behavior are preserved.\n\n**Dependency:** targets unchanged draft [#11](https://github.com/Jarryd22/golfhub-perth/pull/11) at `6d60354a90d7a32807a3f7867cb9180d449433ce`, after #9→#10. Main remains `25de15b`; existing repair drafts and unavailable newer local desktop/mobile work are preserved. Freshness/subset fixes remain canonical-source reconciliation work; #8 already covers the supplied November 4 false Clear summaries.\n\nValidation:\n- **8 new regressions pass**; all eight fail against untouched #11 (13 assertions/subcases). They cover actual Qt names, keyboard handoff, frozen submitted date, lazy multi-day dates, Collier/Wembley/direct/error variants, ampersands, missing context, row-URL precedence and Show all/first updates.\n- All **5 time-range tests pass**, including a portable label/property/relation check replacing the inherited Windows-only combo Name assertion. Both missing Start/End relationships reproduce on #11.\n- **152 unique local branch tests passed, 1 known baseline failure, 4 blocked**. Baseline #11: 143/2/4. The remaining failure is the obsolete cron expectation; four static WebEngine cases are blocked by this cloud image's SUID sandbox-helper configuration. Sandbox protections are unchanged.\n- **94 focused checks rerun on final commit**: 51 desktop + 43 cache, all passed. Compile, CRLF-aware whitespace and checksum-verified actionlint v1.7.12 pass. Independent review found no blocker and verified handler identity/input preservation plus compact 980×640 labels.\n- **18 synchronous-cache real-widget journey checks**, including all 28 dates and 25 player/time combinations; **148 intercepted course/date/round links** and zero captured callback exceptions. No provider URL visited or temporary hold.\n- **Final threaded smoke remains blocked. Baseline presence is now directly reproduced:** a follow-up paired run used clean exact #11 `6d60354a90d7a32807a3f7867cb9180d449433ce` and #12 `93d4763451358be608bff06fd0013936af36764c`, the identical committed asynchronous harness (SHA-256 `e420a7930133b12c43454a426e11f4e271689b3cae353080674bdd2f3f2ee103`), identical phase/flags/environment, Python 3.12.14 / PySide6 and Qt 6.12.0, offscreen, with clean/reset isolated runtime directories. Both spontaneously exited SIGSEGV on the first search (0.640s base / 0.702s head). Both stacks point to `self.cache_thread = None` in `cache_thread_done` (base line 1561 / head line 1587), called from the same harness search line 136. The function AST is identical. This proves the observed crash existed on the exact base; it does not establish cause, unchanged frequency or native-device impact. Original crash/stall logs remain in the report. Synchronous fixture journeys do not verify worker lifecycle.\n- **10 separate socket-blocked archived alert-logic checks pass**. Loose source remains incomplete and worker import lacks `firebase_admin`; no worker main, Firebase client or send path ran. Real device delivery remains unverified.\n- Windows **5.1.17** / Android **0.1.19** unchanged. Current manifests and binary metadata match; signatures were not rerun without the trusted updater key. No binary download/install, native Windows/Android, real screen-reader or DPI tests.\n\n[Report and before/after evidence](https://github.com/Jarryd22/golfhub-perth/blob/93d4763451358be608bff06fd0013936af36764c/docs/qa/2026-10-20/REPORT.md) · [Cumulative checklist](https://github.com/Jarryd22/golfhub-perth/blob/93d4763451358be608bff06fd0013936af36764c/docs/QA_CHECKLIST.md) · [Prioritized backlog](https://github.com/Jarryd22/golfhub-perth/blob/93d4763451358be608bff06fd0013936af36764c/docs/IMPROVEMENT_BACKLOG.md)\n\nHead: `93d4763451358be608bff06fd0013936af36764c`; tree: `2df95a060d24fb3641b3823c18c9425c98ade228`. Remote branch matches the clean local checkout. Both final-head PR checks passed: [Windows desktop CI](https://github.com/Jarryd22/golfhub-perth/actions/runs/39346030648) passed all **51 tests** on Python 3.12/Qt 6.12; [Linux cache CI](https://github.com/Jarryd22/golfhub-perth/actions/runs/39346030527) passed **43 tests plus actionlint v1.7.12**. Logs confirm both checked out merge `c3b78ab34406721925032e6430306aa7c814ea18`, explicitly merging this exact head into unchanged #11. Hosted offscreen CI is not native-device testing.\n\nDraft for review. No merge, deployment, release, production dispatch, credential/security change, spending, third-party message, booking or real notification. Decision still needed: canonical desktop/mobile source and integration of the existing dependency stack.\n\nCanonical-source clarification: the [preserved Windows candidate evidence](https://github.com/Jarryd22/golfhub-perth/blob/93d4763451358be608bff06fd0013936af36764c/docs/qa/2026-10-18/local-calendar-probe.json) and [working-state report](https://github.com/Jarryd22/golfhub-perth/blob/93d4763451358be608bff06fd0013936af36764c/docs/qa/2026-10-18/REPORT.md) record desktop 5.1.17 / mobile 0.1.22+23 in a newer uncommitted local tree based on `3450207` (24 modified tracked / 627 untracked files). Recommendation: confirm that preserved tree is the intended next candidate, snapshot it into an isolated review branch, then reconcile #9–12 and its existing freshness/subset work. The exact mobile subdirectory is not recorded in available committed evidence. Update repositories contain distribution assets, not application source; the alerts runtime archive is backend-only. This decision affects later integration/release and claims about installed apps, not this PR's validity against its explicitly tested #11 base. No follow-up code change, merge or deployment was made; head remains `93d4763451358be608bff06fd0013936af36764c`."
+    },
+    {
+      "number": 11,
+      "title": "Fix course selection counts and label desktop filters",
+      "url": "https://github.com/Jarryd22/golfhub-perth/pull/11",
+      "state": "open",
+      "draft": true,
+      "head": {
+        "ref": "fix/desktop-course-controls-20261019",
+        "sha": "6d60354a90d7a32807a3f7867cb9180d449433ce"
+      },
+      "base": {
+        "ref": "fix/desktop-keyboard-date-selection",
+        "sha": "99057788e335fa8d50e0e353c2ca5613917bf600"
+      },
+      "updated_at": "2026-10-19T00:29:25Z",
+      "body": "Clicking a course checkbox changed the selected courses from 37 to 36 but left “37 selected” and raised a Qt signal callback error. This carries the previously identified state-argument adapter into the reviewed source line, so checkbox, keyboard and row clicks update counts once. Course checkboxes and filter/search controls now have meaningful names/label relationships; the search hint says “Search course names”. Literal ampersands in course names remain intact.\n\n**Dependency:** targets unchanged draft [#10](https://github.com/Jarryd22/golfhub-perth/pull/10) at `99057788e335fa8d50e0e353c2ca5613917bf600`, after #9. Main and PRs #3–10 remain unchanged. The offline desktop's newer local source is unavailable here and untouched. No deployment or installed-release behavior is claimed.\n\nValidation:\n- All **8 new regressions pass on Linux offscreen Qt 6.12 and 6.11.1**. The final suite fails on untouched #10 (53 assertion/subcase failures across all eight methods). Covers actual checkbox/Space/row input, one signal per change, bulk/hidden selection, 18→9→18, accessible checkbox/search names, real label relationships and ampersands.\n- **143 local branch tests passed; 2 baseline failures; 4 blocked**. Both failures reproduce on #10: obsolete cron expectation and a Windows-only combo accessibility assertion (Qt intentionally exposes value as Name on Unix). Four static WebEngine cases cannot start with this cloud image's Chromium sandbox helper; protections were not disabled. Five pure dialog tests pass separately. Older booking/V3 Qt shutdown aborts were retained and rechecked with explicit fixture cleanup.\n- **16 offscreen journey checks**, **148 intercepted course/date/round links**, zero repaired course callbacks (baseline smoke: 42). Initial offscreen harness stalls/crash remain recorded, not counted as passes. No booking URL visited or hold created.\n- **10 separate socket-blocked audit cases** pass against the committed alert runtime ZIP. Loose service sources are incomplete; the deployed archive includes the missing modules. Root suite imports and worker delivery remain blocked; no real delivery is verified.\n- Independent review complete; ampersand edge fixed. Compile, CRLF-aware whitespace and checksum-verified actionlint v1.7.12 pass.\n- Final [desktop CI](https://github.com/Jarryd22/golfhub-perth/actions/runs/39180871804) and [cache CI](https://github.com/Jarryd22/golfhub-perth/actions/runs/39180871761) both passed for this exact head. Hosted Windows/Python 3.12.10/Qt 6.12 passed all **43 focused desktop tests** (8+8+12+6+5+4); Linux cache CI passed **43 tests plus actionlint v1.7.12**. Logs confirm both checked out merge `26c423e9d4235c7e05ce2a2becc4d50280395522`, explicitly merging head `6d60354a90d7a32807a3f7867cb9180d449433ce` into unchanged #10. Remote branch head matches the clean local checkout. Hosted offscreen CI is not native-device validation.\n\n[Report and before/after evidence](https://github.com/Jarryd22/golfhub-perth/blob/6d60354a90d7a32807a3f7867cb9180d449433ce/docs/qa/2026-10-19/REPORT.md) · [Cumulative checklist](https://github.com/Jarryd22/golfhub-perth/blob/6d60354a90d7a32807a3f7867cb9180d449433ce/docs/QA_CHECKLIST.md) · [Prioritized backlog](https://github.com/Jarryd22/golfhub-perth/blob/6d60354a90d7a32807a3f7867cb9180d449433ce/docs/IMPROVEMENT_BACKLOG.md)\n\nLimited three-payload sampling finds 74 plausible forecasts and 37 expected Nov 4 nulls, with no invalid numeric/zero-sentinel pattern; Wembley errors persist. This does not repeat the hourly audit or attribute recovery to undeployed PR #8. Stale-card truthfulness stays in the existing reconciliation backlog.\n\nUpdate metadata remains Windows 5.1.17 / Android 0.1.19. Current manifest bytes/digests and binary metadata agree; signatures were not rerun without the trusted updater key. No native Windows/Android, screen-reader, DPI, updater or real notification testing.\n\nHead: `6d60354a90d7a32807a3f7867cb9180d449433ce`; tree: `b18ee3748d00614eccd692f099d9975efd494283`.\n\nDraft for review. No merge, deployment, release, production dispatch, credential/security change, spending, third-party message, booking or alert send. Canonical source integration remains an owner decision."
+    },
+    {
+      "number": 10,
+      "title": "Enable keyboard date selection and cover desktop search in CI",
+      "url": "https://github.com/Jarryd22/golfhub-perth/pull/10",
+      "state": "open",
+      "draft": true,
+      "head": {
+        "ref": "fix/desktop-keyboard-date-selection",
+        "sha": "99057788e335fa8d50e0e353c2ca5613917bf600"
+      },
+      "base": {
+        "ref": "fix/desktop-search-dates-and-times",
+        "sha": "6da0074de11999a5382d00822ee9cacfc1def0a4"
+      },
+      "updated_at": "2026-10-18T01:08:03Z",
+      "body": "Keyboard users could move the calendar cursor with arrows but Enter/Space left the chosen dates unchanged. The focused Qt table now handles activation exactly once, preserves arrow-only navigation and minimum-one selection, and supports Tab-to-apply and Escape-to-cancel without double-toggling mouse clicks. Native numeric date editing is disabled because its delayed confirmation could otherwise toggle the wrong date. The picker explains the keyboard controls.\n\n**Dependency:** targets unchanged draft [#9](https://github.com/Jarryd22/golfhub-perth/pull/9) at `6da0074de11999a5382d00822ee9cacfc1def0a4`. Review #9 before this follow-up. Main remains `25de15b`; neither fix is deployed. The newer dirty local 5.1.17 desktop source has a parent key handler, but an actual-focus widget probe confirms the same child-event issue. That checkout and newer mobile work remain preserved.\n\nValidation:\n- **140/141 local test cases pass** across isolated module runs, including all 8 new keyboard tests and all 11 inherited #9 regressions. The only failure is the unchanged obsolete cron assertion.\n- Untouched #9 produces 8 assertions across 6 failing new test methods; the repaired suite passes all 8. Real focused-view checks cover Return/Enter/Space, held keys, month/bounds, minimum-one, Tab/apply, Escape, numeric-entry delay and click/double-click.\n- 16 real offscreen Qt journey/layout checks plus 148 intercepted course/date/round link combinations. Known unnamed controls, course-count callback and stale-card findings remain documented.\n- Supplemental local-only alerts: 35 mocked executions / 23 distinct methods; kept separate from branch counts. No notifications sent.\n- Test-only Windows CI now runs **35 focused Qt tests**; existing cache CI covers 43 tests/actionlint. Final exact-head [desktop push CI](https://github.com/Jarryd22/golfhub-perth/actions/runs/39085221126), [desktop PR CI](https://github.com/Jarryd22/golfhub-perth/actions/runs/39085225299) and [cache PR CI](https://github.com/Jarryd22/golfhub-perth/actions/runs/39085225302) all passed. Desktop runs each passed 35 tests on hosted Windows/Python 3.12/Qt 6.12; cache passed 43 tests and actionlint v1.7.12. Push logs confirm checkout of `9905778`; PR runs tested merge `5feec31` into unchanged #9. Remote commit/tree match the local clean checkout.\n- Initial CI on `408de07` exposed Qt 6.12 test-process shutdown crashes after passing assertions. Explicit fixture cleanup now destroys hidden windows before interpreter shutdown. All 35 focused tests and three extra multiday/time-range repetitions per environment pass on both Python 3.12/Qt 6.12 and Python 3.14/Qt 6.11.1 (172 executions, 22 successful processes). Test failures remain failures; dependency ranges are unchanged.\n- Independent review found and confirmed resolution of the numeric-entry edge. Checksum-verified actionlint v1.7.12 and CRLF-aware whitespace checks pass.\n\n[Today's report and before/after evidence](https://github.com/Jarryd22/golfhub-perth/blob/99057788e335fa8d50e0e353c2ca5613917bf600/docs/qa/2026-10-18/REPORT.md) · [Cumulative checklist](https://github.com/Jarryd22/golfhub-perth/blob/99057788e335fa8d50e0e353c2ca5613917bf600/docs/QA_CHECKLIST.md) · [Prioritized backlog](https://github.com/Jarryd22/golfhub-perth/blob/99057788e335fa8d50e0e353c2ca5613917bf600/docs/IMPROVEMENT_BACKLOG.md)\n\nUpdate repositories remain Windows 5.1.17 / Android 0.1.19; signed manifest metadata verified. Three public cache samples retained 37/37 weather; Nov 2 still had one Wembley product error. No production recovery attributed to this change.\n\nHead: `99057788e335fa8d50e0e353c2ca5613917bf600`; tree: `1ff433ce1522f6bb1dbc8d1f38d39c953b602a55`.\n\nLimits: offscreen source widgets, not native Windows/Android, real screen-reader, DPI, installed updater or live booking validation. Canonical source/service reconciliation remains a separate decision. No merge, deployment, release, production dispatch, credential/security change, spending or third-party contact."
+    },
+    {
+      "number": 9,
+      "title": "Use Perth booking dates and reject reversed search times",
+      "url": "https://github.com/Jarryd22/golfhub-perth/pull/9",
+      "state": "open",
+      "draft": true,
+      "head": {
+        "ref": "fix/desktop-search-dates-and-times",
+        "sha": "6da0074de11999a5382d00822ee9cacfc1def0a4"
+      },
+      "base": {
+        "ref": "main",
+        "sha": "25de15b65af6f9dcad4a4d13788fb87ab976df31"
+      },
+      "updated_at": "2026-10-16T23:32:04Z",
+      "body": "Golf Hub accepted a custom range such as **3pm to 9am** and displayed zero matches, and its calendar used the computer's local date despite promising Perth dates. This draft rejects reversed ranges before starting or replacing a queued search, preserves existing results, and focuses the named End time control for correction. A scoped dark dialog keeps the explanation readable. Equal endpoints and open Any bounds remain valid.\n\nStartup booking bounds, TODAY highlighting and Today/Tomorrow labels now use UTC converted through `Australia/Perth`. An already-open window is not automatically rebased at midnight.\n\nValidation:\n- **132/133 local tests passed** across 16 isolated processes (baseline 121/122). The sole failure is the same obsolete cron expectation in `test_golfhub_v3.py:234`.\n- All **11 new regressions** pass; the affected 5-test range suite also passed after visual dialog styling. Existing calendar, search-race, cache and booking suites pass.\n- Real offscreen Qt widgets exercised 16 smoke checks across first-launch window, search, dates, 9/18 holes, group/time filters, cards, intercepted booking handoff, offline/error/empty/weather states and 980×640–1600×1000 layouts. The report explicitly retains existing callback/accessibility findings; it is not an all-clear.\n- Nine booking-dialog tests used static local HTML. A local rerun needed sandbox escalation; Chromium sandbox protections were unchanged. No real bookings/holds.\n- One current published Oct 18/18-hole payload rendered 106 tee times; this checks consumption, not live provider accuracy.\n- Independent review and whitespace checks passed. [PR CI](https://github.com/Jarryd22/golfhub-perth/actions/runs/38981854813) completed successfully for this head (offline cache suite and actionlint); Qt checks were local.\n\n[Run report and before/after screenshots](https://github.com/Jarryd22/golfhub-perth/blob/6da0074de11999a5382d00822ee9cacfc1def0a4/docs/qa/2026-10-17/REPORT.md) · [Reusable regression checklist](https://github.com/Jarryd22/golfhub-perth/blob/6da0074de11999a5382d00822ee9cacfc1def0a4/docs/QA_CHECKLIST.md) · [Prioritized improvement backlog](https://github.com/Jarryd22/golfhub-perth/blob/6da0074de11999a5382d00822ee9cacfc1def0a4/docs/IMPROVEMENT_BACKLOG.md)\n\n**Scope:** based on unchanged main `25de15b`, independent of drafts #3–8. Existing tasks, branches, drafts and issues were inspected. The older dirty checkout contains newer desktop/mobile work absent from main; it was preserved. Its existing freshness, subset-cache, course-count and punctuation fixes are reconciliation backlog items, not duplicated here.\n\n**Limitations:** no native desktop driver, installed-release, real screen-reader, display-scaling or Android UI validation. Mobile findings are local-source inspection only. Existing PR CI runs cache tests, so Qt validation is local.\n\nHead: `6da0074de11999a5382d00822ee9cacfc1def0a4`; tree: `1880bea648fcc271bb09e721ca3254a751950451`.\n\nDraft for review. No merge, deployment, release, production dispatch, credentials/security changes, payments, real notifications or third-party messages."
+    },
+    {
+      "number": 8,
+      "title": "Keep incomplete weather forecasts unavailable instead of clear and zero",
+      "url": "https://github.com/Jarryd22/golfhub-perth/pull/8",
+      "state": "open",
+      "draft": true,
+      "head": {
+        "ref": "fix/cache-refresh-incomplete-weather",
+        "sha": "cd70fd63bad89bed73b12a60d7c5d14c30c29da6"
+      },
+      "base": {
+        "ref": "fix/cache-refresh-weather-cooldown",
+        "sha": "e84985a713d008301cdef96db7582c420b712d61"
+      },
+      "updated_at": "2026-10-09T16:46:54Z",
+      "body": "The health watch observed 74 October 25 records showing Clear, 0°C high/low and zero wind in cache `d91d35deb1fefa481c1e14db8b937c58f2cb46d0` at October 10 00:37 Perth, repeated from 00:26. The core parser defaults missing/null daily values to zero. Upstream nulls are inferred from that code and the published records; no live provider response was verified.\n\nThe core now reads missing, null, short or malformed daily arrays as unavailable measurements and omits an incomplete day before deriving a condition or rounding values. It preserves complete neighboring days, including later days after an invalid row. Genuine integer/float zero remains valid. Nonfinite values, invalid dates/codes and invalid precipitation/wind values cannot turn into plausible forecasts.\n\nAn omitted day returns `None`, serializes as `weather: null`, and uses the existing unavailable display. Empty location mappings remain negative-cached, so repeated desktop/shard lookups do not request weather again. The inherited PR #6 artifact validation, timestamp preservation and fallback protection remain intact. Its shared preparation continues to reject an incomplete provider response as a whole; this repair adds per-day safety in the common core, including direct desktop lookups.\n\nValidation:\n- **96 offline cache tests passed** on Python 3.12, including 9 new regression tests with fixtures for each missing/null/short array, malformed containers, invalid middle rows, genuine zeros, checkpoint/reuse/shard loading, JSON null and fallback.\n- **5 offscreen PySide6 weather UI tests passed**, including 2 new tests covering incomplete weather and genuine zeros in both layouts.\n- The new 9-test regression suite produces 148 failing subcases on the unchanged PR #6 base, and passes with this fix.\n- actionlint **v1.7.12** (release checksum verified), CRLF-aware whitespace checks and independent review passed.\n- Exact-head [push CI](https://github.com/Jarryd22/golfhub-perth/actions/runs/37961369899) and [PR CI](https://github.com/Jarryd22/golfhub-perth/actions/runs/37961425699) both passed all 96 cache tests and actionlint v1.7.12. Push CI checked out `cd70fd63bad89bed73b12a60d7c5d14c30c29da6`; PR CI tested its merge into unchanged PR #6 (`fb72fa3`). The remote commit/tree match the tested local branch, and the checkout is clean. UI checks were local.\n\n**Dependency:** targets unchanged draft #6, `fix/cache-refresh-weather-cooldown`, at `e84985a713d008301cdef96db7582c420b712d61`. Requires [#4](https://github.com/Jarryd22/golfhub-perth/pull/4) then [#6](https://github.com/Jarryd22/golfhub-perth/pull/6); only this repair's three files appear in this PR. Drafts #3–#7 were inspected and left unchanged. Head `cd70fd63bad89bed73b12a60d7c5d14c30c29da6`; tested tree `b7eb14f21576872d524f9d40dd917212e6e74231`.\n\nDraft for review. No merge, deployment, credentials/security change, production workflow dispatch or live weather-provider probe occurred. Existing fabricated snapshots cannot safely be distinguished from genuine zero forecasts by value alone; this change prevents new fabrication and does not rewrite published caches. Live recovery remains unverified."
+    },
+    {
+      "number": 7,
+      "title": "Collect rendered Wembley tee times with bounded calendar fallback",
+      "url": "https://github.com/Jarryd22/golfhub-perth/pull/7",
+      "state": "open",
+      "draft": true,
+      "head": {
+        "ref": "fix/cache-refresh-wembley-rendered",
+        "sha": "f1e0eb01170e70eda14cbf7b9030b25de751365d"
+      },
+      "base": {
+        "ref": "fix/cache-refresh-wembley-fallback",
+        "sha": "982c243b7e2645a87ecccedef4d50c93b1ebfc16"
+      },
+      "updated_at": "2026-10-07T08:28:10Z",
+      "body": "Wembley returned calendar-only results whenever `publicCaptchaEnabled` was true, even when ordinary public-calendar navigation could show exact times after the site's own silent check. This adds an optional Linux browser reader for Old/Tuart 9- and 18-hole products, while retaining the current calendar when rows cannot be collected.\n\nThe collector clicks only a matching calendar availability cell, validates the rendered date/product/course/round, and exports times, spaces and rebuilt safe links. It stops at an interactive challenge, denial, login, timeout or unexpected page; it never selects booking cells, reads/replays CAPTCHA responses, or exports rendered URLs/full HTML. Partial rows carry a visible coverage notice. Collection failures cannot replace a valid current calendar with stale exact rows.\n\nBrowser work has a 45-second budget, at most two calendar loads/two availability clicks per date/round, no retries, and a stop latch for later attempts in that shard. A process-local Linux guardian and pidfd cleanup cover detached descendants on timeout/executor crash. The initial calendar HTTP read retains its separate 25-second socket timeout. Only the three shards overlapping the release window install pinned Playwright/Chromium; setup has a three-minute limit and failure retains calendar collection.\n\nCalendar parsing now accepts short/full month headings, requires explicit full cells for the requested date, and recognizes the official empty response before the ten-day/6 am Perth release boundary. Missing/ambiguous in-window products remain unknown with PR #5's stale-data safeguards.\n\nValidation:\n- **102 offline cache tests passed**, including real Chromium with every request intercepted by fixtures, all four products, exact times/spaces, safe serialization, challenge/denial stops, wrong date/course/round rejection, and real detached-child/grandchild cleanup after timeout and executor crash.\n- Modeled date coverage: Oct 8/9 exact rows across both courses and round lengths; Oct 10 both rounds and Oct 11 18-hole full; Oct 18 both rounds unreleased; release boundary/month-year rollover.\n- Full desktop suite: **172 passed, 11 browser tests skipped, 1 existing cron-expectation failure**. Those browser cases ran in the 102-test suite. Untouched PR #5 baseline was 132 passed plus the same cron failure; all three new Qt display tests pass.\n- CRLF-aware whitespace check and independent reviews passed. Exact head `f1e0eb01170e70eda14cbf7b9030b25de751365d` passed both [push CI](https://github.com/Jarryd22/golfhub-perth/actions/runs/37593581288) and [PR CI](https://github.com/Jarryd22/golfhub-perth/actions/runs/37593585779): 102 tests plus actionlint v1.7.12 each. PR CI tested the merge into unchanged PR #5.\n- Earlier head `d20c29f` had two timeout failures in browser guard tests on push CI. Chromium startup now uses the existing overall 45-second budget; individual page navigation remains capped at 15 seconds, with the same guardian deadlines and no retries. A cold-start regression test and safe failure-stage diagnostics cover this change.\n\n**Live limitation:** this environment's outbound proxy returns HTTP 403 before reaching Wembley (Chromium tunnel failure), including with authorized network access. No new live exact-row coverage is claimed. The earlier ordinary-browser observation of nine Old 18-hole times on Oct 8 does not establish unattended Actions reliability. Keep this draft pending a bounded read-only run of this exact collector on an authorized Linux runner with ordinary Wembley access: one available date, both rounds, only advertised products, no cache publication. Preserve challenge/denial stops and record sanitized exact-row coverage. After subsequent approval and merge, observe natural publications across Old/Tuart and both rounds before claiming production recovery.\n\n**Dependency:** targets unchanged draft #5 at `982c243b7e2645a87ecccedef4d50c93b1ebfc16`. Drafts #3, #4 and #6 remain unchanged. Head `f1e0eb01170e70eda14cbf7b9030b25de751365d`; tested tree `af776e037b73af7f32870808f3943acfa711f4fd`.\n\nDraft for review. No merge, deployment, production workflow dispatch, booking, credential or security-setting change was performed."
+    },
+    {
+      "number": 6,
+      "title": "Persist bounded forecasts and respect weather rate-limit cooldown",
+      "url": "https://github.com/Jarryd22/golfhub-perth/pull/6",
+      "state": "open",
+      "draft": true,
+      "head": {
+        "ref": "fix/cache-refresh-weather-cooldown",
+        "sha": "e84985a713d008301cdef96db7582c420b712d61"
+      },
+      "base": {
+        "ref": "fix/cache-refresh-weather-timeouts",
+        "sha": "a5555824cfc5123efcfcc3ca1eae7860855f1d66"
+      },
+      "updated_at": "2026-10-07T04:35:09Z",
+      "body": "Weather preparation at 08:47 and [12:06 Perth on October 7](https://github.com/Jarryd22/golfhub-perth/actions/runs/37569804692/job/112625631292) returned 36 HTTP 429 responses and five timeouts, publishing no fresh forecasts. The quota/reset cause remains unknown.\n\nThis follow-up reuses complete, validated forecasts while their original `fetched_at` is **less than one hour old**, without fetching those locations again or renewing their source timestamps. Reused forecasts carry explicit metadata. Age is rechecked after preparation, at shard lookup and at desktop rendering; tee-time fallback cannot resurrect old weather. Updated desktop source labels cached forecasts and exposes the original fetch time, while existing unstamped desktop lookups retain their behavior.\n\nThe first **429 stops queued forecast requests and pending timeout retries** for the current preparation. At most three other requests may already be in flight with four workers. No 429 is retried. Positive delta/date `Retry-After` is honored; missing, invalid, zero or past values use a **one-hour cooldown**. Concurrent rate limits retain the latest deadline, and later runs preserve it without sliding. The existing strict TLS path, four-worker bound, PR #4 timeout-retry cap and 90-second killable process remain intact.\n\nForecasts and cooldown are atomically checkpointed, then restored/saved with Actions cache in the preparation job independently of tee-time publication. Surfaced restore failures skip requests and preserve saved state. Persistence is best effort: cache eviction or service loss can lose an earlier cooldown; an ordinary cache miss starts a bounded fetch. No provider quota or reset behavior is assumed.\n\nValidation:\n- **87 offline cache tests** passed locally, including 33 new state/consumer/integration tests. A real killed subprocess retained completed forecasts and its 429 checkpoint.\n- **3 offscreen PySide6 widget tests** passed locally for cached wording, source age and expiry.\n- actionlint **v1.7.12**, CRLF-aware whitespace checks and final independent review passed.\n- Exact-head [push CI](https://github.com/Jarryd22/golfhub-perth/actions/runs/37572062474) and [PR CI](https://github.com/Jarryd22/golfhub-perth/actions/runs/37572066041) both passed all 87 cache tests and actionlint v1.7.12. Push CI checked out `e84985a713d008301cdef96db7582c420b712d61`; PR CI tested its merge with unchanged PR #4. Remote tree `654941e31d469f1e6127dc2defd27477b56f7a9d` matches the local branch; the worktree is clean. GUI checks were local.\n- Combined PR #4/#5/#6 validation passed **98 offline cache tests, 3 offscreen widget tests, actionlint v1.7.12 and whitespace checks** in an isolated local integration worktree. Tested tree: `f03412aeeebac5dd28bcb96da09d63ebc777bb3b`. The fallback fixture includes the provider domain required by PR #5. The integration branch remains local; no GitHub PR was merged.\n\n**Dependency:** this draft targets `fix/cache-refresh-weather-timeouts` and requires PR #4 (`a555582`) first. Its reviewed branch is unchanged. Head `e84985a713d008301cdef96db7582c420b712d61` adds only this follow-up. PR #3 remains separate; Wembley PR #5 is independent.\n\nDraft for review only. No merge, deployment, release, credential/security change, production dispatch or live provider probe was performed. After approved merge, verify scheduled cache reuse, rate-limit warnings/deadlines and source age; live recovery is not yet established."
+    },
+    {
+      "number": 5,
+      "title": "Keep missing Wembley products unknown and expire stale fallback",
+      "url": "https://github.com/Jarryd22/golfhub-perth/pull/5",
+      "state": "open",
+      "draft": true,
+      "head": {
+        "ref": "fix/cache-refresh-wembley-fallback",
+        "sha": "982c243b7e2645a87ecccedef4d50c93b1ebfc16"
+      },
+      "base": {
+        "ref": "main",
+        "sha": "25de15b65af6f9dcad4a4d13788fb87ab976df31"
+      },
+      "updated_at": "2026-10-07T04:22:00Z",
+      "body": "Wembley’s October 17 18-hole cache repeatedly reused an old 07:07 “available” result after the returned public calendar contained only 9-hole products. A missing configured product now produces a structured **unknown** result that cannot be replaced with historical availability. A present product can still report its own explicit availability; a partial product list cannot establish full or unreleased status.\n\nOther isolated Wembley lookup failures may reuse a good result for at most **30 minutes**, using the original source/stale timestamp. Republication and Perth midnight cannot renew that age; missing, malformed, timezone-free or future source times disable fallback. Current weather and the official handoff stay attached to the current attempt. Other providers and the strict fresh-provider majority remain unchanged.\n\nValidation: all **54 offline cache tests** (including 11 new Wembley regressions), actionlint **v1.7.12**, and whitespace checks passed locally. Coverage includes expiry, repeated fallback, product mismatch, partial products and exact-sheet failures, booking-horizon distinctions, midnight rollover, unaffected providers and shard publication. Independent review found no blocker. Exact-head [push CI](https://github.com/Jarryd22/golfhub-perth/actions/runs/37570764433) and [PR CI](https://github.com/Jarryd22/golfhub-perth/actions/runs/37570865759) both completed successfully. Remote tree `34633847cfac14cb00623b81a695f9486b35c998` matches the tested local tree.\n\nHead: `982c243b7e2645a87ecccedef4d50c93b1ebfc16`, based on main `25de15b65af6f9dcad4a4d13788fb87ab976df31`. Independent of drafts #3 and #4; no dependency on either.\n\nDraft for review only. No merge, deployment, credential/security changes, production workflow dispatch, booking action or live provider probe was performed."
+    },
+    {
+      "number": 4,
+      "title": "Bound weather timeout retries within shared preparation",
+      "url": "https://github.com/Jarryd22/golfhub-perth/pull/4",
+      "state": "open",
+      "draft": true,
+      "head": {
+        "ref": "fix/cache-refresh-weather-timeouts",
+        "sha": "a5555824cfc5123efcfcc3ca1eae7860855f1d66"
+      },
+      "base": {
+        "ref": "main",
+        "sha": "25de15b65af6f9dcad4a4d13788fb87ab976df31"
+      },
+      "updated_at": "2026-10-06T23:02:02Z",
+      "body": "October 7 Perth publications at 06:27, 06:37 and 06:47 each retained forecasts for only 37/41 locations, with rotating SSL handshake timeouts while tee-time coverage remained complete. Failed weather requests were immediately negative-cached, leaving no recovery attempt within the preparation run.\n\nShared weather preparation now retries a forecast once after a one-second pause only for a typed `TimeoutError`, directly or inside `URLError`. A thread-safe allowance caps the whole run at **four extra requests** (at most 45 forecast requests for the 41 configured coordinate locations). HTTP responses including access denials/rate limits, certificate and other SSL errors, string-only timeout messages, other connection errors, geocoding and parsing errors do not qualify.\n\nThe existing verified TLS path, 25-second socket timeout, four workers, 90-second killable process deadline, atomic checkpoints and shard negative cache remain intact. Persistent failures stay unavailable; successful retries use the returned forecast. Desktop lookups remain single-attempt. Retries share the existing deadline and may leave later locations unfinished if it expires; recovery is not guaranteed.\n\nValidation:\n- All **54 offline cache tests** passed locally on Python 3.10, including 11 new retry regressions covering concurrency, request caps, fresh-run reset, exclusions, recovery, negative caching and strict TLS on both attempts.\n- actionlint **v1.7.12** passed locally (release binary checksum verified).\n- Whitespace check passed with `core.whitespace=cr-at-eol`, preserving the existing Python files' CRLF endings.\n- Additional legacy `test_golfhub_v3.py` check: 9 passed, 7 blocked by missing PySide6, and 1 obsolete cron assertion failed. The exact same results reproduced on untouched main `25de15b`; no unrelated test/workflow changes are included.\n- Independent reviews found no blocking defect.\n- Exact-head [push CI](https://github.com/Jarryd22/golfhub-perth/actions/runs/37544086462) and [PR CI](https://github.com/Jarryd22/golfhub-perth/actions/runs/37544128236) both completed successfully. Each ran all 54 cache tests and actionlint v1.7.12 on Python 3.12. Push CI checked out the exact head; PR CI tested its merge with unchanged main. Remote tree `75365b0e0b0789de18125a1bc501fd26ad9c3e40` matches the tested local tree, and the checkout is clean.\n\nHead: `a5555824cfc5123efcfcc3ca1eae7860855f1d66`, based on main `25de15b65af6f9dcad4a4d13788fb87ab976df31`. This is independent of draft PR #3; it does not change the Quick18 repair.\n\nDraft pending review. No merge, deployment, credential/security change or production workflow dispatch was performed. After an approved merge, observe weather availability and warnings across scheduled publications; this PR has not been validated against live weather requests."
+    },
+    {
+      "number": 3,
+      "title": "Bound repeated Quick18 failures across each cache shard",
+      "url": "https://github.com/Jarryd22/golfhub-perth/pull/3",
+      "state": "open",
+      "draft": true,
+      "head": {
+        "ref": "fix/cache-refresh-provider-circuit",
+        "sha": "cb901e9c601fa4f001ed8110215340a25bd594ec"
+      },
+      "base": {
+        "ref": "main",
+        "sha": "25de15b65af6f9dcad4a4d13788fb87ab976df31"
+      },
+      "updated_at": "2026-10-04T09:44:25Z",
+      "body": "After the delayed retries added in PR #2 were exhausted, ordinary Quick18 fetches continued contacting the same slow domains for every date and round. In [run 37191045008](https://github.com/Jarryd22/golfhub-perth/actions/runs/37191045008/job/111403127669), the Oct 20–23 refresh step took 599 seconds and retained 20 stale results. Six later snapshots each added roughly 54–55 seconds. Logs/artifacts establish 20 ordinary failures plus three failed delayed recoveries; the current two-attempt fetch path implies 46 HTTP requests, although individual requests were not logged.\n\nThis cache-only repair shares a **two-transport-failure budget per Quick18 domain per shard** across ordinary and delayed fetches. Once exhausted, later requests to that domain are skipped for the rest of the shard. Persistent recognized transport failure now costs at most four HTTP attempts per domain in the current fetch path. Successful requests neither consume nor reset the failure budget, so repeated intermittent failures are bounded too. Domain aliases are serialized; unrelated providers remain parallel. Each new shard invocation starts fresh so later runs can recover.\n\nSkipped results remain errors for the existing strict fresh-provider majority. All date/round/course entries are retained when that gate passes. Same-date/round fallback keeps its original stale timestamp; without fallback the error remains explicit. Skip reason/time and the domain's last observed error/attempt are published separately, and a skipped fallback does not invent a new last_refresh_attempt_at. Actual subsequent fetches clear old skip markers. Actions warnings and health.provider_circuit_skips expose the deferred work.\n\nThe existing heartbeat/cron cadence, 90-second weather isolation, three-domain delayed retry cap, coverage validation and booking behavior remain intact. This limits repeated failed requests; it is not a hard wall-clock deadline on a single socket operation. After two failures, a provider that recovers mid-shard waits until a later invocation; this is the deliberate traffic/freshness tradeoff.\n\nValidation: all **54 offline cache tests** and **actionlint v1.7.12** passed locally. Eleven new regressions exercise the real core HTTP retry path (four requests per failing domain, all eight shard snapshots), concurrent aliases, cumulative failure/success interleaving, future-run recovery, error exclusions, unchanged majority rejection and truthful stale/attempt metadata. Independent review found no blocking defect.\n\nExact head: `cb901e9c601fa4f001ed8110215340a25bd594ec`, based on current main `25de15b65af6f9dcad4a4d13788fb87ab976df31`. Both [push CI](https://github.com/Jarryd22/golfhub-perth/actions/runs/37193010241) and [PR CI](https://github.com/Jarryd22/golfhub-perth/actions/runs/37193051986) completed successfully on this exact head. Each ran all 54 tests and actionlint v1.7.12 successfully. The remote tree matches the tested local tree (`b11070d80ed466f3a70787f4d293569bef5a1e3e`), and the local checkout is clean.\n\n**Draft pending review. Do not merge, deploy, enable auto-merge or trigger production workflows without further authorization.** No production workflow was manually triggered, and no credentials/security settings, Android/Windows release, booking action or notification behavior were changed. After approved merge, observe circuit warnings/skips, advancing publications and recovery on subsequent scheduled runs. Circuit-only rollback should retain PR #1 and PR #2."
+    }
+  ],
+  "non_pr_issues": [],
+  "pr37": {
+    "number": 37,
+    "state": "open",
+    "draft": true,
+    "merged": false,
+    "head": "b800958434d72f4c0107b4750fdda0eda5382ce8",
+    "base": "305523bffe8d92cb74258269757b8c59e48fc091"
+  },
+  "pagination": {
+    "per_page": 100,
+    "branches_returned": 42,
+    "pulls_returned": 35,
+    "issues_including_prs_returned": 35,
+    "each_page_below_limit": true
+  },
+  "scope": "Approved connector metadata only; no production history, cache/provider health, tests, CI, assets or remote mutations."
+}

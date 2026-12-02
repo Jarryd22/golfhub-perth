@@ -1,0 +1,22 @@
+{
+  "compressed": [
+    {
+      "original": "regressions/pure-baseline/tests.log",
+      "preserved_as": "regressions/pure-baseline/tests.log.gz",
+      "raw_sha256": "72b3e7f81e10fd4f134edc796bb00c46e953e948d3e8f1756e9225f9e94959c1"
+    },
+    {
+      "original": "entrypoint/run-entrypoint.py",
+      "preserved_as": "entrypoint/run-entrypoint.py.gz",
+      "raw_sha256": "b8dc26e46954d07843c81221beebd4dc4231721df3b0a7b022390b77f29f0717",
+      "reason": "First staged whitespace check rejected an extra EOF blank line in the frozen diagnostic script; preserve exact tested bytes."
+    },
+    {
+      "original": "entrypoint/run-entrypoint.v1.py",
+      "preserved_as": "entrypoint/run-entrypoint.v1.py.gz",
+      "raw_sha256": "82fd93fb74a7edd158510c47e42eb4f3d4da2c9ed71ecab34dd02826c215f565",
+      "reason": "First staged whitespace check rejected an extra EOF blank line in the frozen diagnostic script; preserve exact tested bytes."
+    }
+  ],
+  "note": "Raw log/script bytes are preserved exactly by gzip; scratch originals are untouched. The baseline log was compressed before staging; the two frozen harness scripts after the first staged check rejected their EOF blank lines."
+}
