@@ -185,13 +185,130 @@ class LiveSubsetSnapshotTests(unittest.TestCase):
 
     def test_future_prior_is_retained_by_ordering_and_still_labelled_as_future(self):
         prior = self.result(checked_at="2033-01-03T12:00:00Z")
-        self.previous(prior)
+        previous = self.previous(prior)
         for empty_time in (None, ""):
             with self.subTest(empty_time=empty_time):
-                merged = self.merge([self.result(decorated_rows=[], checked_at=empty_time)])
+                incoming = cache.make_snapshot(self.date, self.holes, [self.result(decorated_rows=[], checked_at=empty_time)])
+                merged = cache.merge_snapshots(previous, incoming)
                 self.assertEqual(merged["results"], [prior])
                 self.assertEqual(observation_label(snapshot_results(merged)[0], now=self.now),
                                  "Check time is in the future")
+
+    def test_desktop_success_replaces_only_the_matching_future_observation(self):
+        future = "2033-01-03T12:00:00Z"
+        for source in ("checked_at", "stale_since", "generated_at"):
+            for rows in ([], [{"minutes": 600, "spots": 4, "source_url": "https://example.invalid/new?date=2033-01-02&holes=18"}]):
+                with self.subTest(source=source, rows=rows):
+                    fields = {} if source == "generated_at" else {source: future}
+                    other = self.result("Maylands", checked_at=future, custom={"keep": [1, 2]})
+                    previous = self.previous(self.result(**fields), other,
+                                             generated_at=future if source == "generated_at" else self.old)
+                    saved = self.path.read_bytes()
+                    incoming = [self.result(decorated_rows=deepcopy(rows))]
+                    original = deepcopy(incoming)
+                    merged = self.merge(incoming)
+                    courses = self.indexed(merged)
+                    self.assertEqual(courses["Araluen"], dict(incoming[0], checked_at=merged["generated_at"]))
+                    self.assertEqual(courses["Maylands"], other)
+                    self.assertEqual(incoming, original)
+                    self.assertEqual(self.path.read_bytes(), saved)
+                    self.assertEqual(cache.load_local_snapshot(self.date, self.holes), previous)
+                    cache.save_local_snapshot(merged)
+                    self.assertEqual(cache.load_local_snapshot(self.date, self.holes), merged)
+
+    def test_omitted_and_failed_queries_preserve_future_rows_and_original_time(self):
+        future = "2033-01-03T12:00:00Z"
+        prior = self.result(checked_at=future)
+        for kind in ("empty subset", "other course", "failed query"):
+            with self.subTest(kind=kind):
+                self.previous(prior)
+                incoming = [] if kind == "empty subset" else [self.result("Maylands")]
+                if kind == "failed query":
+                    incoming = [self.result(error="Timeout", decorated_rows=[])]
+                merged = self.merge(incoming)
+                kept = self.indexed(merged)["Araluen"]
+                expected = dict(prior, stale=True, stale_reason="Timeout", last_refresh_attempt_at=merged["generated_at"]) if kind == "failed query" else prior
+                self.assertEqual(kept, expected)
+                label = observation_label(next(r for r in snapshot_results(merged) if r["site_name"] == "Araluen"), now=self.now)
+                self.assertEqual(label, ("Saved result - " if kind == "failed query" else "") + "Check time is in the future")
+
+    def test_untrusted_incoming_times_keep_the_existing_global_ordering_policy(self):
+        prior = self.result(checked_at="2033-01-03T12:00:00Z")
+        cases = [(True, False), ({"epoch": 1}, False), ("invalid timestamp", False),
+                 ("2033-01-02T11:00:00", False), ("2033-01-03T11:00:00Z", False),
+                 ("2033-01-03T13:00:00Z", True)]
+        for value, replaces in cases:
+            with self.subTest(value=value):
+                self.previous(prior)
+                fresh = self.result(decorated_rows=[], checked_at=value)
+                merged = self.merge([fresh])
+                self.assertEqual(merged["results"], [fresh if replaces else prior])
+
+    def test_full_precision_now_preserves_valid_same_second_prior_observations(self):
+        precise_now = datetime(2033, 1, 2, 12, 0, 0, 900000, tzinfo=timezone.utc)
+        for stamp, replace in (("2033-01-02T12:00:00.800000Z", False),
+                               ("2033-01-02T12:00:00.900000Z", False),
+                               ("2033-01-02T12:00:00.900001Z", True)):
+            with self.subTest(stamp=stamp):
+                prior = self.result(checked_at=stamp)
+                self.previous(prior)
+                fresh = self.result(decorated_rows=[])
+                with patch.object(cache, "datetime", wraps=datetime) as clock:
+                    clock.now.return_value = precise_now
+                    merged = self.merge([fresh])
+                self.assertEqual(merged["generated_at"], "2033-01-02T12:00:00+00:00")
+                self.assertEqual(merged["results"], [dict(fresh, checked_at=merged["generated_at"]) if replace else prior])
+
+    def test_explicit_observation_times_take_precedence_over_future_envelopes(self):
+        future = "2033-01-03T12:00:00Z"
+        for source in ("previous", "incoming"):
+            for field in ("checked_at", "stale_since"):
+                with self.subTest(source=source, field=field):
+                    if source == "previous":
+                        prior = self.result(**{field: "2033-01-02T11:30:00Z"})
+                        self.previous(prior, generated_at=future)
+                        fresh = self.result(decorated_rows=[], checked_at="2033-01-02T11:00:00Z")
+                        merged = self.merge([fresh])
+                        self.assertEqual(merged["results"], [dict(prior, checked_at="2033-01-02T11:30:00Z")])
+                    else:
+                        self.previous(self.result(checked_at=future))
+                        fresh = self.result(decorated_rows=[], **{field: "2033-01-02T11:00:00Z"})
+                        incoming = cache.make_snapshot(self.date, self.holes, [fresh])
+                        incoming["generated_at"] = future
+                        with patch.object(cache, "make_snapshot", return_value=incoming):
+                            merged = self.merge([fresh])
+                        self.assertEqual(merged["results"], [dict(fresh, checked_at="2033-01-02T11:00:00Z")])
+
+    def test_nonexact_or_failed_current_results_do_not_override_future_prior_rows(self):
+        prior = self.result(checked_at="2033-01-03T12:00:00Z")
+        cases = [("null rows", {"decorated_rows": None}), ("missing rows", {}),
+                 ("stale", {"stale": True}), ("direct", {"direct_booking": True}),
+                 ("not configured", {"not_configured": True}),
+                 ("calendar status", {"calendar_availability": "available"}),
+                 ("calendar key", {"calendar_availability": None}),
+                 ("provider error", {"error": "Timeout"})]
+        for name, fields in cases:
+            with self.subTest(kind=name):
+                self.previous(prior)
+                fresh = self.result(decorated_rows=[])
+                fresh.update(fields)
+                if name == "missing rows":
+                    del fresh["decorated_rows"]
+                merged = self.merge([fresh])
+                expected = dict(prior, stale=True, stale_reason="Timeout", last_refresh_attempt_at=merged["generated_at"]) if name == "provider error" else prior
+                self.assertEqual(merged["results"], [expected])
+
+    def test_omitted_extreme_aware_prior_does_not_acquire_a_new_conversion_failure(self):
+        for extreme in ("0001-01-01T00:00:00+23:59", "9999-12-31T23:59:59-23:59"):
+            with self.subTest(extreme=extreme):
+                prior = self.result("Maylands", checked_at=extreme)
+                self.previous(prior)
+                saved = self.path.read_bytes()
+                fresh = self.result(decorated_rows=[])
+                merged = self.merge([fresh])
+                self.assertEqual(self.indexed(merged)["Maylands"], prior)
+                self.assertEqual(self.indexed(merged)["Araluen"], dict(fresh, checked_at=merged["generated_at"]))
+                self.assertEqual(self.path.read_bytes(), saved)
 
     def test_error_without_a_prior_good_course_stays_an_explicit_error(self):
         failure = self.result(error="Provider unavailable", decorated_rows=[])

@@ -1,0 +1,20 @@
+{
+  "scope": "Read-only source, AST and existing evidence inspection; no application/module execution or tests; scratch-only findings writes",
+  "head": "b800958434d72f4c0107b4750fdda0eda5382ce8",
+  "worktree_status": "",
+  "files": {
+    "app/shared_cache.py": "ea75f88fb03832c891a54d93b083211a2fff7ddd8b6b3a0ba59fbdd9ab58b4b4",
+    "app/cache_observations.py": "5ce443ea9e47900e0aa527ee8570aecd2b16346e13ccbf575d94d70e2538a98e",
+    "app/qt_golfhub_app.py": "da766e05e7b636f8746efb50566a5f936b20bf9267df3ac8466aa11537c8312f",
+    "app/golfhub_core.py": "9cf1a68e591357a5493f69e9df5ad7699c39b361e051531b4fda95a6d6c4ee41",
+    "app/course_results.py": "b90a832dcdf83c03bdbf2932b5fc3bbae4f19bce8f62929863e3aba237d486fb",
+    "tests/test_cache_subset_merge.py": "98c4f8386681dbab646ed7fd5c73a2f16612183fdc112c345fa077f76c14eed5",
+    "docs/qa/2026-12-01-subset-cache/REPORT.md": "83226e58a0be64ee08a806b0aa8b2a80ca3186cd5974a1c8ef1061727f9e69db"
+  },
+  "archive_sha256": "63d7b944607ff8ce29f293adb64d647cbb6636f227da63971c0c1a181cfdaf30",
+  "archive_schema_sha256": "8daa2ec70e1187936a14f2712c1eb72cad28d0562c10ebca978d1cddbc56ae10",
+  "archive_search_sha256": "e9576123dd1ca9bae42bfb6398364badfaa357415b3fccab65ad271beb734f6e",
+  "merge_snapshots_archive_ast_equal": true,
+  "prior_production_and_device_limits": "Unchanged; no provider, browser, hold, notification, remote, workflow, native-device or Windows timeout investigation performed",
+  "inspection_note": "One read-only rg referenced nonexistent docs/qa/2026-11-30-observation-age/REPORT.md and returned a missing-path error. Correct existing course-observation-age path was located with rg --files and read. No access denial or restricted route involved."
+}

@@ -1,0 +1,10 @@
+{
+  "script_sha256": "82fd93fb74a7edd158510c47e42eb4f3d4da2c9ed71ecab34dd02826c215f565",
+  "baseline_root": "/workspace/golfhub-20261202",
+  "baseline_head": "b800958434d72f4c0107b4750fdda0eda5382ce8",
+  "baseline_status_before": " M tests/test_cache_subset_merge.py\n",
+  "case_count": 10,
+  "source": "Adapted Dec1 real-main harness; original untouched",
+  "freeze": "Before any baseline execution or app repair",
+  "safety": "Only synthetic cache/provider boundaries; sockets, browser, BOOK handoff and assist blocked"
+}

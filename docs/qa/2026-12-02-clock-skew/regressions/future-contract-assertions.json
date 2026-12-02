@@ -1,0 +1,7 @@
+{
+  "function": "test_future_prior_is_retained_by_ordering_and_still_labelled_as_future",
+  "assertion_count_before": 2,
+  "assertion_count_after": 2,
+  "assertions_ast_identical": true,
+  "reason": "Same exact global ordering and future-warning assertions now directly exercise unchanged merge_snapshots; desktop exception has additive tests."
+}

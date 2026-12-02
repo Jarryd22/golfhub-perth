@@ -1,0 +1,148 @@
+{
+  "schema_version": 1,
+  "status": "complete",
+  "recorded_at_utc": "2026-12-02T00:15:36.435474+00:00",
+  "scope": "Fresh read-only remote branch/open-draft/non-PR-issue/update-repository/release metadata, immutable-source coverage reuse, narrow PR37 future-prior ordering source review and known-path preservation. No healthwatch, provider, runtime, test, CI or remote mutation.",
+  "source_observation_start_utc": "2026-12-02T00:13:04.267Z",
+  "source_observation_end_utc": "2026-12-02T00:13:05.970Z",
+  "main": "25de15b65af6f9dcad4a4d13788fb87ab976df31",
+  "branch_count": 42,
+  "non_data_source_ref_count": 40,
+  "open_PR_count": 35,
+  "open_drafts": 35,
+  "draft_numbers": [
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21,
+    22,
+    23,
+    24,
+    25,
+    26,
+    27,
+    28,
+    29,
+    30,
+    31,
+    32,
+    33,
+    34,
+    35,
+    36,
+    37
+  ],
+  "open_non_PR_issues": 0,
+  "PR37": {
+    "number": 37,
+    "state": "open",
+    "draft": true,
+    "merged": false,
+    "head": "b800958434d72f4c0107b4750fdda0eda5382ce8",
+    "base": "305523bffe8d92cb74258269757b8c59e48fc091"
+  },
+  "comparison_to_Dec1_prepublication_inventory": {
+    "new_branches": [
+      {
+        "name": "fix/desktop-subset-cache-20261201",
+        "sha": "b800958434d72f4c0107b4750fdda0eda5382ce8"
+      }
+    ],
+    "removed_branches": [],
+    "changed_branch_heads": [
+      {
+        "name": "cache",
+        "before": "df36892072ce256495309e44f859f5508ba264cf",
+        "after": "75039a66a4314ba00b76d6f48385bb6c29eca259"
+      },
+      {
+        "name": "news",
+        "before": "c038576926541a700180337cecc0e166775986ea",
+        "after": "43a631ea919781c70a9689a93d6bcb49d07347ed"
+      }
+    ],
+    "changed_existing_source_heads": [],
+    "new_PRs": [
+      37
+    ],
+    "changed_existing_PR_head_base_draft_state_title": []
+  },
+  "comparison_to_Dec1_final_publication": "Expected PR37 atb8009584 is the sole source addition versus Dec1prepublication inventory; current head/base/open/draft/unmerged state matches completed publication. No subsequent source repair. Cache/news head changes are metadata only, not health evidence.",
+  "future_prior_source_coverage": {
+    "evidence": "future-prior-coverage.json",
+    "sha256": "cfc01ed7aad318e3cc8dbc86abc64aa3bbdeaed407a202ff9e2296f3894de458",
+    "finding": "No new competing desktop repair. Existing PR37 merge ordering has no upper current-time bound and explicitly preserves future-prior retention over fresh checked-empty data; current test and cumulative notes record this edge. PR36 supplies honest future-age labels, not a merge fix.",
+    "scope": "Seven current source/test functions inspected;39unchanged prior source heads reuse earlier comparisons. No test execution or new reproduction claimed."
+  },
+  "update_repositories": {
+    "evidence": "update-repos.json",
+    "sha256": "46930f8cd63452caf89aaa5fd3b37be9a9d87dbb11a9807eab7016e22ddd0d0e",
+    "observed_perth": "2026-12-02 08:13:14\u201308:13:24",
+    "result": "Zero changes versusDec1 across both default heads/README-onlytrees/READMEidentities/repository metadata/designatedlatest/all11release records/order. Windows5.1.17; Android0.1.19. OlderAndroid0.1.8 remains first-listed only.",
+    "scope": "10 successful approved connector metadata reads by delegated auditor. No release assets/updater/device checks; immutableREADMEcontent reused."
+  },
+  "preservation": {
+    "evidence": "local-preservation.json",
+    "sha256": "0bb647e77036898eccb74c0b7ea7d9676661d4ce9a320c8888c83cd520711305",
+    "original_HEAD_status_14files_match": true,
+    "five_prior_worktrees_clean_exact": true,
+    "all5workflow_bytes_unchanged": true,
+    "archive_unchanged": true
+  },
+  "instructions": {
+    "paths": [
+      "/workspace/golfhub-20261201",
+      "/workspace/.agents",
+      "/workspace/.codex"
+    ],
+    "workspace_AGENTS_exists": false,
+    "matches": [],
+    "rg_exit": 1,
+    "new_PR37_instruction_paths": [],
+    "named_guide_prerequisite": "Resolved explicitly by parent Nov27; not reopened."
+  },
+  "workflow_scope": "PR37 retains all five reviewed workflow bytes. Existing normal desktop push/PR and cachePR tests remain separate from production main-only path-filtered pushes and independent schedules/manual/alert-specific workflow_run. No workflow/CI calls or execution.",
+  "prior_evidence_not_rerun": [
+    "Nov27\u201328 original subset/freshness failures and preserved helper diagnostics remain local QA evidence.",
+    "Nov29PR35 identity guard andNov30PR36 display-only observation-age fix remain existing repairs.",
+    "Dec1PR37 frozen actual-main139/174\u2192174/174, startup26/30\u219230/30,17puremethods33subcases and416aggregate passes are historical execution records, not new runs.",
+    "Dec1 preliminary10/13probe, initial138/174baseline with corrected wording oracle, defaultPython setup failure, earlier pure stage and seven-line staged-whitespace packaging failure remain retained in dated reports."
+  ],
+  "remaining_limits": [
+    "Future-prior ordering can retain prior rows despite a later real refresh; new actual-entry-point reproduction and narrowly justified compatibility tests belong to parent before any fix.",
+    "Unknown carried age conservatively declines save; durability in that edge remains separate.",
+    "Missing/no-card coverage, idle label aging, multi-process writers and canonical desktop/mobile/runtime/release integration remain open.",
+    "Historical Windows cache_close remains unresolved; no repeated Linux diagnosis or weakened tests.",
+    "No installed-device/native UI, live provider/cache/weather/bookability/browser/booking/hold/notification or updater/asset/signature verification."
+  ],
+  "pagination": {
+    "per_page": 100,
+    "branches_returned": 42,
+    "pulls_returned": 35,
+    "issues_including_prs_returned": 35,
+    "each_page_below_limit": true
+  },
+  "restrictions_respected": [
+    "No denied production-history endpoint, restricted manifestasset/directory, optional encoded branch or denied docs-onlyPR route retried/rerouted.",
+    "No tests,app/ZIPexecution,healthwatch/provider,CI/workflowdispatch or live booking/delivery.",
+    "No source/worktree/remote changes, merge/deploy/release/credentials/security/forcepush/spend/outreach."
+  ],
+  "failed_actions": [],
+  "denials": [],
+  "blockers": []
+}

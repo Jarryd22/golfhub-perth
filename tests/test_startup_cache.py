@@ -254,6 +254,64 @@ class CachedStartupTests(unittest.TestCase):
         self.assertEqual(self.headline(), "1 matching time")
         self.assertEqual(self.window.header_status.text(), "LIVE RESULTS / UPDATED NOW")
 
+    def test_current_live_empty_result_does_not_revive_future_rows_on_offline_reload(self):
+        now = datetime.now(timezone.utc)
+        future = (now + timedelta(hours=2)).isoformat()
+        old = (now - timedelta(hours=2)).isoformat()
+        other = self.result(site_name="Maylands", checked_at=old,
+                            decorated_rows=[{"time": "8:00 am", "minutes": 480, "spots": 4}])
+        self.write_raw(self.snapshot(self.result(checked_at=future,
+                                                 decorated_rows=[{"time": "9:00 am", "minutes": 540, "spots": 4}]), other))
+        self.window.context = self.window.params()
+        fresh = self.result(decorated_rows=[])
+        with patch.object(cache, "datetime", wraps=datetime) as clock:
+            clock.now.return_value = now
+            self.window.scan_finished([fresh], False)
+        self.assertEqual(self.window.last_results, [fresh])
+        self.assertEqual(self.headline(), "0 matching times")
+        saved = cache.load_local_snapshot(self.date, "18")
+        courses = {result["site_name"]: result for result in saved["results"]}
+        self.assertEqual(courses["Araluen"], dict(fresh, checked_at=saved["generated_at"]))
+        self.assertEqual(courses["Maylands"], other)
+        saved_bytes = self.path.read_bytes()
+        with patch.object(self.window, "search_live", side_effect=AssertionError("Checked empty cache must avoid live recovery")):
+            self.window.cache_finished({self.date: None})
+        self.assertEqual(self.headline(), "0 matching times")
+        self.assertTrue(self.window.header_status.text().startswith("SAVED CACHE /"))
+        self.assertEqual(self.path.read_bytes(), saved_bytes)
+
+    def test_failed_refresh_keeps_future_observation_until_successful_current_retry(self):
+        now = datetime.now(timezone.utc)
+        future = (now + timedelta(hours=2)).isoformat()
+        prior = self.result(checked_at=future,
+                            decorated_rows=[{"time": "9:00 am", "minutes": 540, "spots": 4}])
+        self.write_raw(self.snapshot(prior))
+        self.window.context = self.window.params()
+        failure = self.result(error="Provider timeout", decorated_rows=[])
+        with patch.object(cache, "datetime", wraps=datetime) as clock:
+            clock.now.return_value = now
+            self.window.scan_finished([failure], False)
+        failed_save = cache.load_local_snapshot(self.date, "18")
+        self.assertEqual(failed_save["results"], [dict(prior, stale=True, stale_reason="Provider timeout",
+                                                      last_refresh_attempt_at=failed_save["generated_at"])])
+        with patch.object(self.window, "search_live", side_effect=AssertionError("Saved fallback must avoid live recovery")):
+            self.window.cache_finished({self.date: None})
+        self.assertEqual(self.headline(), "1 matching time")
+        self.assertIn("Saved result - Check time is in the future",
+                      [label.text() for label in self.window.results_body.findChildren(QLabel)])
+        fresh = self.result(decorated_rows=[{"time": "10:00 am", "minutes": 600, "spots": 4}])
+        with patch.object(cache, "datetime", wraps=datetime) as clock:
+            clock.now.return_value = now
+            self.window.scan_finished([fresh], False)
+        self.assertEqual(self.window.last_results, [fresh])
+        saved = cache.load_local_snapshot(self.date, "18")
+        self.assertEqual(saved["results"], [dict(fresh, checked_at=saved["generated_at"])])
+        with patch.object(self.window, "search_live", side_effect=AssertionError("Fresh saved rows must avoid live recovery")):
+            self.window.cache_finished({self.date: None})
+        card = next(card for card in self.window.results_body.findChildren(ui.ResultCard)
+                    if card.result["site_name"] == "Araluen")
+        self.assertEqual([row["minutes"] for row in card.rows], [600])
+
 
 class StartupSearchSchedulingTests(unittest.TestCase):
     """Accepted searches supersede startup work without changing other timers."""

@@ -1,0 +1,14 @@
+{
+  "script_sha256": "b8dc26e46954d07843c81221beebd4dc4231721df3b0a7b022390b77f29f0717",
+  "baseline_root": "/workspace/golfhub-20261201",
+  "baseline_head": "b800958434d72f4c0107b4750fdda0eda5382ce8",
+  "baseline_status_before": "",
+  "case_count": 10,
+  "source": "Adapted Dec1 real-main harness; original untouched",
+  "freeze": "Final corrected harness frozen before baseline-final/repaired comparison; v1 was frozen before the initial baseline and implementation.",
+  "safety": "Only synthetic cache/provider boundaries; sockets, browser, BOOK handoff and assist blocked",
+  "prior_harness": "run-entrypoint.v1.py",
+  "prior_script_sha256": "82fd93fb74a7edd158510c47e42eb4f3d4da2c9ed71ecab34dd02826c215f565",
+  "prior_attempt": "baseline/summary.json",
+  "correction": "Before repaired run, source inspection found that normal checked-empty Maylands has no ResultCard by design. Empty-only offline age assertion now checks recorded current timestamp and absence of visible future warning. Positive row label check unchanged. Initial baseline 152/186 with34failed retained; no app changes or weakened persistence/row/timestamp assertions."
+}

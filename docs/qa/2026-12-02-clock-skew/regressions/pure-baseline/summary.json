@@ -1,0 +1,434 @@
+{
+  "started_at_utc": "2026-12-02T00:19:42.181759+00:00",
+  "source_root": "/workspace/golfhub-20261201",
+  "code_commit": "b800958434d72f4c0107b4750fdda0eda5382ce8",
+  "status_before": "",
+  "runner_command": [
+    "/workspace/golfhub-perth/.venv/bin/python",
+    "/workspace/scratch/golfhub-20261202-clock-skew/regressions/run-pure.py",
+    "--root",
+    "/workspace/golfhub-20261201",
+    "--test-file",
+    "/workspace/golfhub-20261202/tests/test_cache_subset_merge.py",
+    "--output",
+    "/workspace/scratch/golfhub-20261202-clock-skew/regressions/pure-baseline"
+  ],
+  "runner_sha256": "db65d0f0df4c1c84e1a7254486cb099466f1918a01f15bbf8b45fdc70ab0a521",
+  "test_file": "/workspace/golfhub-20261202/tests/test_cache_subset_merge.py",
+  "test_sha256": "c361e8c00fa0fb363142a5e25ace139a9f8cb4b69179df6828aa7a39573765dc",
+  "source_sha256": {
+    "app/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "app/booking_assist.py": "47bd676f59e8015b43df2956c492398d395835e8a798fe7a8c5283124f90e531",
+    "app/booking_dialog.py": "675029201721f1efb8dad5e89b5b23f23b414dad26ef2956714afdd75e241c00",
+    "app/cache_observations.py": "5ce443ea9e47900e0aa527ee8570aecd2b16346e13ccbf575d94d70e2538a98e",
+    "app/course_results.py": "b90a832dcdf83c03bdbf2932b5fc3bbae4f19bce8f62929863e3aba237d486fb",
+    "app/golfhub_core.py": "9cf1a68e591357a5493f69e9df5ad7699c39b361e051531b4fda95a6d6c4ee41",
+    "app/qt_golfhub_app.py": "da766e05e7b636f8746efb50566a5f936b20bf9267df3ac8466aa11537c8312f",
+    "app/shared_cache.py": "ea75f88fb03832c891a54d93b083211a2fff7ddd8b6b3a0ba59fbdd9ab58b4b4",
+    ".github/alerts-runtime.zip": "63d7b944607ff8ce29f293adb64d647cbb6636f227da63971c0c1a181cfdaf30"
+  },
+  "python": "3.12.14 (main, Aug 25 2026, 14:00:49) [Clang 22.1.3 ]",
+  "platform": "linux",
+  "module_timeout_seconds": 60,
+  "scope": "24 pure clock-skew snapshot methods against actual shared_cache with real isolated files and mocked downloads; no missing-API baseline run, Qt/provider/alert-worker/live booking/delivery/native-device work. Generic save and shared download replacement controls retained.",
+  "test_command": [
+    "/workspace/golfhub-perth/.venv/bin/python",
+    "-B",
+    "-X",
+    "faulthandler",
+    "-c",
+    "import importlib.util, json, sys, unittest\nfrom unittest.mock import patch\nsys.dont_write_bytecode = True\nsys.path.insert(0, '.')\ndef blocked(*args, **kwargs): raise AssertionError('Dec2 clock-skew-merge regression: network/browser action blocked')\nclass RecordedResult(unittest.TextTestResult):\n    def __init__(self, *args, **kwargs):\n        super().__init__(*args, **kwargs)\n        self.successful_methods = []\n        self.subtests = []\n    def addSuccess(self, test):\n        self.successful_methods.append(test.id())\n        super().addSuccess(test)\n    def addSubTest(self, test, subtest, err):\n        self.subtests.append({'method': test.id(), 'subtest': str(subtest), 'passed': err is None})\n        super().addSubTest(test, subtest, err)\nwith patch('socket.create_connection', blocked), patch('socket.socket.connect', blocked), patch('socket.socket.connect_ex', blocked), patch('socket.getaddrinfo', blocked), patch('socket.gethostbyname', blocked), patch('webbrowser.open', blocked), patch('webbrowser.open_new', blocked), patch('webbrowser.open_new_tab', blocked), patch('urllib.request.urlopen', blocked):\n    spec = importlib.util.spec_from_file_location('test_cache_subset_merge', sys.argv[1])\n    module = importlib.util.module_from_spec(spec)\n    spec.loader.exec_module(module)\n    result = unittest.TextTestRunner(verbosity=2, resultclass=RecordedResult).run(unittest.defaultTestLoader.loadTestsFromModule(module))\n    print('QA_RESULT', json.dumps({'run': result.testsRun, 'failures': len(result.failures), 'errors': len(result.errors), 'skipped': len(result.skipped), 'successful_methods': result.successful_methods, 'subtests': result.subtests, 'failure_ids': [str(t) for t, _ in result.failures], 'error_ids': [str(t) for t, _ in result.errors], 'skip_reasons': [(str(t), reason) for t, reason in result.skipped], 'app_modules_loaded': sorted(name for name in sys.modules if name == 'app' or name.startswith('app.'))}), flush=True)\n    sys.exit(not result.wasSuccessful())\n",
+    "/workspace/golfhub-20261202/tests/test_cache_subset_merge.py"
+  ],
+  "cwd": "/workspace/golfhub-20261201",
+  "environment_overrides": {
+    "QT_QPA_PLATFORM": "offscreen",
+    "LOCALAPPDATA": "/tmp/golfhub-dec2-subset-y_9zhdx3",
+    "XDG_CACHE_HOME": "/tmp/golfhub-dec2-subset-y_9zhdx3",
+    "TMP": "/tmp/golfhub-dec2-subset-y_9zhdx3",
+    "TEMP": "/tmp/golfhub-dec2-subset-y_9zhdx3",
+    "TMPDIR": "/tmp/golfhub-dec2-subset-y_9zhdx3",
+    "PYTHONUNBUFFERED": "1",
+    "PYTHONDONTWRITEBYTECODE": "1"
+  },
+  "exit_code": 1,
+  "run": 24,
+  "failures": 9,
+  "errors": 0,
+  "skipped": 0,
+  "successful_methods": [
+    "test_cache_subset_merge.LiveSubsetSnapshotTests.test_carried_explicit_checked_or_stale_time_takes_precedence_over_old_envelope",
+    "test_cache_subset_merge.LiveSubsetSnapshotTests.test_cold_and_other_search_keys_keep_existing_exact_snapshot_shape",
+    "test_cache_subset_merge.LiveSubsetSnapshotTests.test_empty_incoming_subset_preserves_every_previous_course_and_its_old_time",
+    "test_cache_subset_merge.LiveSubsetSnapshotTests.test_equal_or_newer_aware_observation_replaces_previous_without_using_clock_order",
+    "test_cache_subset_merge.LiveSubsetSnapshotTests.test_error_without_a_prior_good_course_stays_an_explicit_error",
+    "test_cache_subset_merge.LiveSubsetSnapshotTests.test_extreme_aware_comparison_overflow_preserves_existing_file",
+    "test_cache_subset_merge.LiveSubsetSnapshotTests.test_failed_query_keeps_good_rows_and_repeated_failure_keeps_original_time",
+    "test_cache_subset_merge.LiveSubsetSnapshotTests.test_future_prior_is_retained_by_ordering_and_still_labelled_as_future",
+    "test_cache_subset_merge.LiveSubsetSnapshotTests.test_generic_save_and_shared_download_still_replace_complete_snapshots",
+    "test_cache_subset_merge.LiveSubsetSnapshotTests.test_invalid_incoming_identity_or_rows_never_replaces_valid_saved_bytes",
+    "test_cache_subset_merge.LiveSubsetSnapshotTests.test_invalid_previous_snapshot_is_not_carried_into_valid_live_results",
+    "test_cache_subset_merge.LiveSubsetSnapshotTests.test_nonexact_or_failed_current_results_do_not_override_future_prior_rows",
+    "test_cache_subset_merge.LiveSubsetSnapshotTests.test_older_or_unknown_incoming_time_cannot_replace_newer_known_observation",
+    "test_cache_subset_merge.LiveSubsetSnapshotTests.test_omitted_and_failed_queries_preserve_future_rows_and_original_time",
+    "test_cache_subset_merge.LiveSubsetSnapshotTests.test_omitted_extreme_aware_prior_does_not_acquire_a_new_conversion_failure",
+    "test_cache_subset_merge.LiveSubsetSnapshotTests.test_subset_retains_unqueried_rows_time_uri_and_metadata_without_mutation",
+    "test_cache_subset_merge.LiveSubsetSnapshotTests.test_successful_empty_query_replaces_old_rows_for_only_that_course",
+    "test_cache_subset_merge.LiveSubsetSnapshotTests.test_successful_recovery_replaces_stale_record_and_clears_old_failure_metadata",
+    "test_cache_subset_merge.LiveSubsetSnapshotTests.test_truthy_invalid_carried_time_remains_unknown_instead_of_new_envelope_age",
+    "test_cache_subset_merge.LiveSubsetSnapshotTests.test_unknown_carried_age_fails_closed_without_relabelling_rows_as_fresh",
+    "test_cache_subset_merge.LiveSubsetSnapshotTests.test_untrusted_incoming_times_keep_the_existing_global_ordering_policy"
+  ],
+  "subtests": [
+    {
+      "method": "test_cache_subset_merge.LiveSubsetSnapshotTests.test_carried_explicit_checked_or_stale_time_takes_precedence_over_old_envelope",
+      "subtest": "test_carried_explicit_checked_or_stale_time_takes_precedence_over_old_envelope (test_cache_subset_merge.LiveSubsetSnapshotTests.test_carried_explicit_checked_or_stale_time_takes_precedence_over_old_envelope) (fields={'checked_at': '2033-01-02T08:00:00Z', 'stale_since': '2033-01-02T09:00:00Z'})",
+      "passed": true
+    },
+    {
+      "method": "test_cache_subset_merge.LiveSubsetSnapshotTests.test_carried_explicit_checked_or_stale_time_takes_precedence_over_old_envelope",
+      "subtest": "test_carried_explicit_checked_or_stale_time_takes_precedence_over_old_envelope (test_cache_subset_merge.LiveSubsetSnapshotTests.test_carried_explicit_checked_or_stale_time_takes_precedence_over_old_envelope) (fields={'stale_since': '2033-01-02T09:00:00Z'})",
+      "passed": true
+    },
+    {
+      "method": "test_cache_subset_merge.LiveSubsetSnapshotTests.test_cold_and_other_search_keys_keep_existing_exact_snapshot_shape",
+      "subtest": "test_cold_and_other_search_keys_keep_existing_exact_snapshot_shape (test_cache_subset_merge.LiveSubsetSnapshotTests.test_cold_and_other_search_keys_keep_existing_exact_snapshot_shape) (date='2033-01-03', holes='18')",
+      "passed": true
+    },
+    {
+      "method": "test_cache_subset_merge.LiveSubsetSnapshotTests.test_cold_and_other_search_keys_keep_existing_exact_snapshot_shape",
+      "subtest": "test_cold_and_other_search_keys_keep_existing_exact_snapshot_shape (test_cache_subset_merge.LiveSubsetSnapshotTests.test_cold_and_other_search_keys_keep_existing_exact_snapshot_shape) (date='2033-01-02', holes='9')",
+      "passed": true
+    },
+    {
+      "method": "test_cache_subset_merge.LiveSubsetSnapshotTests.test_desktop_success_replaces_only_the_matching_future_observation",
+      "subtest": "test_desktop_success_replaces_only_the_matching_future_observation (test_cache_subset_merge.LiveSubsetSnapshotTests.test_desktop_success_replaces_only_the_matching_future_observation) (source='checked_at', rows=[])",
+      "passed": false
+    },
+    {
+      "method": "test_cache_subset_merge.LiveSubsetSnapshotTests.test_desktop_success_replaces_only_the_matching_future_observation",
+      "subtest": "test_desktop_success_replaces_only_the_matching_future_observation (test_cache_subset_merge.LiveSubsetSnapshotTests.test_desktop_success_replaces_only_the_matching_future_observation) (source='checked_at', rows=[{'minutes': 600, 'spots': 4, 'source_url': 'https://example.invalid/new?date=2033-01-02&holes=18'}])",
+      "passed": false
+    },
+    {
+      "method": "test_cache_subset_merge.LiveSubsetSnapshotTests.test_desktop_success_replaces_only_the_matching_future_observation",
+      "subtest": "test_desktop_success_replaces_only_the_matching_future_observation (test_cache_subset_merge.LiveSubsetSnapshotTests.test_desktop_success_replaces_only_the_matching_future_observation) (source='stale_since', rows=[])",
+      "passed": false
+    },
+    {
+      "method": "test_cache_subset_merge.LiveSubsetSnapshotTests.test_desktop_success_replaces_only_the_matching_future_observation",
+      "subtest": "test_desktop_success_replaces_only_the_matching_future_observation (test_cache_subset_merge.LiveSubsetSnapshotTests.test_desktop_success_replaces_only_the_matching_future_observation) (source='stale_since', rows=[{'minutes': 600, 'spots': 4, 'source_url': 'https://example.invalid/new?date=2033-01-02&holes=18'}])",
+      "passed": false
+    },
+    {
+      "method": "test_cache_subset_merge.LiveSubsetSnapshotTests.test_desktop_success_replaces_only_the_matching_future_observation",
+      "subtest": "test_desktop_success_replaces_only_the_matching_future_observation (test_cache_subset_merge.LiveSubsetSnapshotTests.test_desktop_success_replaces_only_the_matching_future_observation) (source='generated_at', rows=[])",
+      "passed": false
+    },
+    {
+      "method": "test_cache_subset_merge.LiveSubsetSnapshotTests.test_desktop_success_replaces_only_the_matching_future_observation",
+      "subtest": "test_desktop_success_replaces_only_the_matching_future_observation (test_cache_subset_merge.LiveSubsetSnapshotTests.test_desktop_success_replaces_only_the_matching_future_observation) (source='generated_at', rows=[{'minutes': 600, 'spots': 4, 'source_url': 'https://example.invalid/new?date=2033-01-02&holes=18'}])",
+      "passed": false
+    },
+    {
+      "method": "test_cache_subset_merge.LiveSubsetSnapshotTests.test_equal_or_newer_aware_observation_replaces_previous_without_using_clock_order",
+      "subtest": "test_equal_or_newer_aware_observation_replaces_previous_without_using_clock_order (test_cache_subset_merge.LiveSubsetSnapshotTests.test_equal_or_newer_aware_observation_replaces_previous_without_using_clock_order) (incoming_time='2033-01-02T19:00:00+08:00')",
+      "passed": true
+    },
+    {
+      "method": "test_cache_subset_merge.LiveSubsetSnapshotTests.test_equal_or_newer_aware_observation_replaces_previous_without_using_clock_order",
+      "subtest": "test_equal_or_newer_aware_observation_replaces_previous_without_using_clock_order (test_cache_subset_merge.LiveSubsetSnapshotTests.test_equal_or_newer_aware_observation_replaces_previous_without_using_clock_order) (incoming_time='2033-01-02T11:01:00Z')",
+      "passed": true
+    },
+    {
+      "method": "test_cache_subset_merge.LiveSubsetSnapshotTests.test_error_without_a_prior_good_course_stays_an_explicit_error",
+      "subtest": "test_error_without_a_prior_good_course_stays_an_explicit_error (test_cache_subset_merge.LiveSubsetSnapshotTests.test_error_without_a_prior_good_course_stays_an_explicit_error) (has_other_course=False)",
+      "passed": true
+    },
+    {
+      "method": "test_cache_subset_merge.LiveSubsetSnapshotTests.test_error_without_a_prior_good_course_stays_an_explicit_error",
+      "subtest": "test_error_without_a_prior_good_course_stays_an_explicit_error (test_cache_subset_merge.LiveSubsetSnapshotTests.test_error_without_a_prior_good_course_stays_an_explicit_error) (has_other_course=True)",
+      "passed": true
+    },
+    {
+      "method": "test_cache_subset_merge.LiveSubsetSnapshotTests.test_explicit_observation_times_take_precedence_over_future_envelopes",
+      "subtest": "test_explicit_observation_times_take_precedence_over_future_envelopes (test_cache_subset_merge.LiveSubsetSnapshotTests.test_explicit_observation_times_take_precedence_over_future_envelopes) (source='previous', field='checked_at')",
+      "passed": true
+    },
+    {
+      "method": "test_cache_subset_merge.LiveSubsetSnapshotTests.test_explicit_observation_times_take_precedence_over_future_envelopes",
+      "subtest": "test_explicit_observation_times_take_precedence_over_future_envelopes (test_cache_subset_merge.LiveSubsetSnapshotTests.test_explicit_observation_times_take_precedence_over_future_envelopes) (source='previous', field='stale_since')",
+      "passed": true
+    },
+    {
+      "method": "test_cache_subset_merge.LiveSubsetSnapshotTests.test_explicit_observation_times_take_precedence_over_future_envelopes",
+      "subtest": "test_explicit_observation_times_take_precedence_over_future_envelopes (test_cache_subset_merge.LiveSubsetSnapshotTests.test_explicit_observation_times_take_precedence_over_future_envelopes) (source='incoming', field='checked_at')",
+      "passed": false
+    },
+    {
+      "method": "test_cache_subset_merge.LiveSubsetSnapshotTests.test_explicit_observation_times_take_precedence_over_future_envelopes",
+      "subtest": "test_explicit_observation_times_take_precedence_over_future_envelopes (test_cache_subset_merge.LiveSubsetSnapshotTests.test_explicit_observation_times_take_precedence_over_future_envelopes) (source='incoming', field='stale_since')",
+      "passed": false
+    },
+    {
+      "method": "test_cache_subset_merge.LiveSubsetSnapshotTests.test_extreme_aware_comparison_overflow_preserves_existing_file",
+      "subtest": "test_extreme_aware_comparison_overflow_preserves_existing_file (test_cache_subset_merge.LiveSubsetSnapshotTests.test_extreme_aware_comparison_overflow_preserves_existing_file) (extreme='0001-01-01T00:00:00+23:59', source='previous')",
+      "passed": true
+    },
+    {
+      "method": "test_cache_subset_merge.LiveSubsetSnapshotTests.test_extreme_aware_comparison_overflow_preserves_existing_file",
+      "subtest": "test_extreme_aware_comparison_overflow_preserves_existing_file (test_cache_subset_merge.LiveSubsetSnapshotTests.test_extreme_aware_comparison_overflow_preserves_existing_file) (extreme='0001-01-01T00:00:00+23:59', source='incoming')",
+      "passed": true
+    },
+    {
+      "method": "test_cache_subset_merge.LiveSubsetSnapshotTests.test_extreme_aware_comparison_overflow_preserves_existing_file",
+      "subtest": "test_extreme_aware_comparison_overflow_preserves_existing_file (test_cache_subset_merge.LiveSubsetSnapshotTests.test_extreme_aware_comparison_overflow_preserves_existing_file) (extreme='9999-12-31T23:59:59-23:59', source='previous')",
+      "passed": true
+    },
+    {
+      "method": "test_cache_subset_merge.LiveSubsetSnapshotTests.test_extreme_aware_comparison_overflow_preserves_existing_file",
+      "subtest": "test_extreme_aware_comparison_overflow_preserves_existing_file (test_cache_subset_merge.LiveSubsetSnapshotTests.test_extreme_aware_comparison_overflow_preserves_existing_file) (extreme='9999-12-31T23:59:59-23:59', source='incoming')",
+      "passed": true
+    },
+    {
+      "method": "test_cache_subset_merge.LiveSubsetSnapshotTests.test_failed_query_keeps_good_rows_and_repeated_failure_keeps_original_time",
+      "subtest": "test_failed_query_keeps_good_rows_and_repeated_failure_keeps_original_time (test_cache_subset_merge.LiveSubsetSnapshotTests.test_failed_query_keeps_good_rows_and_repeated_failure_keeps_original_time) (reason='First timeout')",
+      "passed": true
+    },
+    {
+      "method": "test_cache_subset_merge.LiveSubsetSnapshotTests.test_failed_query_keeps_good_rows_and_repeated_failure_keeps_original_time",
+      "subtest": "test_failed_query_keeps_good_rows_and_repeated_failure_keeps_original_time (test_cache_subset_merge.LiveSubsetSnapshotTests.test_failed_query_keeps_good_rows_and_repeated_failure_keeps_original_time) (reason='Second timeout')",
+      "passed": true
+    },
+    {
+      "method": "test_cache_subset_merge.LiveSubsetSnapshotTests.test_full_precision_now_preserves_valid_same_second_prior_observations",
+      "subtest": "test_full_precision_now_preserves_valid_same_second_prior_observations (test_cache_subset_merge.LiveSubsetSnapshotTests.test_full_precision_now_preserves_valid_same_second_prior_observations) (stamp='2033-01-02T12:00:00.800000Z')",
+      "passed": true
+    },
+    {
+      "method": "test_cache_subset_merge.LiveSubsetSnapshotTests.test_full_precision_now_preserves_valid_same_second_prior_observations",
+      "subtest": "test_full_precision_now_preserves_valid_same_second_prior_observations (test_cache_subset_merge.LiveSubsetSnapshotTests.test_full_precision_now_preserves_valid_same_second_prior_observations) (stamp='2033-01-02T12:00:00.900000Z')",
+      "passed": true
+    },
+    {
+      "method": "test_cache_subset_merge.LiveSubsetSnapshotTests.test_full_precision_now_preserves_valid_same_second_prior_observations",
+      "subtest": "test_full_precision_now_preserves_valid_same_second_prior_observations (test_cache_subset_merge.LiveSubsetSnapshotTests.test_full_precision_now_preserves_valid_same_second_prior_observations) (stamp='2033-01-02T12:00:00.900001Z')",
+      "passed": false
+    },
+    {
+      "method": "test_cache_subset_merge.LiveSubsetSnapshotTests.test_future_prior_is_retained_by_ordering_and_still_labelled_as_future",
+      "subtest": "test_future_prior_is_retained_by_ordering_and_still_labelled_as_future (test_cache_subset_merge.LiveSubsetSnapshotTests.test_future_prior_is_retained_by_ordering_and_still_labelled_as_future) (empty_time=None)",
+      "passed": true
+    },
+    {
+      "method": "test_cache_subset_merge.LiveSubsetSnapshotTests.test_future_prior_is_retained_by_ordering_and_still_labelled_as_future",
+      "subtest": "test_future_prior_is_retained_by_ordering_and_still_labelled_as_future (test_cache_subset_merge.LiveSubsetSnapshotTests.test_future_prior_is_retained_by_ordering_and_still_labelled_as_future) (empty_time='')",
+      "passed": true
+    },
+    {
+      "method": "test_cache_subset_merge.LiveSubsetSnapshotTests.test_generic_save_and_shared_download_still_replace_complete_snapshots",
+      "subtest": "test_generic_save_and_shared_download_still_replace_complete_snapshots (test_cache_subset_merge.LiveSubsetSnapshotTests.test_generic_save_and_shared_download_still_replace_complete_snapshots) (source='generic save')",
+      "passed": true
+    },
+    {
+      "method": "test_cache_subset_merge.LiveSubsetSnapshotTests.test_generic_save_and_shared_download_still_replace_complete_snapshots",
+      "subtest": "test_generic_save_and_shared_download_still_replace_complete_snapshots (test_cache_subset_merge.LiveSubsetSnapshotTests.test_generic_save_and_shared_download_still_replace_complete_snapshots) (source='shared download')",
+      "passed": true
+    },
+    {
+      "method": "test_cache_subset_merge.LiveSubsetSnapshotTests.test_invalid_incoming_identity_or_rows_never_replaces_valid_saved_bytes",
+      "subtest": "test_invalid_incoming_identity_or_rows_never_replaces_valid_saved_bytes (test_cache_subset_merge.LiveSubsetSnapshotTests.test_invalid_incoming_identity_or_rows_never_replaces_valid_saved_bytes) (invalid={'site_name': [], 'error': None, 'decorated_rows': [{'minutes': 540, 'spots': 4, 'booking_uri': 'https://example.invalid/[]?date=2033-01-02&holes=18'}]})",
+      "passed": true
+    },
+    {
+      "method": "test_cache_subset_merge.LiveSubsetSnapshotTests.test_invalid_incoming_identity_or_rows_never_replaces_valid_saved_bytes",
+      "subtest": "test_invalid_incoming_identity_or_rows_never_replaces_valid_saved_bytes (test_cache_subset_merge.LiveSubsetSnapshotTests.test_invalid_incoming_identity_or_rows_never_replaces_valid_saved_bytes) (invalid={'site_name': {}, 'error': None, 'decorated_rows': [{'minutes': 540, 'spots': 4, 'booking_uri': 'https://example.invalid/{}?date=2033-01-02&holes=18'}]})",
+      "passed": true
+    },
+    {
+      "method": "test_cache_subset_merge.LiveSubsetSnapshotTests.test_invalid_incoming_identity_or_rows_never_replaces_valid_saved_bytes",
+      "subtest": "test_invalid_incoming_identity_or_rows_never_replaces_valid_saved_bytes (test_cache_subset_merge.LiveSubsetSnapshotTests.test_invalid_incoming_identity_or_rows_never_replaces_valid_saved_bytes) (invalid={'site_name': 'Araluen', 'error': None, 'decorated_rows': [None]})",
+      "passed": true
+    },
+    {
+      "method": "test_cache_subset_merge.LiveSubsetSnapshotTests.test_nonexact_or_failed_current_results_do_not_override_future_prior_rows",
+      "subtest": "test_nonexact_or_failed_current_results_do_not_override_future_prior_rows (test_cache_subset_merge.LiveSubsetSnapshotTests.test_nonexact_or_failed_current_results_do_not_override_future_prior_rows) (kind='null rows')",
+      "passed": true
+    },
+    {
+      "method": "test_cache_subset_merge.LiveSubsetSnapshotTests.test_nonexact_or_failed_current_results_do_not_override_future_prior_rows",
+      "subtest": "test_nonexact_or_failed_current_results_do_not_override_future_prior_rows (test_cache_subset_merge.LiveSubsetSnapshotTests.test_nonexact_or_failed_current_results_do_not_override_future_prior_rows) (kind='missing rows')",
+      "passed": true
+    },
+    {
+      "method": "test_cache_subset_merge.LiveSubsetSnapshotTests.test_nonexact_or_failed_current_results_do_not_override_future_prior_rows",
+      "subtest": "test_nonexact_or_failed_current_results_do_not_override_future_prior_rows (test_cache_subset_merge.LiveSubsetSnapshotTests.test_nonexact_or_failed_current_results_do_not_override_future_prior_rows) (kind='stale')",
+      "passed": true
+    },
+    {
+      "method": "test_cache_subset_merge.LiveSubsetSnapshotTests.test_nonexact_or_failed_current_results_do_not_override_future_prior_rows",
+      "subtest": "test_nonexact_or_failed_current_results_do_not_override_future_prior_rows (test_cache_subset_merge.LiveSubsetSnapshotTests.test_nonexact_or_failed_current_results_do_not_override_future_prior_rows) (kind='direct')",
+      "passed": true
+    },
+    {
+      "method": "test_cache_subset_merge.LiveSubsetSnapshotTests.test_nonexact_or_failed_current_results_do_not_override_future_prior_rows",
+      "subtest": "test_nonexact_or_failed_current_results_do_not_override_future_prior_rows (test_cache_subset_merge.LiveSubsetSnapshotTests.test_nonexact_or_failed_current_results_do_not_override_future_prior_rows) (kind='not configured')",
+      "passed": true
+    },
+    {
+      "method": "test_cache_subset_merge.LiveSubsetSnapshotTests.test_nonexact_or_failed_current_results_do_not_override_future_prior_rows",
+      "subtest": "test_nonexact_or_failed_current_results_do_not_override_future_prior_rows (test_cache_subset_merge.LiveSubsetSnapshotTests.test_nonexact_or_failed_current_results_do_not_override_future_prior_rows) (kind='calendar status')",
+      "passed": true
+    },
+    {
+      "method": "test_cache_subset_merge.LiveSubsetSnapshotTests.test_nonexact_or_failed_current_results_do_not_override_future_prior_rows",
+      "subtest": "test_nonexact_or_failed_current_results_do_not_override_future_prior_rows (test_cache_subset_merge.LiveSubsetSnapshotTests.test_nonexact_or_failed_current_results_do_not_override_future_prior_rows) (kind='calendar key')",
+      "passed": true
+    },
+    {
+      "method": "test_cache_subset_merge.LiveSubsetSnapshotTests.test_nonexact_or_failed_current_results_do_not_override_future_prior_rows",
+      "subtest": "test_nonexact_or_failed_current_results_do_not_override_future_prior_rows (test_cache_subset_merge.LiveSubsetSnapshotTests.test_nonexact_or_failed_current_results_do_not_override_future_prior_rows) (kind='provider error')",
+      "passed": true
+    },
+    {
+      "method": "test_cache_subset_merge.LiveSubsetSnapshotTests.test_older_or_unknown_incoming_time_cannot_replace_newer_known_observation",
+      "subtest": "test_older_or_unknown_incoming_time_cannot_replace_newer_known_observation (test_cache_subset_merge.LiveSubsetSnapshotTests.test_older_or_unknown_incoming_time_cannot_replace_newer_known_observation) (incoming_time='2033-01-02T10:30:00Z')",
+      "passed": true
+    },
+    {
+      "method": "test_cache_subset_merge.LiveSubsetSnapshotTests.test_older_or_unknown_incoming_time_cannot_replace_newer_known_observation",
+      "subtest": "test_older_or_unknown_incoming_time_cannot_replace_newer_known_observation (test_cache_subset_merge.LiveSubsetSnapshotTests.test_older_or_unknown_incoming_time_cannot_replace_newer_known_observation) (incoming_time='invalid timestamp')",
+      "passed": true
+    },
+    {
+      "method": "test_cache_subset_merge.LiveSubsetSnapshotTests.test_older_or_unknown_incoming_time_cannot_replace_newer_known_observation",
+      "subtest": "test_older_or_unknown_incoming_time_cannot_replace_newer_known_observation (test_cache_subset_merge.LiveSubsetSnapshotTests.test_older_or_unknown_incoming_time_cannot_replace_newer_known_observation) (incoming_time='2033-01-02T11:30:00')",
+      "passed": true
+    },
+    {
+      "method": "test_cache_subset_merge.LiveSubsetSnapshotTests.test_omitted_and_failed_queries_preserve_future_rows_and_original_time",
+      "subtest": "test_omitted_and_failed_queries_preserve_future_rows_and_original_time (test_cache_subset_merge.LiveSubsetSnapshotTests.test_omitted_and_failed_queries_preserve_future_rows_and_original_time) (kind='empty subset')",
+      "passed": true
+    },
+    {
+      "method": "test_cache_subset_merge.LiveSubsetSnapshotTests.test_omitted_and_failed_queries_preserve_future_rows_and_original_time",
+      "subtest": "test_omitted_and_failed_queries_preserve_future_rows_and_original_time (test_cache_subset_merge.LiveSubsetSnapshotTests.test_omitted_and_failed_queries_preserve_future_rows_and_original_time) (kind='other course')",
+      "passed": true
+    },
+    {
+      "method": "test_cache_subset_merge.LiveSubsetSnapshotTests.test_omitted_and_failed_queries_preserve_future_rows_and_original_time",
+      "subtest": "test_omitted_and_failed_queries_preserve_future_rows_and_original_time (test_cache_subset_merge.LiveSubsetSnapshotTests.test_omitted_and_failed_queries_preserve_future_rows_and_original_time) (kind='failed query')",
+      "passed": true
+    },
+    {
+      "method": "test_cache_subset_merge.LiveSubsetSnapshotTests.test_omitted_extreme_aware_prior_does_not_acquire_a_new_conversion_failure",
+      "subtest": "test_omitted_extreme_aware_prior_does_not_acquire_a_new_conversion_failure (test_cache_subset_merge.LiveSubsetSnapshotTests.test_omitted_extreme_aware_prior_does_not_acquire_a_new_conversion_failure) (extreme='0001-01-01T00:00:00+23:59')",
+      "passed": true
+    },
+    {
+      "method": "test_cache_subset_merge.LiveSubsetSnapshotTests.test_omitted_extreme_aware_prior_does_not_acquire_a_new_conversion_failure",
+      "subtest": "test_omitted_extreme_aware_prior_does_not_acquire_a_new_conversion_failure (test_cache_subset_merge.LiveSubsetSnapshotTests.test_omitted_extreme_aware_prior_does_not_acquire_a_new_conversion_failure) (extreme='9999-12-31T23:59:59-23:59')",
+      "passed": true
+    },
+    {
+      "method": "test_cache_subset_merge.LiveSubsetSnapshotTests.test_truthy_invalid_carried_time_remains_unknown_instead_of_new_envelope_age",
+      "subtest": "test_truthy_invalid_carried_time_remains_unknown_instead_of_new_envelope_age (test_cache_subset_merge.LiveSubsetSnapshotTests.test_truthy_invalid_carried_time_remains_unknown_instead_of_new_envelope_age) (value='invalid timestamp')",
+      "passed": true
+    },
+    {
+      "method": "test_cache_subset_merge.LiveSubsetSnapshotTests.test_truthy_invalid_carried_time_remains_unknown_instead_of_new_envelope_age",
+      "subtest": "test_truthy_invalid_carried_time_remains_unknown_instead_of_new_envelope_age (test_cache_subset_merge.LiveSubsetSnapshotTests.test_truthy_invalid_carried_time_remains_unknown_instead_of_new_envelope_age) (value='2033-01-02T10:00:00')",
+      "passed": true
+    },
+    {
+      "method": "test_cache_subset_merge.LiveSubsetSnapshotTests.test_truthy_invalid_carried_time_remains_unknown_instead_of_new_envelope_age",
+      "subtest": "test_truthy_invalid_carried_time_remains_unknown_instead_of_new_envelope_age (test_cache_subset_merge.LiveSubsetSnapshotTests.test_truthy_invalid_carried_time_remains_unknown_instead_of_new_envelope_age) (value={'epoch': 1})",
+      "passed": true
+    },
+    {
+      "method": "test_cache_subset_merge.LiveSubsetSnapshotTests.test_unknown_carried_age_fails_closed_without_relabelling_rows_as_fresh",
+      "subtest": "test_unknown_carried_age_fails_closed_without_relabelling_rows_as_fresh (test_cache_subset_merge.LiveSubsetSnapshotTests.test_unknown_carried_age_fails_closed_without_relabelling_rows_as_fresh) (unknown=None)",
+      "passed": true
+    },
+    {
+      "method": "test_cache_subset_merge.LiveSubsetSnapshotTests.test_unknown_carried_age_fails_closed_without_relabelling_rows_as_fresh",
+      "subtest": "test_unknown_carried_age_fails_closed_without_relabelling_rows_as_fresh (test_cache_subset_merge.LiveSubsetSnapshotTests.test_unknown_carried_age_fails_closed_without_relabelling_rows_as_fresh) (unknown=False)",
+      "passed": true
+    },
+    {
+      "method": "test_cache_subset_merge.LiveSubsetSnapshotTests.test_unknown_carried_age_fails_closed_without_relabelling_rows_as_fresh",
+      "subtest": "test_unknown_carried_age_fails_closed_without_relabelling_rows_as_fresh (test_cache_subset_merge.LiveSubsetSnapshotTests.test_unknown_carried_age_fails_closed_without_relabelling_rows_as_fresh) (unknown=0)",
+      "passed": true
+    },
+    {
+      "method": "test_cache_subset_merge.LiveSubsetSnapshotTests.test_unknown_carried_age_fails_closed_without_relabelling_rows_as_fresh",
+      "subtest": "test_unknown_carried_age_fails_closed_without_relabelling_rows_as_fresh (test_cache_subset_merge.LiveSubsetSnapshotTests.test_unknown_carried_age_fails_closed_without_relabelling_rows_as_fresh) (unknown='')",
+      "passed": true
+    },
+    {
+      "method": "test_cache_subset_merge.LiveSubsetSnapshotTests.test_unknown_carried_age_fails_closed_without_relabelling_rows_as_fresh",
+      "subtest": "test_unknown_carried_age_fails_closed_without_relabelling_rows_as_fresh (test_cache_subset_merge.LiveSubsetSnapshotTests.test_unknown_carried_age_fails_closed_without_relabelling_rows_as_fresh) (unknown=[])",
+      "passed": true
+    },
+    {
+      "method": "test_cache_subset_merge.LiveSubsetSnapshotTests.test_unknown_carried_age_fails_closed_without_relabelling_rows_as_fresh",
+      "subtest": "test_unknown_carried_age_fails_closed_without_relabelling_rows_as_fresh (test_cache_subset_merge.LiveSubsetSnapshotTests.test_unknown_carried_age_fails_closed_without_relabelling_rows_as_fresh) (unknown={})",
+      "passed": true
+    },
+    {
+      "method": "test_cache_subset_merge.LiveSubsetSnapshotTests.test_untrusted_incoming_times_keep_the_existing_global_ordering_policy",
+      "subtest": "test_untrusted_incoming_times_keep_the_existing_global_ordering_policy (test_cache_subset_merge.LiveSubsetSnapshotTests.test_untrusted_incoming_times_keep_the_existing_global_ordering_policy) (value=True)",
+      "passed": true
+    },
+    {
+      "method": "test_cache_subset_merge.LiveSubsetSnapshotTests.test_untrusted_incoming_times_keep_the_existing_global_ordering_policy",
+      "subtest": "test_untrusted_incoming_times_keep_the_existing_global_ordering_policy (test_cache_subset_merge.LiveSubsetSnapshotTests.test_untrusted_incoming_times_keep_the_existing_global_ordering_policy) (value={'epoch': 1})",
+      "passed": true
+    },
+    {
+      "method": "test_cache_subset_merge.LiveSubsetSnapshotTests.test_untrusted_incoming_times_keep_the_existing_global_ordering_policy",
+      "subtest": "test_untrusted_incoming_times_keep_the_existing_global_ordering_policy (test_cache_subset_merge.LiveSubsetSnapshotTests.test_untrusted_incoming_times_keep_the_existing_global_ordering_policy) (value='invalid timestamp')",
+      "passed": true
+    },
+    {
+      "method": "test_cache_subset_merge.LiveSubsetSnapshotTests.test_untrusted_incoming_times_keep_the_existing_global_ordering_policy",
+      "subtest": "test_untrusted_incoming_times_keep_the_existing_global_ordering_policy (test_cache_subset_merge.LiveSubsetSnapshotTests.test_untrusted_incoming_times_keep_the_existing_global_ordering_policy) (value='2033-01-02T11:00:00')",
+      "passed": true
+    },
+    {
+      "method": "test_cache_subset_merge.LiveSubsetSnapshotTests.test_untrusted_incoming_times_keep_the_existing_global_ordering_policy",
+      "subtest": "test_untrusted_incoming_times_keep_the_existing_global_ordering_policy (test_cache_subset_merge.LiveSubsetSnapshotTests.test_untrusted_incoming_times_keep_the_existing_global_ordering_policy) (value='2033-01-03T11:00:00Z')",
+      "passed": true
+    },
+    {
+      "method": "test_cache_subset_merge.LiveSubsetSnapshotTests.test_untrusted_incoming_times_keep_the_existing_global_ordering_policy",
+      "subtest": "test_untrusted_incoming_times_keep_the_existing_global_ordering_policy (test_cache_subset_merge.LiveSubsetSnapshotTests.test_untrusted_incoming_times_keep_the_existing_global_ordering_policy) (value='2033-01-03T13:00:00Z')",
+      "passed": true
+    }
+  ],
+  "failure_ids": [
+    "test_desktop_success_replaces_only_the_matching_future_observation (test_cache_subset_merge.LiveSubsetSnapshotTests.test_desktop_success_replaces_only_the_matching_future_observation) (source='checked_at', rows=[])",
+    "test_desktop_success_replaces_only_the_matching_future_observation (test_cache_subset_merge.LiveSubsetSnapshotTests.test_desktop_success_replaces_only_the_matching_future_observation) (source='checked_at', rows=[{'minutes': 600, 'spots': 4, 'source_url': 'https://example.invalid/new?date=2033-01-02&holes=18'}])",
+    "test_desktop_success_replaces_only_the_matching_future_observation (test_cache_subset_merge.LiveSubsetSnapshotTests.test_desktop_success_replaces_only_the_matching_future_observation) (source='stale_since', rows=[])",
+    "test_desktop_success_replaces_only_the_matching_future_observation (test_cache_subset_merge.LiveSubsetSnapshotTests.test_desktop_success_replaces_only_the_matching_future_observation) (source='stale_since', rows=[{'minutes': 600, 'spots': 4, 'source_url': 'https://example.invalid/new?date=2033-01-02&holes=18'}])",
+    "test_desktop_success_replaces_only_the_matching_future_observation (test_cache_subset_merge.LiveSubsetSnapshotTests.test_desktop_success_replaces_only_the_matching_future_observation) (source='generated_at', rows=[])",
+    "test_desktop_success_replaces_only_the_matching_future_observation (test_cache_subset_merge.LiveSubsetSnapshotTests.test_desktop_success_replaces_only_the_matching_future_observation) (source='generated_at', rows=[{'minutes': 600, 'spots': 4, 'source_url': 'https://example.invalid/new?date=2033-01-02&holes=18'}])",
+    "test_explicit_observation_times_take_precedence_over_future_envelopes (test_cache_subset_merge.LiveSubsetSnapshotTests.test_explicit_observation_times_take_precedence_over_future_envelopes) (source='incoming', field='checked_at')",
+    "test_explicit_observation_times_take_precedence_over_future_envelopes (test_cache_subset_merge.LiveSubsetSnapshotTests.test_explicit_observation_times_take_precedence_over_future_envelopes) (source='incoming', field='stale_since')",
+    "test_full_precision_now_preserves_valid_same_second_prior_observations (test_cache_subset_merge.LiveSubsetSnapshotTests.test_full_precision_now_preserves_valid_same_second_prior_observations) (stamp='2033-01-02T12:00:00.900001Z')"
+  ],
+  "error_ids": [],
+  "skip_reasons": [],
+  "app_modules_loaded": [
+    "app",
+    "app.cache_observations",
+    "app.golfhub_core",
+    "app.shared_cache"
+  ],
+  "finished_at_utc": "2026-12-02T00:19:42.459026+00:00",
+  "log_sha256": "72b3e7f81e10fd4f134edc796bb00c46e953e948d3e8f1756e9225f9e94959c1",
+  "status_after": "",
+  "source_files_changed": [],
+  "test_unchanged": true,
+  "successful": false
+}

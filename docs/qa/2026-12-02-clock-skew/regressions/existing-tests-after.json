@@ -1,0 +1,24 @@
+{
+  "changed_existing_functions": [
+    "test_cache_subset_merge.py:LiveSubsetSnapshotTests.test_future_prior_is_retained_by_ordering_and_still_labelled_as_future"
+  ],
+  "removed_existing_functions": [],
+  "added_functions": [
+    "test_cache_subset_merge.py:LiveSubsetSnapshotTests.test_desktop_success_replaces_only_the_matching_future_observation",
+    "test_cache_subset_merge.py:LiveSubsetSnapshotTests.test_explicit_observation_times_take_precedence_over_future_envelopes",
+    "test_cache_subset_merge.py:LiveSubsetSnapshotTests.test_full_precision_now_preserves_valid_same_second_prior_observations",
+    "test_cache_subset_merge.py:LiveSubsetSnapshotTests.test_nonexact_or_failed_current_results_do_not_override_future_prior_rows",
+    "test_cache_subset_merge.py:LiveSubsetSnapshotTests.test_omitted_and_failed_queries_preserve_future_rows_and_original_time",
+    "test_cache_subset_merge.py:LiveSubsetSnapshotTests.test_omitted_extreme_aware_prior_does_not_acquire_a_new_conversion_failure",
+    "test_cache_subset_merge.py:LiveSubsetSnapshotTests.test_untrusted_incoming_times_keep_the_existing_global_ordering_policy",
+    "test_startup_cache.py:CachedStartupTests.test_current_live_empty_result_does_not_revive_future_rows_on_offline_reload",
+    "test_startup_cache.py:CachedStartupTests.test_failed_refresh_keeps_future_observation_until_successful_current_retry"
+  ],
+  "source_sha256": {
+    "app/shared_cache.py": "f06a0fcaec318dd223013de7bee6d9328d0df3131899a82f9b5b15bf707652ac",
+    "app/qt_golfhub_app.py": "da766e05e7b636f8746efb50566a5f936b20bf9267df3ac8466aa11537c8312f",
+    "app/cache_observations.py": "5ce443ea9e47900e0aa527ee8570aecd2b16346e13ccbf575d94d70e2538a98e",
+    "tests/test_cache_subset_merge.py": "c361e8c00fa0fb363142a5e25ace139a9f8cb4b69179df6828aa7a39573765dc",
+    "tests/test_startup_cache.py": "8fdaea5aa4ee0225a10f820af2bc75ae44aa4c9300240e4dab6e49daf5c408ad"
+  }
+}
