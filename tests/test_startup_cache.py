@@ -161,7 +161,7 @@ class CachedStartupTests(unittest.TestCase):
 
     def test_valid_saved_states_render_before_scheduled_refresh(self):
         cases = [
-            ([], "0 matching times"),
+            ([], "Availability incomplete"),
             ([self.result(decorated_rows=None)], "0 matching times"),
             ([self.result(error="Provider unavailable")], "Availability incomplete"),
             ([self.result(decorated_rows=[{"time": "9:00 am", "minutes": 540, "spots": 4}])], "1 matching time"),

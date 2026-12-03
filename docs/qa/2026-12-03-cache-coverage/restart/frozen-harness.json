@@ -1,0 +1,10 @@
+{
+  "script_sha256": "19e3766fb6346327166c480a5b28a48f95b547738fd52ecbb117b2a4b4adbdff",
+  "source_root": "/workspace/golfhub-20261203",
+  "source_head": "76fc9fa666e50c76e2f1c14b3318de6f896b2090",
+  "status_before": "",
+  "freeze": "Harness frozen before first execution; four cases, each writer main exits before independent reader main starts with same isolated local cache",
+  "case_count": 4,
+  "process_count": 8,
+  "controls": "Unknown/missing B age; known B age; truthy malformed B age; cancellation. Fresh A durability recorded separately from primary B safety."
+}

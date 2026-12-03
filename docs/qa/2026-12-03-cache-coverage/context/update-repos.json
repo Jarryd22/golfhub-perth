@@ -1,0 +1,416 @@
+{
+  "schema_version": 1,
+  "status": "complete",
+  "recorded_at_utc": "2026-12-03T00:38:11.368Z",
+  "scope": "Read-only GitHub connector update-repository metadata comparison. Immutable README evidence reused only after fresh default-head/tree/blob identity verification.",
+  "repositories": {
+    "windows": {
+      "metadata": {
+        "full_name": "Jarryd22/golfhub-perth-updates",
+        "html_url": "https://github.com/Jarryd22/golfhub-perth-updates",
+        "default_branch": "main",
+        "pushed_at": "2026-09-25T19:20:44Z",
+        "updated_at": "2026-09-25T12:58:51Z",
+        "archived": false,
+        "disabled": false,
+        "open_issues_count": 0,
+        "size": 1
+      },
+      "main": {
+        "sha": "b53909b8edac42055071e01914aff7d1921a8305",
+        "author_at": "2026-09-25T12:58:46Z",
+        "committed_at": "2026-09-25T12:58:46Z",
+        "tree_sha": "9e084091d618a89408978818437e364beeeb0ed9"
+      },
+      "tree": {
+        "sha": "9e084091d618a89408978818437e364beeeb0ed9",
+        "truncated": false,
+        "entries": [
+          {
+            "path": "README.md",
+            "mode": "100644",
+            "type": "blob",
+            "sha": "d487aed9fd40fd2089e010bb5a1640367c3e60c9",
+            "size": 1264
+          }
+        ]
+      },
+      "designated_latest_release": {
+        "id": 396867076,
+        "tag_name": "v5.1.17",
+        "name": "GolfHub Perth 5.1.17",
+        "target_commitish": "main",
+        "draft": false,
+        "prerelease": false,
+        "created_at": "2026-09-25T12:58:46Z",
+        "published_at": "2026-09-25T19:20:44Z",
+        "html_url": "https://github.com/Jarryd22/golfhub-perth-updates/releases/tag/v5.1.17"
+      },
+      "releases": [
+        {
+          "id": 396867076,
+          "tag_name": "v5.1.17",
+          "name": "GolfHub Perth 5.1.17",
+          "target_commitish": "main",
+          "draft": false,
+          "prerelease": false,
+          "created_at": "2026-09-25T12:58:46Z",
+          "published_at": "2026-09-25T19:20:44Z",
+          "html_url": "https://github.com/Jarryd22/golfhub-perth-updates/releases/tag/v5.1.17"
+        },
+        {
+          "id": 396855169,
+          "tag_name": "v5.1.16",
+          "name": "GolfHub Perth 5.1.16",
+          "target_commitish": "main",
+          "draft": false,
+          "prerelease": false,
+          "created_at": "2026-09-25T12:58:46Z",
+          "published_at": "2026-09-25T19:03:51Z",
+          "html_url": "https://github.com/Jarryd22/golfhub-perth-updates/releases/tag/v5.1.16"
+        },
+        {
+          "id": 396837930,
+          "tag_name": "v5.1.15",
+          "name": "GolfHub Perth 5.1.15",
+          "target_commitish": "main",
+          "draft": false,
+          "prerelease": false,
+          "created_at": "2026-09-25T12:58:46Z",
+          "published_at": "2026-09-25T18:31:59Z",
+          "html_url": "https://github.com/Jarryd22/golfhub-perth-updates/releases/tag/v5.1.15"
+        },
+        {
+          "id": 396758052,
+          "tag_name": "v5.1.13",
+          "name": "GolfHub Perth 5.1.13",
+          "target_commitish": "main",
+          "draft": false,
+          "prerelease": false,
+          "created_at": "2026-09-25T12:58:46Z",
+          "published_at": "2026-09-25T16:24:24Z",
+          "html_url": "https://github.com/Jarryd22/golfhub-perth-updates/releases/tag/v5.1.13"
+        },
+        {
+          "id": 396551413,
+          "tag_name": "v5.1.11",
+          "name": "GolfHub Perth 5.1.11",
+          "target_commitish": "main",
+          "draft": false,
+          "prerelease": false,
+          "created_at": "2026-09-25T12:58:46Z",
+          "published_at": "2026-09-25T12:59:44Z",
+          "html_url": "https://github.com/Jarryd22/golfhub-perth-updates/releases/tag/v5.1.11"
+        }
+      ],
+      "newest_published_stable_release": {
+        "id": 396867076,
+        "tag_name": "v5.1.17",
+        "name": "GolfHub Perth 5.1.17",
+        "target_commitish": "main",
+        "draft": false,
+        "prerelease": false,
+        "created_at": "2026-09-25T12:58:46Z",
+        "published_at": "2026-09-25T19:20:44Z",
+        "html_url": "https://github.com/Jarryd22/golfhub-perth-updates/releases/tag/v5.1.17"
+      },
+      "pagination": {
+        "per_page": 100,
+        "returned": 5,
+        "complete_below_limit": true
+      },
+      "readme": {
+        "url": "https://api.github.com/repos/Jarryd22/golfhub-perth-updates/contents/README.md?ref=b53909b8edac42055071e01914aff7d1921a8305",
+        "bytes": 1264,
+        "sha256": "a57146bd8570761dc32abbf7ab64405d21820f3886ef7a424b14c429c8500f0a",
+        "git_blob_sha": "d487aed9fd40fd2089e010bb5a1640367c3e60c9",
+        "git_blob_matches_tree": true,
+        "evidence_reused_from": "/workspace/scratch/golfhub-20261202-context/update-repos.json",
+        "reuse_reason": "Fresh default main/tree/blob identities unchanged; prior immutable byte hash reused, no README body request today."
+      }
+    },
+    "android": {
+      "metadata": {
+        "full_name": "Jarryd22/golfhub-perth-android-updates",
+        "html_url": "https://github.com/Jarryd22/golfhub-perth-android-updates",
+        "default_branch": "main",
+        "pushed_at": "2026-10-02T08:28:10Z",
+        "updated_at": "2026-09-27T16:11:07Z",
+        "archived": false,
+        "disabled": false,
+        "open_issues_count": 0,
+        "size": 1
+      },
+      "main": {
+        "sha": "cfec2bbd6205edae0f733f6931e0e535db284e48",
+        "author_at": "2026-09-27T16:11:03Z",
+        "committed_at": "2026-09-27T16:11:03Z",
+        "tree_sha": "11f31ff1ca84463d0300f8043781bcbe91125e52"
+      },
+      "tree": {
+        "sha": "11f31ff1ca84463d0300f8043781bcbe91125e52",
+        "truncated": false,
+        "entries": [
+          {
+            "path": "README.md",
+            "mode": "100644",
+            "type": "blob",
+            "sha": "26d6766727141b152bc20190544311fe6c678151",
+            "size": 1320
+          }
+        ]
+      },
+      "designated_latest_release": {
+        "id": 401647726,
+        "tag_name": "android-v0.1.19",
+        "name": "GolfHub Perth Android 0.1.19",
+        "target_commitish": "main",
+        "draft": false,
+        "prerelease": false,
+        "created_at": "2026-09-27T16:11:03Z",
+        "published_at": "2026-10-02T08:28:11Z",
+        "html_url": "https://github.com/Jarryd22/golfhub-perth-android-updates/releases/tag/android-v0.1.19"
+      },
+      "releases": [
+        {
+          "id": 397715996,
+          "tag_name": "android-v0.1.8",
+          "name": "GolfHub Perth for Android 0.1.8",
+          "target_commitish": "main",
+          "draft": false,
+          "prerelease": false,
+          "created_at": "2026-09-27T16:11:03Z",
+          "published_at": "2026-09-27T16:11:37Z",
+          "html_url": "https://github.com/Jarryd22/golfhub-perth-android-updates/releases/tag/android-v0.1.8"
+        },
+        {
+          "id": 401647726,
+          "tag_name": "android-v0.1.19",
+          "name": "GolfHub Perth Android 0.1.19",
+          "target_commitish": "main",
+          "draft": false,
+          "prerelease": false,
+          "created_at": "2026-09-27T16:11:03Z",
+          "published_at": "2026-10-02T08:28:11Z",
+          "html_url": "https://github.com/Jarryd22/golfhub-perth-android-updates/releases/tag/android-v0.1.19"
+        },
+        {
+          "id": 400601980,
+          "tag_name": "android-v0.1.18",
+          "name": "GolfHub Perth Android 0.1.18",
+          "target_commitish": "main",
+          "draft": false,
+          "prerelease": false,
+          "created_at": "2026-09-27T16:11:03Z",
+          "published_at": "2026-10-01T02:36:15Z",
+          "html_url": "https://github.com/Jarryd22/golfhub-perth-android-updates/releases/tag/android-v0.1.18"
+        },
+        {
+          "id": 398516681,
+          "tag_name": "android-v0.1.17",
+          "name": "GolfHub Perth Android 0.1.17",
+          "target_commitish": "main",
+          "draft": false,
+          "prerelease": false,
+          "created_at": "2026-09-27T16:11:03Z",
+          "published_at": "2026-09-28T18:33:48Z",
+          "html_url": "https://github.com/Jarryd22/golfhub-perth-android-updates/releases/tag/android-v0.1.17"
+        },
+        {
+          "id": 397832899,
+          "tag_name": "android-v0.1.16",
+          "name": "GolfHub Perth Android 0.1.16",
+          "target_commitish": "main",
+          "draft": false,
+          "prerelease": false,
+          "created_at": "2026-09-27T16:11:03Z",
+          "published_at": "2026-09-27T22:15:32Z",
+          "html_url": "https://github.com/Jarryd22/golfhub-perth-android-updates/releases/tag/android-v0.1.16"
+        },
+        {
+          "id": 397800114,
+          "tag_name": "android-v0.1.13",
+          "name": "GolfHub Perth for Android 0.1.13",
+          "target_commitish": "main",
+          "draft": false,
+          "prerelease": false,
+          "created_at": "2026-09-27T16:11:03Z",
+          "published_at": "2026-09-27T20:31:07Z",
+          "html_url": "https://github.com/Jarryd22/golfhub-perth-android-updates/releases/tag/android-v0.1.13"
+        }
+      ],
+      "newest_published_stable_release": {
+        "id": 401647726,
+        "tag_name": "android-v0.1.19",
+        "name": "GolfHub Perth Android 0.1.19",
+        "target_commitish": "main",
+        "draft": false,
+        "prerelease": false,
+        "created_at": "2026-09-27T16:11:03Z",
+        "published_at": "2026-10-02T08:28:11Z",
+        "html_url": "https://github.com/Jarryd22/golfhub-perth-android-updates/releases/tag/android-v0.1.19"
+      },
+      "pagination": {
+        "per_page": 100,
+        "returned": 6,
+        "complete_below_limit": true
+      },
+      "readme": {
+        "url": "https://api.github.com/repos/Jarryd22/golfhub-perth-android-updates/contents/README.md?ref=cfec2bbd6205edae0f733f6931e0e535db284e48",
+        "bytes": 1320,
+        "sha256": "990e62521d60e708384bae47408cbdb6e95aa4abbc0e7d47c9817fe6ad90088d",
+        "git_blob_sha": "26d6766727141b152bc20190544311fe6c678151",
+        "git_blob_matches_tree": true,
+        "evidence_reused_from": "/workspace/scratch/golfhub-20261202-context/update-repos.json",
+        "reuse_reason": "Fresh default main/tree/blob identities unchanged; prior immutable byte hash reused, no README body request today."
+      }
+    }
+  },
+  "observations": [
+    {
+      "key": "windows.metadata",
+      "url": "https://api.github.com/repos/Jarryd22/golfhub-perth-updates",
+      "started_at_utc": "2026-12-03T00:37:26.607Z",
+      "finished_at_utc": "2026-12-03T00:37:27.122Z",
+      "status": "success"
+    },
+    {
+      "key": "windows.branch",
+      "url": "https://api.github.com/repos/Jarryd22/golfhub-perth-updates/branches/main",
+      "started_at_utc": "2026-12-03T00:37:26.607Z",
+      "finished_at_utc": "2026-12-03T00:37:27.030Z",
+      "status": "success"
+    },
+    {
+      "key": "windows.latest",
+      "url": "https://api.github.com/repos/Jarryd22/golfhub-perth-updates/releases/latest",
+      "started_at_utc": "2026-12-03T00:37:26.607Z",
+      "finished_at_utc": "2026-12-03T00:37:27.037Z",
+      "status": "success"
+    },
+    {
+      "key": "windows.releases",
+      "url": "https://api.github.com/repos/Jarryd22/golfhub-perth-updates/releases?per_page=100",
+      "started_at_utc": "2026-12-03T00:37:26.607Z",
+      "finished_at_utc": "2026-12-03T00:37:27.174Z",
+      "status": "success"
+    },
+    {
+      "key": "android.metadata",
+      "url": "https://api.github.com/repos/Jarryd22/golfhub-perth-android-updates",
+      "started_at_utc": "2026-12-03T00:37:26.607Z",
+      "finished_at_utc": "2026-12-03T00:37:27.122Z",
+      "status": "success"
+    },
+    {
+      "key": "android.branch",
+      "url": "https://api.github.com/repos/Jarryd22/golfhub-perth-android-updates/branches/main",
+      "started_at_utc": "2026-12-03T00:37:26.607Z",
+      "finished_at_utc": "2026-12-03T00:37:27.129Z",
+      "status": "success"
+    },
+    {
+      "key": "android.latest",
+      "url": "https://api.github.com/repos/Jarryd22/golfhub-perth-android-updates/releases/latest",
+      "started_at_utc": "2026-12-03T00:37:26.607Z",
+      "finished_at_utc": "2026-12-03T00:37:27.044Z",
+      "status": "success"
+    },
+    {
+      "key": "android.releases",
+      "url": "https://api.github.com/repos/Jarryd22/golfhub-perth-android-updates/releases?per_page=100",
+      "started_at_utc": "2026-12-03T00:37:26.607Z",
+      "finished_at_utc": "2026-12-03T00:37:27.134Z",
+      "status": "success"
+    },
+    {
+      "key": "windows.tree",
+      "url": "https://api.github.com/repos/Jarryd22/golfhub-perth-updates/git/trees/9e084091d618a89408978818437e364beeeb0ed9?recursive=1",
+      "started_at_utc": "2026-12-03T00:37:35.106Z",
+      "finished_at_utc": "2026-12-03T00:37:35.608Z",
+      "status": "success"
+    },
+    {
+      "key": "android.tree",
+      "url": "https://api.github.com/repos/Jarryd22/golfhub-perth-android-updates/git/trees/11f31ff1ca84463d0300f8043781bcbe91125e52?recursive=1",
+      "started_at_utc": "2026-12-03T00:37:35.107Z",
+      "finished_at_utc": "2026-12-03T00:37:35.539Z",
+      "status": "success"
+    }
+  ],
+  "execution_notes": {
+    "github_connector_reads": 10,
+    "new_access_denials": 0,
+    "failed_reads": 0,
+    "runtime_tests": 0,
+    "source_or_repository_doc_edits": 0,
+    "remote_writes": 0,
+    "asset_downloads": 0,
+    "readme_body_fetches": 0,
+    "remaining_blockers": []
+  },
+  "limitations": [
+    "No release asset/manifest content, provider/cache-health watch, production-history or restricted-route request.",
+    "No runtime ZIP import/execution, installed-device/updater verification, booking, notification, remote write or publication.",
+    "Selected release metadata and list order only; asset integrity and canonical app-source integration are not established."
+  ],
+  "previous_context": {
+    "path": "/workspace/scratch/golfhub-20261202-context/update-repos.json",
+    "sha256": "46930f8cd63452caf89aaa5fd3b37be9a9d87dbb11a9807eab7016e22ddd0d0e",
+    "recorded_at_utc": "2026-12-02T00:14:00.739Z"
+  },
+  "comparison_to_dec02": {
+    "windows": {
+      "main_head_unchanged": true,
+      "tree_unchanged": true,
+      "readme_blob_unchanged": true,
+      "readme_sha256_reused": "a57146bd8570761dc32abbf7ab64405d21820f3886ef7a424b14c429c8500f0a",
+      "repository_metadata_changed_fields": [],
+      "designated_latest_metadata_unchanged": true,
+      "release_order_unchanged": true,
+      "release_metadata_changed_ids": [],
+      "added_release_ids": [],
+      "removed_release_ids": [],
+      "release_counts_before_after": [
+        5,
+        5
+      ]
+    },
+    "android": {
+      "main_head_unchanged": true,
+      "tree_unchanged": true,
+      "readme_blob_unchanged": true,
+      "readme_sha256_reused": "990e62521d60e708384bae47408cbdb6e95aa4abbc0e7d47c9817fe6ad90088d",
+      "repository_metadata_changed_fields": [],
+      "designated_latest_metadata_unchanged": true,
+      "release_order_unchanged": true,
+      "release_metadata_changed_ids": [],
+      "added_release_ids": [],
+      "removed_release_ids": [],
+      "release_counts_before_after": [
+        6,
+        6
+      ]
+    }
+  },
+  "change_counts": {
+    "main_heads": 0,
+    "trees": 0,
+    "readme_blobs": 0,
+    "repository_metadata_fields": 0,
+    "designated_latest_releases": 0,
+    "release_list_orders": 0,
+    "release_records": 0
+  },
+  "android_order_observation": {
+    "first_listed": "android-v0.1.8",
+    "first_listed_published_at": "2026-09-27T16:11:37Z",
+    "designated_latest": "android-v0.1.19",
+    "designated_latest_published_at": "2026-10-02T08:28:11Z",
+    "newest_stable_by_publication": "android-v0.1.19",
+    "finding": "Unchanged: older 0.1.8 is first listed; designated latest and newest stable publication remain 0.1.19."
+  },
+  "observation_start_utc": "2026-12-03T00:37:26.607Z",
+  "observation_end_utc": "2026-12-03T00:37:35.608Z",
+  "observation_end_perth": "2026-12-03T08:37:35.608000+08:00"
+}

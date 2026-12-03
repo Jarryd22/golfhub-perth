@@ -1,0 +1,14 @@
+[
+  {
+    "module": "test_multiday_cache_states.py",
+    "exit_code": 0
+  },
+  {
+    "module": "test_provider_error_states.py",
+    "exit_code": 1
+  },
+  {
+    "module": "test_startup_cache.py",
+    "exit_code": 1
+  }
+]

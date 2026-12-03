@@ -1601,12 +1601,18 @@ class GolfHub(QMainWindow):
             self.status.setText("Multi-day cache temporarily unavailable")
             self.header_status.setText("SHARED CACHE UNAVAILABLE")
 
+    def _missing_cached_courses(self, results):
+        selected = {site.name for site in self.context.get("sites", [])
+                    if (getattr(site, "provider", "") or "").lower() != "direct"}
+        return tuple(sorted(selected - {result.get("site_name") for result in results}))
+
     def render_snapshot(self, payload, source):
         observations = {id(result): observed for result, observed in
                         zip(payload.get("results", []), snapshot_results(payload))}
         results = self.add_direct_results(payload.get("results", []), self.context.get("date"))
         age = cache_age_label(payload.get("generated_at"))
-        self.render_results(results, f"{source} - updated {age}", observations=observations)
+        self.render_results(results, f"{source} - updated {age}", observations=observations,
+                            missing_courses=self._missing_cached_courses(payload.get("results", [])))
         label = "SHARED CACHE" if source == "Shared cache" else "SAVED CACHE"
         self.header_status.setText(f"{label} / {age.upper()}")
 
@@ -1626,7 +1632,8 @@ class GolfHub(QMainWindow):
                 results = self.add_direct_results([], date_str)
                 source = "Cache unavailable for this date"
             days.append({"date": date_str, "results": results, "source": source,
-                         "available": bool(payload), "observations": observations})
+                         "available": bool(payload), "observations": observations,
+                         "missing_courses": self._missing_cached_courses(payload.get("results", [])) if payload else ()})
         available = sum(bool(day["available"]) for day in days)
         self.render_multi_results(days, f"{available} of {len(days)} dates loaded")
         self.header_status.setText(f"SHARED CACHE / {available} OF {len(days)} DAYS")
@@ -1969,7 +1976,8 @@ class GolfHub(QMainWindow):
             filtered = [row for row in filtered if int(row.get("minutes", 0) or 0) <= high]
         return filtered
 
-    def _populate_day_section(self, layout, visible_results, date_str=None, *, available=True, context=None, observations=None):
+    def _populate_day_section(self, layout, visible_results, date_str=None, *, available=True, context=None, observations=None, missing_courses=()):
+        missing_course_count = len(missing_courses)
         if not available:
             note = QLabel(
                 "Availability could not be checked for this date. Try Find Tee Times again, "
@@ -1980,6 +1988,15 @@ class GolfHub(QMainWindow):
             layout.addWidget(note)
             layout.addStretch()
             return
+        if missing_course_count:
+            note = QLabel(
+                f"Cached availability is missing for {missing_course_count} selected "
+                f"{'course' if missing_course_count == 1 else 'courses'}: {', '.join(missing_courses)}. "
+                "Try Find Tee Times again, or select this date alone and use Refresh Live."
+            )
+            note.setObjectName("EmptyNote")
+            note.setWordWrap(True)
+            layout.addWidget(note)
         context = dict(self.context if context is None else context)
         booking_handler = partial(self.open_tee_time, context=context)
         ordered = sorted(
@@ -2001,7 +2018,7 @@ class GolfHub(QMainWindow):
                 layout.addWidget(ResultCard(result, rows, booking_handler, date_str=date_str,
                                             observation=(observations or {}).get(id(result))))
                 rendered += 1
-        if not rendered:
+        if not rendered and not missing_course_count:
             note = QLabel("No live tee times matched these filters on this day.")
             note.setObjectName("EmptyNote")
             note.setWordWrap(True)
@@ -2048,6 +2065,7 @@ class GolfHub(QMainWindow):
             calendar_options = sum(result.get("calendar_availability") == "available" for result in visible)
             error_count = sum(bool(result.get("error")) for result in visible
                               if not result.get("direct_booking"))
+            missing_course_count = len(day.get("missing_courses", ())) if day.get("available", True) else 0
             if not day.get("available", True):
                 detail = "Availability not checked"
             elif matches:
@@ -2056,13 +2074,18 @@ class GolfHub(QMainWindow):
                 detail = f"Bookings shown on {calendar_options} official calendar{'s' if calendar_options != 1 else ''}"
             elif error_count:
                 detail = f"Availability incomplete - {error_count} {'course' if error_count == 1 else 'courses'} unavailable"
+            elif missing_course_count:
+                detail = "Availability incomplete"
             else:
                 detail = "No matching live times"
+            if missing_course_count:
+                detail += f" - {missing_course_count} {'course' if missing_course_count == 1 else 'courses'} missing from cache"
             prepared.append(
                 {
                     **day,
                     "visible": visible,
                     "matches": matches,
+                    "missing_course_count": missing_course_count,
                     "error_count": error_count if day.get("available", True) else 0,
                     "detail": detail,
                     "has_options": bool(matches or calendar_options),
@@ -2077,6 +2100,7 @@ class GolfHub(QMainWindow):
         else:
             coverage = f"{len(prepared)} {'day' if len(prepared) == 1 else 'days'}"
         error_days = sum(bool(day["error_count"]) for day in prepared)
+        missing_course_days = sum(bool(day["missing_course_count"]) for day in prepared)
         days_with_options = sum(day["has_options"] for day in prepared)
         direct_by_name = {}
         for day in prepared:
@@ -2104,7 +2128,7 @@ class GolfHub(QMainWindow):
             )
         elif available_calendar_dates:
             headline = f"Wembley bookings available across {available_calendar_dates} date{'s' if available_calendar_dates != 1 else ''}"
-        elif error_days:
+        elif error_days or missing_course_days:
             headline = f"Availability incomplete across {coverage}"
         else:
             headline = f"0 matching times across {coverage}"
@@ -2124,6 +2148,14 @@ class GolfHub(QMainWindow):
             warning.setObjectName("Warning")
             warning.setWordWrap(True)
             line.addWidget(warning, 2, 0, 1, 3)
+        if missing_course_days:
+            note = QLabel(
+                f"Cached availability is missing for some selected courses on {missing_course_days} "
+                f"{'day' if missing_course_days == 1 else 'days'}. Open the date sections for details."
+            )
+            note.setObjectName("EmptyNote")
+            note.setWordWrap(True)
+            line.addWidget(note, 3, 0, 1, 3)
         line.setColumnStretch(2, 1)
         self.results_layout.addWidget(summary)
 
@@ -2134,9 +2166,9 @@ class GolfHub(QMainWindow):
                 day["date"],
                 day["detail"],
                 day.get("source", "Cache"),
-                lambda layout, results=day["visible"], date_str=day["date"], available=day.get("available", True), context=dict(self.context), observations=day.get("observations"):
+                lambda layout, results=day["visible"], date_str=day["date"], available=day.get("available", True), context=dict(self.context), observations=day.get("observations"), missing_courses=day.get("missing_courses", ()):
                     self._populate_day_section(layout, results, date_str, available=available,
-                                               context=context, observations=observations),
+                                               context=context, observations=observations, missing_courses=missing_courses),
             )
             self.day_sections.append(section)
             self.results_layout.addWidget(section)
@@ -2157,14 +2189,15 @@ class GolfHub(QMainWindow):
                 f"Wembley has bookings available on {available_calendar_dates} selected "
                 f"date{'s' if available_calendar_dates != 1 else ''}"
             )
-        elif error_days:
+        elif error_days or missing_course_days:
             self.status.setText(f"Availability incomplete across {coverage}")
         else:
             self.status.setText(f"0 matching tee times across {coverage}")
         self._scroll_timer.start(0)
 
-    def render_results(self, results, source, *, observations=None):
+    def render_results(self, results, source, *, observations=None, missing_courses=()):
         self.clear_results()
+        missing_course_count = len(missing_courses)
         booking_handler = partial(self.open_tee_time, context=dict(self.context))
         selected = {site.name for site in self.context.get("sites", [])}
         visible_results = [r for r in results if r.get("site_name") in selected]
@@ -2178,6 +2211,10 @@ class GolfHub(QMainWindow):
         direct_count = sum(1 for r in visible_results if r.get("direct_booking"))
         error_count = sum(bool(r.get("error")) for r in visible_results if not r.get("direct_booking"))
         error_message = f"Availability could not be checked for {error_count} {'course' if error_count == 1 else 'courses'}"
+        missing_message = (
+            f"Cached availability is missing for {missing_course_count} selected "
+            f"{'course' if missing_course_count == 1 else 'courses'}"
+        )
         no_match_count = sum(1 for r in visible_results if not r.get("direct_booking") and not r.get("error") and not r.get("calendar_availability") and not self.filtered_rows(r.get("decorated_rows", [])))
         summary = QFrame()
         summary.setObjectName("Summary")
@@ -2192,7 +2229,7 @@ class GolfHub(QMainWindow):
             headline = f"{matches} matching {'time' if matches == 1 else 'times'}"
         elif available_calendar_count:
             headline = "Wembley bookings available"
-        elif error_count:
+        elif error_count or missing_course_count:
             headline = "Availability incomplete"
         else:
             headline = "0 matching times"
@@ -2211,6 +2248,11 @@ class GolfHub(QMainWindow):
             warning.setObjectName("Warning")
             warning.setWordWrap(True)
             line.addWidget(warning, 2, 0, 1, 4)
+        if missing_course_count:
+            note = QLabel(f"{missing_message}: {', '.join(missing_courses)}. Try Find Tee Times again or use Refresh Live.")
+            note.setObjectName("EmptyNote")
+            note.setWordWrap(True)
+            line.addWidget(note, 3, 0, 1, 4)
         line.setColumnStretch(3, 1)
         self.results_layout.addWidget(summary)
 
@@ -2237,7 +2279,7 @@ class GolfHub(QMainWindow):
                                observation=(observations or {}).get(id(result))))
                 rendered_live += 1
 
-        if matches == 0 and rendered_live == 0:
+        if matches == 0 and rendered_live == 0 and not missing_course_count:
             message = "No live tee times matched these filters. Try Any time or Any players, or use Refresh Live."
             if direct_results:
                 message += " Official course links remain available below."
@@ -2261,7 +2303,7 @@ class GolfHub(QMainWindow):
             ]
             direct_layout.addWidget(ResponsiveCardGrid(direct_cards, min_cell_width=280, max_columns=3))
             self.results_layout.addWidget(direct_wrap)
-        if not ordered:
+        if not ordered and not missing_course_count:
             self.render_empty("No results were returned for the selected courses.", clear=False)
         self.results_layout.addStretch()
         self.last_results = visible_results
@@ -2276,6 +2318,8 @@ class GolfHub(QMainWindow):
             )
         elif error_count:
             self.status.setText(error_message)
+        elif missing_course_count:
+            self.status.setText(missing_message)
         else:
             self.status.setText(f"0 matching tee times across {matched_course_count} courses")
         self._scroll_timer.start(0)
