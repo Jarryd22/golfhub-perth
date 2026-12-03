@@ -1,0 +1,81 @@
+{
+  "observed_at_utc": "2026-12-03T00:55:44.111229+00:00",
+  "scope": "Read-only AST comparison; no tests or runtime imports",
+  "base": "76fc9fa666e50c76e2f1c14b3318de6f896b2090",
+  "files": {
+    "app/qt_golfhub_app.py": {
+      "sha256": "8d5b49cc8bf654b8648183dc09e5cf3f4cdf3c820beeac239de6e591ee2a3222",
+      "base_sha256": "da766e05e7b636f8746efb50566a5f936b20bf9267df3ac8466aa11537c8312f",
+      "added_top_definitions": [],
+      "changed_existing_top_definitions": [
+        "GolfHub"
+      ],
+      "unchanged_existing_top_definition_count": 19,
+      "added_methods": [
+        "_missing_cached_courses"
+      ],
+      "changed_methods": [
+        "render_snapshot",
+        "render_snapshot_batch",
+        "_populate_day_section",
+        "render_multi_results",
+        "render_results"
+      ],
+      "unchanged_method_count": 46
+    },
+    "tests/test_multiday_cache_states.py": {
+      "sha256": "8e85aabb86f010d1404ccf85fca578aaa22261c8ece4ac249d995ba44bbb6ed6",
+      "base_sha256": "85be195451c0463b71a3805d11c22741e37c6ec64b820d0137cedfe184f668c7",
+      "added_top_definitions": [
+        "CacheCourseCoverageTests"
+      ],
+      "changed_existing_top_definitions": [],
+      "unchanged_existing_top_definition_count": 2,
+      "new_test_methods": [
+        "test_single_absent_course_is_incomplete_without_zero_or_filter_relaxation_advice",
+        "test_single_explicit_empty_and_filter_excluded_observations_keep_no_match_behavior",
+        "test_single_positive_partial_cache_keeps_counts_age_raw_rows_and_dated_book_context",
+        "test_single_calendar_availability_keeps_headline_with_separate_missing_coverage_note",
+        "test_single_provider_error_and_absent_course_keep_distinct_warnings",
+        "test_direct_only_and_complete_mixed_cache_do_not_gain_missing_integrated_coverage",
+        "test_batch_missing_course_missing_date_and_observed_empty_are_distinct",
+        "test_batch_positive_partial_day_keeps_totals_and_qualifies_day_detail",
+        "test_batch_provider_errors_keep_existing_warning_and_add_independent_coverage",
+        "test_lazy_partial_day_keeps_coverage_and_original_submitted_booking_context",
+        "test_coverage_uses_submitted_sites_despite_pending_controls_and_ignores_unselected_rows",
+        "test_direct_render_callers_keep_existing_no_coverage_metadata_contract",
+        "test_coverage_and_provider_notes_wrap_at_compact_width"
+      ]
+    },
+    "tests/test_provider_error_states.py": {
+      "sha256": "ff2b6504cce5cdb2a9ac6f45df9cdf73429dde17e91ee5d892a8f665ff973ead",
+      "base_sha256": "31bc15c3eed75ed3aec731652a7bea6383605d7aa1b71c4df9005d2f5a5cf03e",
+      "added_top_definitions": [],
+      "changed_existing_top_definitions": [
+        "ProviderErrorStateTests"
+      ],
+      "unchanged_existing_top_definition_count": 1,
+      "added_methods": [],
+      "changed_methods": [
+        "test_provider_error_and_missing_snapshot_remain_distinct",
+        "test_saved_fallback_preserves_error_state_and_successful_empty_state"
+      ],
+      "unchanged_method_count": 25
+    },
+    "tests/test_startup_cache.py": {
+      "sha256": "7fa40c462b2cceab8cd1a5f7025a4e5d6f016dedebeccf53b7781a4f5b06d4d9",
+      "base_sha256": "8fdaea5aa4ee0225a10f820af2bc75ae44aa4c9300240e4dab6e49daf5c408ad",
+      "added_top_definitions": [],
+      "changed_existing_top_definitions": [
+        "CachedStartupTests"
+      ],
+      "unchanged_existing_top_definition_count": 3,
+      "added_methods": [],
+      "changed_methods": [
+        "test_valid_saved_states_render_before_scheduled_refresh"
+      ],
+      "unchanged_method_count": 19
+    }
+  },
+  "final_frozen_regression_class_matches": true
+}

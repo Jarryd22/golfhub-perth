@@ -1,0 +1,159 @@
+{
+  "schema_version": 1,
+  "status": "complete",
+  "recorded_at_utc": "2026-12-03T00:39:35.810118+00:00",
+  "scope": "Fresh read-only remote main/branches/open drafts/open non-PR repair-issue/update-repository/release metadata, unchanged-source evidence reuse, narrow unknown-age durability source review and known-path preservation. No healthwatch, provider, runtime, tests, CI or remote mutation.",
+  "source_observation_start_utc": "2026-12-03T00:37:15.023Z",
+  "source_observation_end_utc": "2026-12-03T00:37:15.548Z",
+  "main": "25de15b65af6f9dcad4a4d13788fb87ab976df31",
+  "branch_count": 43,
+  "non_data_source_ref_count": 41,
+  "open_PR_count": 36,
+  "open_drafts": 36,
+  "draft_numbers": [
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21,
+    22,
+    23,
+    24,
+    25,
+    26,
+    27,
+    28,
+    29,
+    30,
+    31,
+    32,
+    33,
+    34,
+    35,
+    36,
+    37,
+    38
+  ],
+  "open_non_PR_issues": 0,
+  "PR38": {
+    "number": 38,
+    "state": "open",
+    "draft": true,
+    "merged": false,
+    "head": "76fc9fa666e50c76e2f1c14b3318de6f896b2090",
+    "base": "b800958434d72f4c0107b4750fdda0eda5382ce8"
+  },
+  "comparison_to_Dec2_prepublication_inventory": {
+    "new_branches": [
+      {
+        "name": "fix/desktop-future-observation-20261202",
+        "sha": "76fc9fa666e50c76e2f1c14b3318de6f896b2090"
+      }
+    ],
+    "removed_branches": [],
+    "changed_branch_heads": [
+      {
+        "name": "cache",
+        "before": "75039a66a4314ba00b76d6f48385bb6c29eca259",
+        "after": "0ceb35ad54e1918d9a1c145aaa8a7a2ffd040c4d"
+      },
+      {
+        "name": "news",
+        "before": "43a631ea919781c70a9689a93d6bcb49d07347ed",
+        "after": "863b0e5ead443453da8a87c7809ab13234943dfd"
+      }
+    ],
+    "changed_existing_source_heads": [],
+    "new_PRs": [
+      38
+    ],
+    "changed_existing_PR_head_base_draft_state_title": []
+  },
+  "comparison_to_Dec2_final_publication": "Only expected PR38/76fc9fa6 is new versus Dec2 initial inventory. Current head/base/open/draft/unmerged matches completed Dec2 publication; no later source repair. Cache/news head movement is metadata only, not health evidence.",
+  "unknown_age_durability_coverage": {
+    "evidence": "unknown-age-coverage.json",
+    "sha256": "905869521f1df4ecce0a5d0a9511c29556b22e5cae9283a330a9728e7d98f974",
+    "finding": "No competing unknown-age subset durability/restart repair. PR38 still refuses a merged live save with wholly unknown/falsy carried time; its existing test asserts preserved old bytes, while report/checklist/backlog keep this durability edge open. Truthy invalid time has separate unknown-label preservation coverage.",
+    "scope": "Eight current source/test functions inspected;40unchanged previous source heads reuse earlier coverage. No redundant exhaustive blob scan or new reproduction/test claim."
+  },
+  "update_repositories": {
+    "evidence": "update-repos.json",
+    "sha256": "efadb1735e9bb21969fe3eb02fda338621e6f6bdc3c067d3c5222945c254c2e1",
+    "observed_start_utc": "2026-12-03T00:37:26.607Z",
+    "observed_end_utc": "2026-12-03T00:37:35.608Z",
+    "change_counts": {
+      "main_heads": 0,
+      "trees": 0,
+      "readme_blobs": 0,
+      "repository_metadata_fields": 0,
+      "designated_latest_releases": 0,
+      "release_list_orders": 0,
+      "release_records": 0
+    },
+    "result": "Zero changes fromDec2 in both default heads/README-only trees/README identities/repository metadata/designated latest/all11release records/order. Windows5.1.17; Android0.1.19. OlderAndroid0.1.8 remains first-listed only.",
+    "scope": "10 successful approved connector metadata reads by delegated auditor; immutable README content reused. No release assets/updater/installed-client validation."
+  },
+  "preservation": {
+    "evidence": "local-preservation.json",
+    "sha256": "28d43ad6fb490ba3f679a9689f1e3e2f521111a378a55f1f5595fa251bf5db03",
+    "original_HEAD_status_14files_match": true,
+    "six_prior_worktrees_clean_exact": true,
+    "all5workflow_bytes_unchanged": true,
+    "runtime_archive_unchanged": true
+  },
+  "instructions": {
+    "searched_paths": [
+      "/workspace/golfhub-20261202",
+      "/workspace/.agents",
+      "/workspace/.codex"
+    ],
+    "workspace_AGENTS_exists": false,
+    "matches": [],
+    "rg_exit": 1,
+    "new_PR38_instruction_paths": [],
+    "named_guides": "Parent resolved prerequisite Nov27; not reopened."
+  },
+  "workflow_scope": "All5 workflows unchanged fromPR37/previous reviewed configuration. Normal desktop push/PR and cachePR tests remain separate from production main-only path-filtered pushes, independent schedules/manual dispatch and alert-specific workflow_run. No workflow/CI execution/query.",
+  "prior_evidence_not_rerun": [
+    "Nov27\u201328 preserved subset/freshness failures and archived-helper diagnostics remain prior local evidence.",
+    "PR35 course identity, PR36 observation display, PR37 subset preservation and PR38 narrow desktop future-prior filter are existing repairs.",
+    "Dec2 PR38 actual-main152/186\u2192186/186 and425aggregate passes are previous recorded executions, not new audit runs.",
+    "Historical baseline/fixture/setup/packaging failures remain preserved in their dated reports and publication reviews; current metadata does not erase them."
+  ],
+  "remaining_limits": [
+    "Wholly unknown carried age still prevents the new subset being saved; a real entry-point/restart reproduction and narrow compatible fix, if justified, belong to parent.",
+    "Missing/no-card coverage, idle label aging, non-exact/future incoming ordering, multi-process writers and canonical desktop/mobile/runtime/release reconciliation remain open.",
+    "Unavailable historical Windows integration is a provenance limit; no full canonical completeness claim.",
+    "Historical Windows cache_close remains unresolved; no repeated Linux investigation or weakened tests.",
+    "No installed-device/native UI, live provider/cache/weather/bookability/browser/booking/hold/notification delivery, updater/signature/asset verification."
+  ],
+  "pagination": {
+    "per_page": 100,
+    "branches_returned": 43,
+    "pulls_returned": 36,
+    "issues_including_prs_returned": 36,
+    "each_page_below_limit": true
+  },
+  "restrictions_respected": [
+    "No denied production-history endpoint, restricted release asset/directory, optional encoded branch or denied docs-onlyPR route retried/rerouted.",
+    "No tests/app or archive execution, provider/cache/weather watch, CI/manual dispatch or live booking/delivery.",
+    "No source/worktree/remote mutation, merge/deploy/release/security/credentials/forcepush/spend/outreach."
+  ],
+  "failed_actions": [],
+  "denials": [],
+  "blockers": []
+}

@@ -1,0 +1,281 @@
+{
+  "observed_at_utc": "2026-12-03T00:54:48.078651+00:00",
+  "scope": "Read-only reconciliation of saved records; no tests rerun",
+  "current_app_sha256": "8d5b49cc8bf654b8648183dc09e5cf3f4cdf3c820beeac239de6e591ee2a3222",
+  "current_test_sha256": "8e85aabb86f010d1404ccf85fca578aaa22261c8ece4ac249d995ba44bbb6ed6",
+  "units": {
+    "baseline-final": {
+      "summary_sha256": "8c166186f9befc809e03efa64ad9808ac98a18acbd69f0b0fa15f233aa5512c6",
+      "run": 13,
+      "passed": 3,
+      "failures": 10,
+      "errors": 0,
+      "skipped": 0,
+      "exit_code": 1,
+      "log_hash_matches": true,
+      "source_unchanged": true,
+      "test_unchanged": true,
+      "app_sha256": "da766e05e7b636f8746efb50566a5f936b20bf9267df3ac8466aa11537c8312f",
+      "test_sha256": "7d9fa2d6d709509884c9b94a607c89a77fcabd6671c7bb293b869542dfeb3ac1"
+    },
+    "repaired-final": {
+      "summary_sha256": "06e02e9a6698c7f6ca36d69bbbd22dc9718b4abb9d8a64d235f671130b5c83e8",
+      "run": 13,
+      "passed": 13,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0,
+      "exit_code": 0,
+      "log_hash_matches": true,
+      "source_unchanged": true,
+      "test_unchanged": true,
+      "app_sha256": "8d5b49cc8bf654b8648183dc09e5cf3f4cdf3c820beeac239de6e591ee2a3222",
+      "test_sha256": "8e85aabb86f010d1404ccf85fca578aaa22261c8ece4ac249d995ba44bbb6ed6"
+    }
+  },
+  "entrypoint": {
+    "final-baseline": {
+      "summary_sha256": "83d0060eb654ff58f50627d7798034e5844813dd48475f44bb6485eb2bd19a58",
+      "recorded_counts": {
+        "cases": 11,
+        "assertions": 232,
+        "passed": 211,
+        "failed": 21,
+        "execution_errors": 0
+      },
+      "recomputed_counts": {
+        "cases": 11,
+        "assertions": 232,
+        "passed": 211,
+        "failed": 21
+      },
+      "script_sha256": "e67684b1012c99dd748433ceee0b4e978b20cc0222e711f07c5c1fbe5036b904",
+      "launcher_exits": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "main_exits": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "completed": true,
+      "errors": {
+        "execution_errors": 0,
+        "callback_errors": 0,
+        "blocked_calls": 0
+      },
+      "app_hashes": [
+        "da766e05e7b636f8746efb50566a5f936b20bf9267df3ac8466aa11537c8312f"
+      ],
+      "source_before_after_match": true,
+      "current_source_matches": null,
+      "failed_names": [
+        "Missing selected-course headline explains unknown coverage instead of zero",
+        "Missing selected-course status explains incomplete coverage",
+        "Missing selected-course body identifies unqueried course",
+        "Missing selected-course body avoids checked-no-match guidance",
+        "Mixed positive result still explains missing selected-course coverage",
+        "Repeated Find keeps known count and missing-course warning",
+        "Missing selected-course headline explains unknown coverage instead of zero",
+        "Missing selected-course status explains incomplete coverage",
+        "Missing selected-course body identifies unqueried course",
+        "Missing selected-course body avoids checked-no-match guidance",
+        "Loaded day 2026-12-04 states missing-course coverage",
+        "Loaded day 2026-12-05 states missing-course coverage",
+        "Mixed positive result still explains missing selected-course coverage",
+        "Mixed loaded day 2026-12-04 retains missing-course warning",
+        "Mixed loaded day 2026-12-05 retains missing-course warning",
+        "Compact missing course is explicitly identified",
+        "Compact 2026-12-04 header identifies missing coverage",
+        "Compact 2026-12-05 header identifies missing coverage",
+        "Compact missing course is explicitly identified",
+        "Compact 2026-12-04 header identifies missing coverage",
+        "Compact 2026-12-05 header identifies missing coverage"
+      ]
+    },
+    "repaired-attempt1": {
+      "summary_sha256": "659d1a5d935d8c62d3e3b16b28a8ff9ab2dc1b954f119570c7f7b16b6914f6eb",
+      "recorded_counts": {
+        "cases": 11,
+        "assertions": 232,
+        "passed": 221,
+        "failed": 11,
+        "execution_errors": 0
+      },
+      "recomputed_counts": {
+        "cases": 11,
+        "assertions": 232,
+        "passed": 221,
+        "failed": 11
+      },
+      "script_sha256": "e67684b1012c99dd748433ceee0b4e978b20cc0222e711f07c5c1fbe5036b904",
+      "launcher_exits": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "main_exits": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "completed": true,
+      "errors": {
+        "execution_errors": 0,
+        "callback_errors": 0,
+        "blocked_calls": 0
+      },
+      "app_hashes": [
+        "01b6900169c12d2917664995eb85394d37d0d3b9c8a1dcf17944a064080da7ce"
+      ],
+      "source_before_after_match": true,
+      "current_source_matches": null,
+      "failed_names": [
+        "Missing selected-course body identifies unqueried course",
+        "Mixed positive result still explains missing selected-course coverage",
+        "Repeated Find keeps known count and missing-course warning",
+        "Missing selected-course body identifies unqueried course",
+        "Loaded day 2026-12-04 states missing-course coverage",
+        "Loaded day 2026-12-05 states missing-course coverage",
+        "Mixed positive result still explains missing selected-course coverage",
+        "Mixed loaded day 2026-12-04 retains missing-course warning",
+        "Mixed loaded day 2026-12-05 retains missing-course warning",
+        "Compact missing course is explicitly identified",
+        "Compact missing course is explicitly identified"
+      ]
+    },
+    "repaired-final": {
+      "summary_sha256": "bfa0a620ea80ada6ce2262421ed6ef7577de005bda973b95399b50f21bd14ec1",
+      "recorded_counts": {
+        "cases": 11,
+        "assertions": 232,
+        "passed": 232,
+        "failed": 0,
+        "execution_errors": 0
+      },
+      "recomputed_counts": {
+        "cases": 11,
+        "assertions": 232,
+        "passed": 232,
+        "failed": 0
+      },
+      "script_sha256": "e67684b1012c99dd748433ceee0b4e978b20cc0222e711f07c5c1fbe5036b904",
+      "launcher_exits": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "main_exits": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "completed": true,
+      "errors": {
+        "execution_errors": 0,
+        "callback_errors": 0,
+        "blocked_calls": 0
+      },
+      "app_hashes": [
+        "8d5b49cc8bf654b8648183dc09e5cf3f4cdf3c820beeac239de6e591ee2a3222"
+      ],
+      "source_before_after_match": true,
+      "current_source_matches": true,
+      "failed_names": []
+    }
+  },
+  "final_regression_class_matches_frozen_baseline": true,
+  "restart_named_final": {
+    "counts": {
+      "cases": 4,
+      "processes": 8,
+      "assertions": 130,
+      "passed": 130,
+      "failed": 0,
+      "execution_errors": 0
+    },
+    "recomputed": {
+      "processes": 8,
+      "assertions": 130,
+      "passed": 130,
+      "failed": 0,
+      "child_assertions": 118,
+      "cross_process_assertions": 12
+    },
+    "launcher_exits": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "source_hashes_match_current": true,
+    "unknown_b_fresh_a_persisted": [
+      false
+    ],
+    "limit": "A refresh persistence with wholly unknown carried age remains fail-closed; passing diagnostics are not a durability fix.",
+    "cross_process_names": [
+      "Both processes use identical application source",
+      "Reader starts from exactly the writer closed cache bytes",
+      "Restart uses a distinct completed application process"
+    ]
+  },
+  "final_preservation_sha256": "f592b341988b5ce8f49bdee7b287a3204c6f9808a9790a48791adfcba773a050",
+  "reviewer_visual_read": {
+    "file": "/workspace/scratch/golfhub-20261203-coverage/repaired-final/compact_error_missing/compact-offline-mixed.png",
+    "scope": "Viewed existing980px offscreen image; summary provider and coverage notes and first day header fit horizontally; later day/body content requires normal vertical scrolling. No installed-device or interaction test by reviewer."
+  }
+}

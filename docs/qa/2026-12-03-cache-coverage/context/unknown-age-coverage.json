@@ -1,0 +1,87 @@
+{
+  "schema_version": 1,
+  "recorded_at_utc": "2026-12-03T00:38:37.967751+00:00",
+  "scope": "Current PR38 source/test and cumulative report inspection after fresh immutable-head comparison. No reproduction/tests executed.",
+  "current_source_ref_count": 41,
+  "prior_unchanged_source_ref_count": 40,
+  "new_PR38": {
+    "head": "76fc9fa666e50c76e2f1c14b3318de6f896b2090",
+    "base": "b800958434d72f4c0107b4750fdda0eda5382ce8",
+    "scope": "Narrow future-prior filter only; unknown-age save refusal remains."
+  },
+  "previous_source_coverage": {
+    "path": "/workspace/scratch/golfhub-20261202-context/future-prior-coverage.json",
+    "sha256": "cfc01ed7aad318e3cc8dbc86abc64aa3bbdeaed407a202ff9e2296f3894de458",
+    "reuse": "Identical source heads reuse prior audits; no exhaustive repeated blob scan."
+  },
+  "functions": {
+    "app/shared_cache.py:merge_snapshots": {
+      "line": 104,
+      "ast_sha256": "7ef89aa60d800c4afbe468b99a94dc0835b5241b5ab231031394808ef8457cee",
+      "source": "def merge_snapshots(previous, incoming):\n    \"\"\"Merge per course; a failed/newly published cache must not erase good data.\"\"\"\n    if not previous or (previous.get('date'), str(previous.get('holes'))) != (\n            incoming.get('date'), str(incoming.get('holes'))):\n        return dict(incoming, results=dated_results(incoming))\n    merged = {r['site_name']: r for r in dated_results(previous)}\n    for fresh in dated_results(incoming):\n        name = fresh['site_name']\n        prior = merged.get(name)\n        if prior:\n            old_time = timestamp(prior.get('checked_at'))\n            new_time = timestamp(fresh.get('checked_at'))\n            if fresh.get('error') and not prior.get('error'):\n                fresh = dict(prior, stale=True, stale_reason=str(fresh['error']),\n                             last_refresh_attempt_at=incoming.get('generated_at'))\n            elif old_time and (not new_time or old_time > new_time):\n                continue\n        merged[name] = fresh\n    return dict(incoming, results=list(merged.values()))"
+    },
+    "app/shared_cache.py:_previous_for_live_snapshot": {
+      "line": 125,
+      "ast_sha256": "b1e7a186a0a40d8830afbd5811c18788852ddd1f854188f5f1e0edaa9c44c61b",
+      "source": "def _previous_for_live_snapshot(previous, incoming, now):\n    \"\"\"Allow completed exact responses to replace history ahead of our clock.\"\"\"\n    fresh_by_name = {result[\"site_name\"]: result for result in dated_results(incoming)}\n    kept = []\n    for original, prior in zip(previous[\"results\"], dated_results(previous)):\n        fresh = fresh_by_name.get(prior[\"site_name\"])\n        if (fresh and isinstance(fresh.get(\"decorated_rows\"), list)\n                and not any(fresh.get(key) for key in (\"error\", \"stale\", \"direct_booking\", \"not_configured\"))\n                and \"calendar_availability\" not in fresh):\n            prior_time = timestamp(prior.get(\"checked_at\"))\n            fresh_time = timestamp(fresh.get(\"checked_at\"))\n            if prior_time and fresh_time and fresh_time <= now < prior_time:\n                continue\n        kept.append(original)\n    return dict(previous, results=kept)"
+    },
+    "app/shared_cache.py:make_live_snapshot": {
+      "line": 142,
+      "ast_sha256": "06d651ff9fd5c3c0638c3e18e0ac301d20ef349053d4dae04a4e77942202b80b",
+      "source": "def make_live_snapshot(date_str: str, hole_type: str, results: list[dict[str, Any]]) -> dict[str, Any]:\n    \"\"\"Preserve other observations when saving a completed desktop live subset.\"\"\"\n    incoming = validate_snapshot(make_snapshot(date_str, hole_type, results), date_str, hole_type)\n    previous = load_local_snapshot(date_str, hole_type)\n    if previous is None:\n        return incoming\n    # Compare with the full clock, not the second-rounded publication time.\n    previous = _previous_for_live_snapshot(previous, incoming, datetime.now(timezone.utc))\n    merged = merge_snapshots(previous, incoming)\n    # A falsy carried time would inherit the new envelope time on the next read.\n    # Decline this best-effort save rather than invent freshness or lose old data.\n    if any(not result.get(\"checked_at\") for result in merged[\"results\"]):\n        raise ValueError(\"Cannot preserve an unknown course observation time\")\n    return validate_snapshot(merged, date_str, hole_type)"
+    },
+    "app/cache_observations.py:dated_results": {
+      "line": 20,
+      "ast_sha256": "845bb3cb32e4a67f31fa778430da80c0c6eadf1dfc3ebc543b9b4c8dcfc53071",
+      "source": "def dated_results(payload):\n    \"\"\"Carry the actual observation time through partial cache merges.\"\"\"\n    return [dict(result, checked_at=(result.get('checked_at') or\n            result.get('stale_since') or payload.get('generated_at')))\n            for result in payload.get('results', [])]"
+    },
+    "app/cache_observations.py:snapshot_results": {
+      "line": 27,
+      "ast_sha256": "e84972185f83ca717be721d7446e33a0cee0a1ffd0cf7534cb893a4779d3be6b",
+      "source": "def snapshot_results(payload):\n    \"\"\"Annotate copies for display without changing the saved snapshot.\"\"\"\n    return [dict(dated, _cache_observation_kind=(\n                'check' if original.get('checked_at') or original.get('stale_since')\n                else 'snapshot'))\n            for original, dated in zip(payload.get('results', []), dated_results(payload))]"
+    },
+    "app/cache_observations.py:observation_label": {
+      "line": 35,
+      "ast_sha256": "37f81238e0bfae66bc60adf55f643bbe16224203844780c2318d3cd2b6bac22c",
+      "source": "def observation_label(result, now=None):\n    \"\"\"Describe recorded time without treating publication or future time as fresh.\"\"\"\n    kind = result.get('_cache_observation_kind')\n    if kind not in ('check', 'snapshot') or result.get('direct_booking'):\n        return ''\n    noun = 'Check' if kind == 'check' else 'Snapshot'\n    try:\n        stamp = timestamp(result.get('checked_at'))\n    except OverflowError:\n        # An extreme aware timestamp can overflow while converting to UTC.\n        stamp = None\n    current = now if now is not None else datetime.now(timezone.utc)\n    if stamp is None:\n        label = f'{noun} time unavailable'\n    elif stamp > current:\n        label = f'{noun} time is in the future'\n    else:\n        age = int((current - stamp).total_seconds())\n        if age < 60:\n            elapsed = 'less than a minute ago'\n        else:\n            value, unit = (age // 60, 'minute') if age < 3600 else (age // 3600, 'hour')\n            elapsed = f\"{value} {unit}{'s' if value != 1 else ''} ago\"\n        label = f\"{'Last checked' if kind == 'check' else 'Snapshot updated'} {elapsed}\"\n    return ('Saved result - ' if result.get('stale') else '') + label"
+    },
+    "tests/test_cache_subset_merge.py:test_unknown_carried_age_fails_closed_without_relabelling_rows_as_fresh": {
+      "line": 139,
+      "ast_sha256": "2235cee84e79f12bee11efb29a683f47f757c5e223e0b244525e98b113fd2f80",
+      "source": "def test_unknown_carried_age_fails_closed_without_relabelling_rows_as_fresh(self):\n        for unknown in (None, False, 0, \"\", [], {}):\n            with self.subTest(unknown=unknown):\n                self.previous(self.result(\"Maylands\"), generated_at=unknown)\n                before = self.path.read_bytes()\n                with self.assertRaises(ValueError):\n                    cache.save_local_snapshot(self.merge([self.result()]))\n                self.assertEqual(self.path.read_bytes(), before)\n                self.assertFalse(self.path.with_suffix(\".tmp\").exists())"
+    },
+    "tests/test_cache_subset_merge.py:test_truthy_invalid_carried_time_remains_unknown_instead_of_new_envelope_age": {
+      "line": 149,
+      "ast_sha256": "358abd9e2205f32d2bd081248b292d212651e41e48827a4f12d6d666a1b0e686",
+      "source": "def test_truthy_invalid_carried_time_remains_unknown_instead_of_new_envelope_age(self):\n        for value in (\"invalid timestamp\", \"2033-01-02T10:00:00\", {\"epoch\": 1}):\n            with self.subTest(value=value):\n                self.previous(self.result(\"Maylands\", checked_at=value))\n                merged = self.merge([self.result()])\n                carried = next(r for r in snapshot_results(merged) if r[\"site_name\"] == \"Maylands\")\n                self.assertEqual(carried[\"checked_at\"], value)\n                self.assertEqual(observation_label(carried, now=self.now), \"Check time unavailable\")"
+    }
+  },
+  "source_hashes": {
+    "app/shared_cache.py": "f06a0fcaec318dd223013de7bee6d9328d0df3131899a82f9b5b15bf707652ac",
+    "app/cache_observations.py": "5ce443ea9e47900e0aa527ee8570aecd2b16346e13ccbf575d94d70e2538a98e",
+    "app/qt_golfhub_app.py": "da766e05e7b636f8746efb50566a5f936b20bf9267df3ac8466aa11537c8312f",
+    "tests/test_cache_subset_merge.py": "c361e8c00fa0fb363142a5e25ace139a9f8cb4b69179df6828aa7a39573765dc"
+  },
+  "prior_notes": {
+    "docs/QA_CHECKLIST.md": "a43c069ce8885ab955f8f76eb392f373f81df7139c289ca88269960b18ade4f4",
+    "docs/IMPROVEMENT_BACKLOG.md": "983f83e9424126ffa6e49d436f7318cc2b9b0aa8d5eb79a2d4bbfb7ebbecd520",
+    "docs/qa/2026-12-02-clock-skew/REPORT.md": "25418b24d6dfef52264b2769b7ddf3bc2f46149308997741fba0903a3f906278"
+  },
+  "finding": "make_live_snapshot still raises ValueError if any merged result has falsy checked_at, preserving old saved bytes instead of persisting the new live subset. Existing test covers wholly unknown envelope/time forms None/False/0/empty string/list/dict and asserts unchanged bytes/no temp file. Truthy invalid carried time has a distinct preservation/unknown-label test. PR38 does not adapt unknown-age persistence or restart reading.",
+  "duplicate_verdict": {
+    "new_competing_unknown_age_durability_restart_repair_found": false,
+    "reason": "All40 previous source heads/draft identities unchanged; only expected PR38 added, explicitly retaining this known limitation.",
+    "source_only": true,
+    "limits": "Unavailable historical Windows canonical integration remains a provenance limit; no broader unavailable-source claim. Actual app/restart reproduction belongs to parent before any change."
+  },
+  "existing_repairs": {
+    "PR34": "Malformed publication-age values do not crash rendering.",
+    "PR35": "Course identity validation before saving/rendering.",
+    "PR36": "Display-only course observation labels; unknown versus publication time is distinct.",
+    "PR37": "Subset preservation with conservative unknown-time save refusal.",
+    "PR38": "Eligible current successful desktop responses can replace matched prior observations ahead of the local clock; no unknown-age durability repair."
+  },
+  "failed_actions": [],
+  "denials": [],
+  "blockers": []
+}

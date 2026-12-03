@@ -188,7 +188,9 @@ class ProviderErrorStateTests(unittest.TestCase):
         self.assertIn("Availability incomplete - 2 courses unavailable", second.toggle.text())
 
     def test_provider_error_and_missing_snapshot_remain_distinct(self):
-        self.render_days([[self.failure()], None, [self.result(self.collier)]])
+        # This control compares whole-date absence with an explicitly checked course.
+        self.window.context["sites"] = [self.live]
+        self.render_days([[self.failure()], None, [self.result(self.live)]])
         self.assertEqual(self.headline(), "Availability incomplete across 2 loaded days")
         self.assertEqual(self.window.status.text(), "Availability incomplete across 2 loaded days")
         self.assert_multi_warning(1)
@@ -217,6 +219,8 @@ class ProviderErrorStateTests(unittest.TestCase):
                     self.assertIn("Bookings shown on 1 official calendar", self.window.day_sections[0].toggle.text())
 
     def test_saved_fallback_preserves_error_state_and_successful_empty_state(self):
+        # The saved payload explicitly covers this submitted course.
+        self.window.context["sites"] = [self.live]
         for failed in (True, False):
             with self.subTest(failed=failed):
                 saved = self.payload(self.failure() if failed else self.result(self.live))

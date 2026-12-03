@@ -1,0 +1,19 @@
+{
+  "head": "76fc9fa666e50c76e2f1c14b3318de6f896b2090",
+  "status": "",
+  "scope": "Read-only source, preserved evidence and ZIP member text inspection. No tests, app imports/execution, source changes, remotes, providers, browser/bookings or notification actions. Scratch findings only.",
+  "hashes": {
+    "app/shared_cache.py": "f06a0fcaec318dd223013de7bee6d9328d0df3131899a82f9b5b15bf707652ac",
+    "app/cache_observations.py": "5ce443ea9e47900e0aa527ee8570aecd2b16346e13ccbf575d94d70e2538a98e",
+    "app/qt_golfhub_app.py": "da766e05e7b636f8746efb50566a5f936b20bf9267df3ac8466aa11537c8312f",
+    "tests/test_cache_subset_merge.py": "c361e8c00fa0fb363142a5e25ace139a9f8cb4b69179df6828aa7a39573765dc",
+    "tests/test_startup_cache.py": "8fdaea5aa4ee0225a10f820af2bc75ae44aa4c9300240e4dab6e49daf5c408ad",
+    "tests/test_multiday_cache_states.py": "85be195451c0463b71a3805d11c22741e37c6ec64b820d0137cedfe184f668c7",
+    "tests/test_provider_error_states.py": "31bc15c3eed75ed3aec731652a7bea6383605d7aa1b71c4df9005d2f5a5cf03e",
+    "tests/test_offline_course_links.py": "abe56e19c09242cb2177ff20a41ef227e67914b44734a7179d89e130124f8f90"
+  },
+  "runtime_schema_sha256": "8daa2ec70e1187936a14f2712c1eb72cad28d0562c10ebca978d1cddbc56ae10",
+  "runtime_search_sha256": "e9576123dd1ca9bae42bfb6398364badfaa357415b3fccab65ad271beb734f6e",
+  "known_prior_trace": "/workspace/scratch/golfhub-20261128-contract-review/FINDINGS.md",
+  "blockers": []
+}

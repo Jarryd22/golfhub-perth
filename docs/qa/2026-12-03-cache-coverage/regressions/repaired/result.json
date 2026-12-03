@@ -1,0 +1,56 @@
+{
+  "run": 13,
+  "successful_methods": [
+    "cache_coverage_regressions.CacheCourseCoverageTests.test_batch_missing_course_missing_date_and_observed_empty_are_distinct",
+    "cache_coverage_regressions.CacheCourseCoverageTests.test_batch_positive_partial_day_keeps_totals_and_qualifies_day_detail",
+    "cache_coverage_regressions.CacheCourseCoverageTests.test_batch_provider_errors_keep_existing_warning_and_add_independent_coverage",
+    "cache_coverage_regressions.CacheCourseCoverageTests.test_coverage_and_provider_notes_wrap_at_compact_width",
+    "cache_coverage_regressions.CacheCourseCoverageTests.test_coverage_uses_submitted_sites_despite_pending_controls_and_ignores_unselected_rows",
+    "cache_coverage_regressions.CacheCourseCoverageTests.test_direct_only_and_complete_mixed_cache_do_not_gain_missing_integrated_coverage",
+    "cache_coverage_regressions.CacheCourseCoverageTests.test_direct_render_callers_keep_existing_no_coverage_metadata_contract",
+    "cache_coverage_regressions.CacheCourseCoverageTests.test_lazy_partial_day_keeps_coverage_and_original_submitted_booking_context",
+    "cache_coverage_regressions.CacheCourseCoverageTests.test_single_absent_course_is_incomplete_without_zero_or_filter_relaxation_advice",
+    "cache_coverage_regressions.CacheCourseCoverageTests.test_single_calendar_availability_keeps_headline_with_separate_missing_coverage_note",
+    "cache_coverage_regressions.CacheCourseCoverageTests.test_single_explicit_empty_and_filter_excluded_observations_keep_no_match_behavior",
+    "cache_coverage_regressions.CacheCourseCoverageTests.test_single_positive_partial_cache_keeps_counts_age_raw_rows_and_dated_book_context",
+    "cache_coverage_regressions.CacheCourseCoverageTests.test_single_provider_error_and_absent_course_keep_distinct_warnings"
+  ],
+  "failures": 0,
+  "errors": 0,
+  "skipped": 0,
+  "failure_ids": [],
+  "error_ids": [],
+  "subtests": [
+    {
+      "method": "cache_coverage_regressions.CacheCourseCoverageTests.test_direct_only_and_complete_mixed_cache_do_not_gain_missing_integrated_coverage",
+      "subtest": "test_direct_only_and_complete_mixed_cache_do_not_gain_missing_integrated_coverage (cache_coverage_regressions.CacheCourseCoverageTests.test_direct_only_and_complete_mixed_cache_do_not_gain_missing_integrated_coverage) (include_integrated=False)",
+      "passed": true
+    },
+    {
+      "method": "cache_coverage_regressions.CacheCourseCoverageTests.test_direct_only_and_complete_mixed_cache_do_not_gain_missing_integrated_coverage",
+      "subtest": "test_direct_only_and_complete_mixed_cache_do_not_gain_missing_integrated_coverage (cache_coverage_regressions.CacheCourseCoverageTests.test_direct_only_and_complete_mixed_cache_do_not_gain_missing_integrated_coverage) (include_integrated=True)",
+      "passed": true
+    },
+    {
+      "method": "cache_coverage_regressions.CacheCourseCoverageTests.test_single_explicit_empty_and_filter_excluded_observations_keep_no_match_behavior",
+      "subtest": "test_single_explicit_empty_and_filter_excluded_observations_keep_no_match_behavior (cache_coverage_regressions.CacheCourseCoverageTests.test_single_explicit_empty_and_filter_excluded_observations_keep_no_match_behavior) (rows=[])",
+      "passed": true
+    },
+    {
+      "method": "cache_coverage_regressions.CacheCourseCoverageTests.test_single_explicit_empty_and_filter_excluded_observations_keep_no_match_behavior",
+      "subtest": "test_single_explicit_empty_and_filter_excluded_observations_keep_no_match_behavior (cache_coverage_regressions.CacheCourseCoverageTests.test_single_explicit_empty_and_filter_excluded_observations_keep_no_match_behavior) (rows=[{'time': '8:59 am', 'minutes': 539, 'spots': 4, 'source_url': 'https://example.invalid/Maylands?date=2030-01-02&holes=18&time=539'}, {'time': '9:10 am', 'minutes': 550, 'spots': 3, 'source_url': 'https://example.invalid/Maylands?date=2030-01-02&holes=18&time=550'}, {'time': '10:01 am', 'minutes': 601, 'spots': 4, 'source_url': 'https://example.invalid/Maylands?date=2030-01-02&holes=18&time=601'}])",
+      "passed": true
+    }
+  ],
+  "test_sha256": "5988d01e4add38ef2a7e10d97a3d04b86852ba93c9f0243701ef70410485e821",
+  "source_sha256": {
+    "app/booking_assist.py": "47bd676f59e8015b43df2956c492398d395835e8a798fe7a8c5283124f90e531",
+    "app/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "app/golfhub_core.py": "9cf1a68e591357a5493f69e9df5ad7699c39b361e051531b4fda95a6d6c4ee41",
+    "app/booking_dialog.py": "675029201721f1efb8dad5e89b5b23f23b414dad26ef2956714afdd75e241c00",
+    "app/qt_golfhub_app.py": "01b6900169c12d2917664995eb85394d37d0d3b9c8a1dcf17944a064080da7ce",
+    "app/shared_cache.py": "f06a0fcaec318dd223013de7bee6d9328d0df3131899a82f9b5b15bf707652ac",
+    "app/cache_observations.py": "5ce443ea9e47900e0aa527ee8570aecd2b16346e13ccbf575d94d70e2538a98e",
+    "app/course_results.py": "b90a832dcdf83c03bdbf2932b5fc3bbae4f19bce8f62929863e3aba237d486fb"
+  }
+}

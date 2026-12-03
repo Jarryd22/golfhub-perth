@@ -1,0 +1,67 @@
+[
+  {
+    "run": "minimal-baseline",
+    "root": "/workspace/golfhub-20261203",
+    "commit": "76fc9fa666e50c76e2f1c14b3318de6f896b2090",
+    "script_sha256": "7ae44ee4ea35dcdfee42fa2996f44a07c4135c10147b3a3f07d3cdfc5a327dce",
+    "counts": {
+      "cases": 2,
+      "assertions": 41,
+      "passed": 36,
+      "failed": 5,
+      "execution_errors": 0
+    }
+  },
+  {
+    "run": "full-baseline",
+    "root": "/workspace/golfhub-20261202",
+    "commit": "76fc9fa666e50c76e2f1c14b3318de6f896b2090",
+    "script_sha256": "f80f17bd4391700a3b25394446a018912ad77f73d22c35a4a6b217f7972f0a13",
+    "counts": {
+      "cases": 9,
+      "assertions": 186,
+      "passed": 171,
+      "failed": 15,
+      "execution_errors": 0
+    }
+  },
+  {
+    "run": "final-baseline",
+    "root": "/workspace/golfhub-20261202",
+    "commit": "76fc9fa666e50c76e2f1c14b3318de6f896b2090",
+    "script_sha256": "e67684b1012c99dd748433ceee0b4e978b20cc0222e711f07c5c1fbe5036b904",
+    "counts": {
+      "cases": 11,
+      "assertions": 232,
+      "passed": 211,
+      "failed": 21,
+      "execution_errors": 0
+    }
+  },
+  {
+    "run": "repaired-attempt1",
+    "root": "/workspace/golfhub-20261203",
+    "commit": "76fc9fa666e50c76e2f1c14b3318de6f896b2090",
+    "script_sha256": "e67684b1012c99dd748433ceee0b4e978b20cc0222e711f07c5c1fbe5036b904",
+    "counts": {
+      "cases": 11,
+      "assertions": 232,
+      "passed": 221,
+      "failed": 11,
+      "execution_errors": 0
+    }
+  },
+  {
+    "run": "repaired-final",
+    "root": "/workspace/golfhub-20261203",
+    "commit": "76fc9fa666e50c76e2f1c14b3318de6f896b2090",
+    "script_sha256": "e67684b1012c99dd748433ceee0b4e978b20cc0222e711f07c5c1fbe5036b904",
+    "counts": {
+      "cases": 11,
+      "assertions": 232,
+      "passed": 232,
+      "failed": 0,
+      "execution_errors": 0
+    }
+  }
+]

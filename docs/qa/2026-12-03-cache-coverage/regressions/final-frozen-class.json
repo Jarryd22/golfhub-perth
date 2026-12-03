@@ -1,0 +1,25 @@
+{
+  "version": "missing-course names, stronger oracle",
+  "standalone_sha256": "7d9fa2d6d709509884c9b94a607c89a77fcabd6671c7bb293b869542dfeb3ac1",
+  "target_sha256": "8e85aabb86f010d1404ccf85fca578aaa22261c8ece4ac249d995ba44bbb6ed6",
+  "class_sha256": "4cccc6237d6c8ec2a6c1e8d4a33c4dd105a6cf4b740633241b03cf3f87f9f309",
+  "new_method_count": 13,
+  "prior_class_and_runs_preserved": "v1/",
+  "only_test_changes": "single/day expected note helpers require exact names; compact expected note supplies sorted known missing names",
+  "all_other_module_nodes_unchanged": true,
+  "names_oracle_diff_raw_sha256": "c9ffcbe00b6aa2dd9a70e18acc46dbc1211b5d86e12bac570ebbabe493339410",
+  "baseline_result": {
+    "run": 13,
+    "failures": 10,
+    "errors": 0,
+    "skipped": 0
+  },
+  "repaired_result": {
+    "run": 13,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 0
+  },
+  "repaired_app_sha256": "8d5b49cc8bf654b8648183dc09e5cf3f4cdf3c820beeac239de6e591ee2a3222",
+  "final_target_hash_still_matches": true
+}

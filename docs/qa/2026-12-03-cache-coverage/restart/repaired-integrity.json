@@ -1,0 +1,294 @@
+{
+  "head": "76fc9fa666e50c76e2f1c14b3318de6f896b2090",
+  "script_sha256": "19e3766fb6346327166c480a5b28a48f95b547738fd52ecbb117b2a4b4adbdff",
+  "counts": {
+    "cases": 4,
+    "processes": 8,
+    "assertions": 130,
+    "passed": 130,
+    "failed": 0,
+    "execution_errors": 0
+  },
+  "baseline_counts": {
+    "cases": 4,
+    "processes": 8,
+    "assertions": 130,
+    "passed": 130,
+    "failed": 0,
+    "execution_errors": 0
+  },
+  "cases": [
+    {
+      "case": "unknown_b",
+      "pair_checks": [
+        {
+          "name": "Restart uses a distinct completed application process",
+          "passed": true
+        },
+        {
+          "name": "Reader starts from exactly the writer closed cache bytes",
+          "passed": true
+        },
+        {
+          "name": "Both processes use identical application source",
+          "passed": true
+        }
+      ],
+      "observations": {
+        "fresh_a_persisted": false,
+        "b_unknown_age_after_restart": true,
+        "b_available_after_restart": true
+      },
+      "observations_equal_baseline": true,
+      "distinct_pids": [
+        1534,
+        1543
+      ],
+      "exact_cache_bytes_across_restart": true
+    },
+    {
+      "case": "known_b",
+      "pair_checks": [
+        {
+          "name": "Restart uses a distinct completed application process",
+          "passed": true
+        },
+        {
+          "name": "Reader starts from exactly the writer closed cache bytes",
+          "passed": true
+        },
+        {
+          "name": "Both processes use identical application source",
+          "passed": true
+        }
+      ],
+      "observations": {
+        "fresh_a_persisted": true,
+        "b_unknown_age_after_restart": false,
+        "b_available_after_restart": true
+      },
+      "observations_equal_baseline": true,
+      "distinct_pids": [
+        1552,
+        1561
+      ],
+      "exact_cache_bytes_across_restart": true
+    },
+    {
+      "case": "malformed_b",
+      "pair_checks": [
+        {
+          "name": "Restart uses a distinct completed application process",
+          "passed": true
+        },
+        {
+          "name": "Reader starts from exactly the writer closed cache bytes",
+          "passed": true
+        },
+        {
+          "name": "Both processes use identical application source",
+          "passed": true
+        }
+      ],
+      "observations": {
+        "fresh_a_persisted": true,
+        "b_unknown_age_after_restart": true,
+        "b_available_after_restart": true
+      },
+      "observations_equal_baseline": true,
+      "distinct_pids": [
+        1570,
+        1579
+      ],
+      "exact_cache_bytes_across_restart": true
+    },
+    {
+      "case": "cancel_unknown_b",
+      "pair_checks": [
+        {
+          "name": "Restart uses a distinct completed application process",
+          "passed": true
+        },
+        {
+          "name": "Reader starts from exactly the writer closed cache bytes",
+          "passed": true
+        },
+        {
+          "name": "Both processes use identical application source",
+          "passed": true
+        }
+      ],
+      "observations": {
+        "fresh_a_persisted": false,
+        "b_unknown_age_after_restart": true,
+        "b_available_after_restart": true
+      },
+      "observations_equal_baseline": true,
+      "distinct_pids": [
+        1598,
+        1611
+      ],
+      "exact_cache_bytes_across_restart": true
+    }
+  ],
+  "stages": [
+    {
+      "case": "unknown_b",
+      "stage": "writer",
+      "checks": 13,
+      "passed": 13,
+      "source_before_after_equal": true,
+      "source_equals_current": true,
+      "same_frozen_script": true,
+      "result_matches_summary": true,
+      "same_cache_key_set": true,
+      "blocked_calls": [],
+      "callback_errors": [],
+      "execution_errors": [],
+      "cache_read_interceptions": 1,
+      "synthetic_provider_calls": 1,
+      "accepted_close": true
+    },
+    {
+      "case": "unknown_b",
+      "stage": "reader",
+      "checks": 15,
+      "passed": 15,
+      "source_before_after_equal": true,
+      "source_equals_current": true,
+      "same_frozen_script": true,
+      "result_matches_summary": true,
+      "same_cache_key_set": true,
+      "blocked_calls": [],
+      "callback_errors": [],
+      "execution_errors": [],
+      "cache_read_interceptions": 2,
+      "synthetic_provider_calls": 0,
+      "accepted_close": true
+    },
+    {
+      "case": "known_b",
+      "stage": "writer",
+      "checks": 14,
+      "passed": 14,
+      "source_before_after_equal": true,
+      "source_equals_current": true,
+      "same_frozen_script": true,
+      "result_matches_summary": true,
+      "same_cache_key_set": true,
+      "blocked_calls": [],
+      "callback_errors": [],
+      "execution_errors": [],
+      "cache_read_interceptions": 1,
+      "synthetic_provider_calls": 1,
+      "accepted_close": true
+    },
+    {
+      "case": "known_b",
+      "stage": "reader",
+      "checks": 16,
+      "passed": 16,
+      "source_before_after_equal": true,
+      "source_equals_current": true,
+      "same_frozen_script": true,
+      "result_matches_summary": true,
+      "same_cache_key_set": true,
+      "blocked_calls": [],
+      "callback_errors": [],
+      "execution_errors": [],
+      "cache_read_interceptions": 2,
+      "synthetic_provider_calls": 0,
+      "accepted_close": true
+    },
+    {
+      "case": "malformed_b",
+      "stage": "writer",
+      "checks": 14,
+      "passed": 14,
+      "source_before_after_equal": true,
+      "source_equals_current": true,
+      "same_frozen_script": true,
+      "result_matches_summary": true,
+      "same_cache_key_set": true,
+      "blocked_calls": [],
+      "callback_errors": [],
+      "execution_errors": [],
+      "cache_read_interceptions": 1,
+      "synthetic_provider_calls": 1,
+      "accepted_close": true
+    },
+    {
+      "case": "malformed_b",
+      "stage": "reader",
+      "checks": 16,
+      "passed": 16,
+      "source_before_after_equal": true,
+      "source_equals_current": true,
+      "same_frozen_script": true,
+      "result_matches_summary": true,
+      "same_cache_key_set": true,
+      "blocked_calls": [],
+      "callback_errors": [],
+      "execution_errors": [],
+      "cache_read_interceptions": 2,
+      "synthetic_provider_calls": 0,
+      "accepted_close": true
+    },
+    {
+      "case": "cancel_unknown_b",
+      "stage": "writer",
+      "checks": 14,
+      "passed": 14,
+      "source_before_after_equal": true,
+      "source_equals_current": true,
+      "same_frozen_script": true,
+      "result_matches_summary": true,
+      "same_cache_key_set": true,
+      "blocked_calls": [],
+      "callback_errors": [],
+      "execution_errors": [],
+      "cache_read_interceptions": 1,
+      "synthetic_provider_calls": 1,
+      "accepted_close": true
+    },
+    {
+      "case": "cancel_unknown_b",
+      "stage": "reader",
+      "checks": 16,
+      "passed": 16,
+      "source_before_after_equal": true,
+      "source_equals_current": true,
+      "same_frozen_script": true,
+      "result_matches_summary": true,
+      "same_cache_key_set": true,
+      "blocked_calls": [],
+      "callback_errors": [],
+      "execution_errors": [],
+      "cache_read_interceptions": 2,
+      "synthetic_provider_calls": 0,
+      "accepted_close": true
+    }
+  ],
+  "recorded_source_sha256": {
+    "app/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "app/booking_assist.py": "47bd676f59e8015b43df2956c492398d395835e8a798fe7a8c5283124f90e531",
+    "app/booking_dialog.py": "675029201721f1efb8dad5e89b5b23f23b414dad26ef2956714afdd75e241c00",
+    "app/cache_observations.py": "5ce443ea9e47900e0aa527ee8570aecd2b16346e13ccbf575d94d70e2538a98e",
+    "app/course_results.py": "b90a832dcdf83c03bdbf2932b5fc3bbae4f19bce8f62929863e3aba237d486fb",
+    "app/golfhub_core.py": "9cf1a68e591357a5493f69e9df5ad7699c39b361e051531b4fda95a6d6c4ee41",
+    "app/qt_golfhub_app.py": "01b6900169c12d2917664995eb85394d37d0d3b9c8a1dcf17944a064080da7ce",
+    "app/shared_cache.py": "f06a0fcaec318dd223013de7bee6d9328d0df3131899a82f9b5b15bf707652ac",
+    ".github/alerts-runtime.zip": "63d7b944607ff8ce29f293adb64d647cbb6636f227da63971c0c1a181cfdaf30"
+  },
+  "changed_app_files_from_PR38": {
+    "app/qt_golfhub_app.py": {
+      "baseline": "da766e05e7b636f8746efb50566a5f936b20bf9267df3ac8466aa11537c8312f",
+      "repaired": "01b6900169c12d2917664995eb85394d37d0d3b9c8a1dcf17944a064080da7ce"
+    }
+  },
+  "totals": {
+    "cache_read_interceptions": 12,
+    "synthetic_provider_calls": 4
+  },
+  "all_integrity_checks_passed": true
+}
