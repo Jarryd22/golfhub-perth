@@ -1,0 +1,10 @@
+{
+  "test_sha256": "f45e72870cdb5eb1fa749f31619ea180de56458681c28edf676183812934ea66",
+  "methods": 10,
+  "v1_sha256": "e69da23f1fc643539979861a5347d191c90851822fa278b980a7fcd5782fb7da",
+  "refinements": [
+    "Require null snapshot envelope explicitly for falsy/missing retained ages, consistent with selected policy",
+    "Give untouched other-date/round fixture rows internally consistent dated source URLs"
+  ],
+  "status": "Final identical scratch/workspace test frozen before baseline-final and repaired-final executions"
+}

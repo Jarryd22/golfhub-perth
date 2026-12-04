@@ -1,0 +1,22 @@
+{
+  "head": "ee36f4413338b01c43fc357c00f77c37422c027d",
+  "status": "",
+  "scope": "Read-only source/design review. No application, worker or tests executed; no source or remote changes. Scratch findings only.",
+  "source_sha256": {
+    "app/shared_cache.py": "f06a0fcaec318dd223013de7bee6d9328d0df3131899a82f9b5b15bf707652ac",
+    "app/cache_observations.py": "5ce443ea9e47900e0aa527ee8570aecd2b16346e13ccbf575d94d70e2538a98e",
+    "app/qt_golfhub_app.py": "8d5b49cc8bf654b8648183dc09e5cf3f4cdf3c820beeac239de6e591ee2a3222",
+    "scripts/refresh_cache_shard.py": "1283da3245eb5053989646cbcd4c1322561d6d8d9837449f96762404c3ce83f9",
+    "scripts/build_cache_index.py": "5cb71df3f8dc8bdfa45b44ec0495c94b9b44dd6f1e6ca2cb2d993ab3ecd0b852",
+    "tests/test_cache_subset_merge.py": "c361e8c00fa0fb363142a5e25ace139a9f8cb4b69179df6828aa7a39573765dc",
+    "tests/test_startup_cache.py": "7fa40c462b2cceab8cd1a5f7025a4e5d6f016dedebeccf53b7781a4f5b06d4d9"
+  },
+  "archive_schema_sha256": "8daa2ec70e1187936a14f2712c1eb72cad28d0562c10ebca978d1cddbc56ae10",
+  "archive_search_sha256": "e9576123dd1ca9bae42bfb6398364badfaa357415b3fccab65ad271beb734f6e",
+  "archive_helper_ast_parity": {
+    "merge_snapshots": true,
+    "timestamp": true,
+    "dated_results": true
+  },
+  "baseline_evidence_status": "Parent reports completed preimplementation actual-main two-case writer/reader baseline: 64/66 assertions pass, 2 fresh-A durability failures, B retained. This reviewer did not run or independently parse that probe in this design task."
+}

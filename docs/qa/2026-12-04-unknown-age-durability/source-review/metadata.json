@@ -1,0 +1,49 @@
+{
+  "scope": "Read-only candidate source and test-diff review; no app/tests executed or modified. New pure suite/final aggregate evidence still pending at initial review.",
+  "base": "ee36f4413338b01c43fc357c00f77c37422c027d",
+  "app_changed": [
+    "app/shared_cache.py"
+  ],
+  "shared_functions_changed": [
+    "make_live_snapshot"
+  ],
+  "workflows_byte_identical": true,
+  "archive_byte_identical": true,
+  "source_sha256": {
+    "app/booking_assist.py": "47bd676f59e8015b43df2956c492398d395835e8a798fe7a8c5283124f90e531",
+    "app/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "app/golfhub_core.py": "9cf1a68e591357a5493f69e9df5ad7699c39b361e051531b4fda95a6d6c4ee41",
+    "app/booking_dialog.py": "675029201721f1efb8dad5e89b5b23f23b414dad26ef2956714afdd75e241c00",
+    "app/qt_golfhub_app.py": "8d5b49cc8bf654b8648183dc09e5cf3f4cdf3c820beeac239de6e591ee2a3222",
+    "app/shared_cache.py": "def5f584ac488c9bfac06509502692d301ee36d91b21db59307e1e3cc71eb483",
+    "app/cache_observations.py": "5ce443ea9e47900e0aa527ee8570aecd2b16346e13ccbf575d94d70e2538a98e",
+    "app/course_results.py": "b90a832dcdf83c03bdbf2932b5fc3bbae4f19bce8f62929863e3aba237d486fb"
+  },
+  "test_changes": {
+    "tests/test_cache_subset_merge.py": {
+      "sha256": "3b2fcd1459dde5d759f3f4738cc0b01747e99d3b63d91d6a8e7276429932d7f5",
+      "old_functions_removed_or_renamed": [
+        "LiveSubsetSnapshotTests.test_unknown_carried_age_fails_closed_without_relabelling_rows_as_fresh"
+      ],
+      "new_functions_added_or_renamed": [
+        "LiveSubsetSnapshotTests.test_unknown_carried_age_saves_fresh_rows_without_relabelling_history"
+      ],
+      "other_existing_functions_changed": []
+    },
+    "tests/test_startup_cache.py": {
+      "sha256": "5c9cb215a85438d878f2a97785ab997dbe06d149b92f1943625d047c8033cc86",
+      "old_functions_removed_or_renamed": [
+        "CachedStartupTests.test_unknown_carried_age_leaves_saved_bytes_while_live_results_remain_visible"
+      ],
+      "new_functions_added_or_renamed": [
+        "CachedStartupTests.test_unknown_carried_age_keeps_fresh_results_and_honest_age_after_reload"
+      ],
+      "other_existing_functions_changed": []
+    }
+  },
+  "archive_ast_parity": {
+    "merge_snapshots": true,
+    "timestamp": true,
+    "dated_results": true
+  }
+}

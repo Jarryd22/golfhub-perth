@@ -1,0 +1,63 @@
+{
+  "observed_at_utc": "2026-12-04T00:49:45.026521+00:00",
+  "base": "ee36f4413338b01c43fc357c00f77c37422c027d",
+  "scope": "Static AST/source review, no runtime imports or tests",
+  "files": {
+    "app/shared_cache.py": {
+      "sha256": "def5f584ac488c9bfac06509502692d301ee36d91b21db59307e1e3cc71eb483",
+      "base_sha256": "f06a0fcaec318dd223013de7bee6d9328d0df3131899a82f9b5b15bf707652ac",
+      "added_definitions": [],
+      "removed_definitions": [],
+      "changed_existing_definitions": [
+        "make_live_snapshot"
+      ],
+      "unchanged_definitions": 12
+    },
+    "tests/test_cache_subset_merge.py": {
+      "sha256": "3b2fcd1459dde5d759f3f4738cc0b01747e99d3b63d91d6a8e7276429932d7f5",
+      "base_sha256": "c361e8c00fa0fb363142a5e25ace139a9f8cb4b69179df6828aa7a39573765dc",
+      "added_definitions": [
+        "LiveSubsetSnapshotTests.test_unknown_carried_age_saves_fresh_rows_without_relabelling_history"
+      ],
+      "removed_definitions": [
+        "LiveSubsetSnapshotTests.test_unknown_carried_age_fails_closed_without_relabelling_rows_as_fresh"
+      ],
+      "changed_existing_definitions": [],
+      "unchanged_definitions": 28
+    },
+    "tests/test_startup_cache.py": {
+      "sha256": "5c9cb215a85438d878f2a97785ab997dbe06d149b92f1943625d047c8033cc86",
+      "base_sha256": "7fa40c462b2cceab8cd1a5f7025a4e5d6f016dedebeccf53b7781a4f5b06d4d9",
+      "added_definitions": [
+        "CachedStartupTests.test_unknown_carried_age_keeps_fresh_results_and_honest_age_after_reload"
+      ],
+      "removed_definitions": [
+        "CachedStartupTests.test_unknown_carried_age_leaves_saved_bytes_while_live_results_remain_visible"
+      ],
+      "changed_existing_definitions": [],
+      "unchanged_definitions": 56
+    }
+  },
+  "new_test": {
+    "path": "tests/test_cache_unknown_age_persistence.py",
+    "sha256": "f45e72870cdb5eb1fa749f31619ea180de56458681c28edf676183812934ea66",
+    "test_methods": [
+      "test_fresh_course_is_durable_beside_every_falsy_or_missing_prior_age",
+      "test_known_course_update_persists_without_redating_unknown_companion",
+      "test_repeated_merge_save_load_cycles_keep_new_rows_and_old_age_unknown",
+      "test_successful_checked_empty_update_is_durable_without_erasing_unknown_course",
+      "test_omission_and_failed_refresh_preserve_unknown_age_and_failure_provenance",
+      "test_refreshing_last_unknown_course_restores_a_fully_known_snapshot",
+      "test_known_and_truthy_malformed_course_ages_keep_existing_meaning",
+      "test_date_and_hole_keys_remain_isolated_and_saved_urls_keep_context",
+      "test_invalid_incoming_results_still_preserve_previous_file",
+      "test_generic_save_and_shared_download_keep_full_snapshot_replacement"
+    ],
+    "same_as_frozen_scratch": true
+  },
+  "make_live_snapshot_call_sites": [
+    "app/shared_cache.py:142:def make_live_snapshot(date_str: str, hole_type: str, results: list[dict[str, Any]]) -> dict[str, Any]:",
+    "app/qt_golfhub_app.py:60:    make_live_snapshot,",
+    "app/qt_golfhub_app.py:1719:            save_local_snapshot(make_live_snapshot(self.context[\"date\"], self.context[\"holes\"], results))"
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "observed_at_utc": "2026-12-04T00:40:33.175490+00:00",
+  "source_root": "/workspace/golfhub-20261203",
+  "source_head": "ee36f4413338b01c43fc357c00f77c37422c027d",
+  "source_sha256": "f06a0fcaec318dd223013de7bee6d9328d0df3131899a82f9b5b15bf707652ac",
+  "unchanged_from_PR38": true,
+  "function_names": [
+    "snapshot_name",
+    "local_snapshot_path",
+    "make_snapshot",
+    "validate_snapshot",
+    "save_local_snapshot",
+    "load_local_snapshot",
+    "merge_snapshots",
+    "_previous_for_live_snapshot",
+    "make_live_snapshot",
+    "fetch_shared_snapshot"
+  ],
+  "make_live_snapshot": "def make_live_snapshot(date_str: str, hole_type: str, results: list[dict[str, Any]]) -> dict[str, Any]:\r\n    \"\"\"Preserve other observations when saving a completed desktop live subset.\"\"\"\r\n    incoming = validate_snapshot(make_snapshot(date_str, hole_type, results), date_str, hole_type)\r\n    previous = load_local_snapshot(date_str, hole_type)\r\n    if previous is None:\r\n        return incoming\r\n    # Compare with the full clock, not the second-rounded publication time.\r\n    previous = _previous_for_live_snapshot(previous, incoming, datetime.now(timezone.utc))\r\n    merged = merge_snapshots(previous, incoming)\r\n    # A falsy carried time would inherit the new envelope time on the next read.\r\n    # Decline this best-effort save rather than invent freshness or lose old data.\r\n    if any(not result.get(\"checked_at\") for result in merged[\"results\"]):\r\n        raise ValueError(\"Cannot preserve an unknown course observation time\")\r\n    return validate_snapshot(merged, date_str, hole_type)",
+  "reused_prior_audit": {
+    "path": "/workspace/scratch/golfhub-20261203-context/unknown-age-coverage.json",
+    "sha256": "905869521f1df4ecce0a5d0a9511c29556b22e5cae9283a330a9728e7d98f974"
+  },
+  "duplicate_verdict": "No newer competing branch or PR. All 41 prior non-data source heads are unchanged. Expected new PR39 changes only Qt coverage presentation and leaves shared_cache byte-identical to PR38. Existing PR37 subset merge and PR38 future-prior filtering retain fail-closed rejection of falsy checked_at; PR39 coverage wording does not change save durability. The distinct confirmed prior gap is failure to persist newly successful A when carried B has wholly unknown age, not loss of B."
+}

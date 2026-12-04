@@ -1,0 +1,422 @@
+{
+  "observed_at_utc": "2026-12-04T00:50:36.282637+00:00",
+  "scope": "Independent read-only reconciliation of stored records; no execution of tests or runtime code",
+  "units": {
+    "baseline": {
+      "run": 10,
+      "methods_passed": 4,
+      "failures": 0,
+      "errors": 14,
+      "affected_error_methods": 6,
+      "skipped": 0,
+      "executed_subtests": 23,
+      "passed_subtests": 13,
+      "errored_subtests": 10,
+      "exit_code": 1,
+      "test_sha256": "e69da23f1fc643539979861a5347d191c90851822fa278b980a7fcd5782fb7da",
+      "source_unchanged": true,
+      "test_unchanged": true,
+      "log_hash_matches": true,
+      "source_hashes_match_recorded_checkout": true,
+      "baseline_guard_error_lines": 14
+    },
+    "repaired": {
+      "run": 10,
+      "methods_passed": 10,
+      "failures": 0,
+      "errors": 0,
+      "affected_error_methods": 0,
+      "skipped": 0,
+      "executed_subtests": 25,
+      "passed_subtests": 25,
+      "errored_subtests": 0,
+      "exit_code": 0,
+      "test_sha256": "e69da23f1fc643539979861a5347d191c90851822fa278b980a7fcd5782fb7da",
+      "source_unchanged": true,
+      "test_unchanged": true,
+      "log_hash_matches": true,
+      "source_hashes_match_recorded_checkout": true,
+      "baseline_guard_error_lines": 0
+    },
+    "baseline-final": {
+      "run": 10,
+      "methods_passed": 4,
+      "failures": 0,
+      "errors": 14,
+      "affected_error_methods": 6,
+      "skipped": 0,
+      "executed_subtests": 23,
+      "passed_subtests": 13,
+      "errored_subtests": 10,
+      "exit_code": 1,
+      "test_sha256": "f45e72870cdb5eb1fa749f31619ea180de56458681c28edf676183812934ea66",
+      "source_unchanged": true,
+      "test_unchanged": true,
+      "log_hash_matches": true,
+      "source_hashes_match_recorded_checkout": true,
+      "baseline_guard_error_lines": 14
+    },
+    "repaired-final": {
+      "run": 10,
+      "methods_passed": 10,
+      "failures": 0,
+      "errors": 0,
+      "affected_error_methods": 0,
+      "skipped": 0,
+      "executed_subtests": 25,
+      "passed_subtests": 25,
+      "errored_subtests": 0,
+      "exit_code": 0,
+      "test_sha256": "f45e72870cdb5eb1fa749f31619ea180de56458681c28edf676183812934ea66",
+      "source_unchanged": true,
+      "test_unchanged": true,
+      "log_hash_matches": true,
+      "source_hashes_match_recorded_checkout": true,
+      "baseline_guard_error_lines": 0
+    }
+  },
+  "main_harness": {
+    "proof/baseline": {
+      "summary_sha256": "433b9d1b9cf61ddabe43114214fdd3755ae9ad2d9906ac1cafdee57862d20ff9",
+      "recorded_counts": {
+        "cases": 2,
+        "processes": 4,
+        "assertions": 66,
+        "passed": 64,
+        "failed": 2,
+        "execution_errors": 0
+      },
+      "recomputed_counts": {
+        "cases": 2,
+        "processes": 4,
+        "assertions": 66,
+        "passed": 64,
+        "failed": 2,
+        "execution_errors": 0
+      },
+      "counts_match": true,
+      "child_assertions": 60,
+      "cross_process_assertions": 6,
+      "script_sha256": "5b2a958c949bd7a5d759b6dee6e2d66af1deeafb1b74e3171ff955dc61fbf31d",
+      "launcher_exits": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "main_exits": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "all_completed": true,
+      "callback_errors": 0,
+      "guarded_external_calls": 0,
+      "source_hashes_match_recorded_checkout": true,
+      "source_before_after_equal": true,
+      "summary_results_match_raw": true,
+      "per_case": [
+        {
+          "case": "unknown_b",
+          "checks": 33,
+          "passed": 31,
+          "failed": 2
+        },
+        {
+          "case": "known_b",
+          "checks": 33,
+          "passed": 33,
+          "failed": 0
+        }
+      ]
+    },
+    "entrypoint/baseline": {
+      "summary_sha256": "7bdaf77f1033eb560fc7c3515806162a3b1a6b0721b4d07c00d0e31caf218f3d",
+      "recorded_counts": {
+        "cases": 10,
+        "processes": 20,
+        "assertions": 341,
+        "passed": 303,
+        "failed": 38,
+        "execution_errors": 0
+      },
+      "recomputed_counts": {
+        "cases": 10,
+        "processes": 20,
+        "assertions": 341,
+        "passed": 303,
+        "failed": 38,
+        "execution_errors": 0
+      },
+      "counts_match": true,
+      "child_assertions": 311,
+      "cross_process_assertions": 30,
+      "script_sha256": "b2db6543cb4d61d7647988a0dd2cec2d096c5cf445138891006a540cff90ad35",
+      "launcher_exits": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "main_exits": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "all_completed": true,
+      "callback_errors": 0,
+      "guarded_external_calls": 0,
+      "source_hashes_match_recorded_checkout": true,
+      "source_before_after_equal": true,
+      "summary_results_match_raw": true,
+      "per_case": [
+        {
+          "case": "b_only",
+          "checks": 35,
+          "passed": 28,
+          "failed": 7
+        },
+        {
+          "case": "unaged_ab",
+          "checks": 35,
+          "passed": 29,
+          "failed": 6
+        },
+        {
+          "case": "mixed_ab",
+          "checks": 35,
+          "passed": 29,
+          "failed": 6
+        },
+        {
+          "case": "empty_a",
+          "checks": 34,
+          "passed": 29,
+          "failed": 5
+        },
+        {
+          "case": "shared_unaged_ab",
+          "checks": 36,
+          "passed": 30,
+          "failed": 6
+        },
+        {
+          "case": "known_b",
+          "checks": 35,
+          "passed": 35,
+          "failed": 0
+        },
+        {
+          "case": "malformed_b",
+          "checks": 35,
+          "passed": 35,
+          "failed": 0
+        },
+        {
+          "case": "omitted_a",
+          "checks": 28,
+          "passed": 28,
+          "failed": 0
+        },
+        {
+          "case": "mixed_failure",
+          "checks": 38,
+          "passed": 30,
+          "failed": 8
+        },
+        {
+          "case": "cancel_a",
+          "checks": 30,
+          "passed": 30,
+          "failed": 0
+        }
+      ]
+    },
+    "entrypoint/repaired": {
+      "summary_sha256": "fa83424d99864e3fd702a39386b001e699622cb8336bd7c01db2ce06c77075cd",
+      "recorded_counts": {
+        "cases": 10,
+        "processes": 20,
+        "assertions": 341,
+        "passed": 341,
+        "failed": 0,
+        "execution_errors": 0
+      },
+      "recomputed_counts": {
+        "cases": 10,
+        "processes": 20,
+        "assertions": 341,
+        "passed": 341,
+        "failed": 0,
+        "execution_errors": 0
+      },
+      "counts_match": true,
+      "child_assertions": 311,
+      "cross_process_assertions": 30,
+      "script_sha256": "b2db6543cb4d61d7647988a0dd2cec2d096c5cf445138891006a540cff90ad35",
+      "launcher_exits": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "main_exits": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "all_completed": true,
+      "callback_errors": 0,
+      "guarded_external_calls": 0,
+      "source_hashes_match_recorded_checkout": true,
+      "source_before_after_equal": true,
+      "summary_results_match_raw": true,
+      "per_case": [
+        {
+          "case": "b_only",
+          "checks": 35,
+          "passed": 35,
+          "failed": 0
+        },
+        {
+          "case": "unaged_ab",
+          "checks": 35,
+          "passed": 35,
+          "failed": 0
+        },
+        {
+          "case": "mixed_ab",
+          "checks": 35,
+          "passed": 35,
+          "failed": 0
+        },
+        {
+          "case": "empty_a",
+          "checks": 34,
+          "passed": 34,
+          "failed": 0
+        },
+        {
+          "case": "shared_unaged_ab",
+          "checks": 36,
+          "passed": 36,
+          "failed": 0
+        },
+        {
+          "case": "known_b",
+          "checks": 35,
+          "passed": 35,
+          "failed": 0
+        },
+        {
+          "case": "malformed_b",
+          "checks": 35,
+          "passed": 35,
+          "failed": 0
+        },
+        {
+          "case": "omitted_a",
+          "checks": 28,
+          "passed": 28,
+          "failed": 0
+        },
+        {
+          "case": "mixed_failure",
+          "checks": 38,
+          "passed": 38,
+          "failed": 0
+        },
+        {
+          "case": "cancel_a",
+          "checks": 30,
+          "passed": 30,
+          "failed": 0
+        }
+      ]
+    }
+  },
+  "issues": [],
+  "definitive_harness_unchanged": true,
+  "definitive_assertion_names_and_order_unchanged": true,
+  "smoke": {
+    "checks": 16,
+    "passed": 16,
+    "callback_errors": {
+      "count": 0,
+      "distinct": []
+    },
+    "command_exit_code": 0,
+    "scope": "Saved synthetic/offscreen source smoke record; no native/updater/live-booking claim. Command record does not itself capture cwd/source hashes; source identity is independently matched by final aggregate and main harness records."
+  },
+  "final_preservation": {
+    "path": "/workspace/scratch/golfhub-20261204-final-review/final-preservation.json",
+    "sha256": "ad2ba106f2881ed034773178f9f6cb24dc124897b8cabe34417e5216a1b17311"
+  }
+}

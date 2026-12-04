@@ -148,10 +148,11 @@ def make_live_snapshot(date_str: str, hole_type: str, results: list[dict[str, An
     # Compare with the full clock, not the second-rounded publication time.
     previous = _previous_for_live_snapshot(previous, incoming, datetime.now(timezone.utc))
     merged = merge_snapshots(previous, incoming)
-    # A falsy carried time would inherit the new envelope time on the next read.
-    # Decline this best-effort save rather than invent freshness or lose old data.
+    # The merge materializes known course times before this local save. Keep an
+    # unknown overall age while any carried course has no time, so it cannot
+    # inherit this write's time on reload and fresh results still remain durable.
     if any(not result.get("checked_at") for result in merged["results"]):
-        raise ValueError("Cannot preserve an unknown course observation time")
+        merged["generated_at"] = None
     return validate_snapshot(merged, date_str, hole_type)
 
 
