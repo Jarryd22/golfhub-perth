@@ -239,20 +239,38 @@ class CachedStartupTests(unittest.TestCase):
         self.assertEqual(self.path.read_bytes(), saved_bytes)
         self.assertEqual(fresh, original_fresh)
 
-    def test_unknown_carried_age_leaves_saved_bytes_while_live_results_remain_visible(self):
+    def test_unknown_carried_age_keeps_fresh_results_and_honest_age_after_reload(self):
         previous = self.snapshot(self.result(site_name="Maylands",
                                              decorated_rows=[{"time": "8:00 am", "minutes": 480, "spots": 4}]))
         previous["generated_at"] = None
         self.write_raw(previous)
-        original = self.path.read_bytes()
+        original = deepcopy(previous)
         self.window.context = self.window.params()
         fresh = self.result(decorated_rows=[{"time": "9:00 am", "minutes": 540, "spots": 4}])
+        original_fresh = deepcopy(fresh)
         self.window.scan_finished([fresh], False)
-        self.assertEqual(self.path.read_bytes(), original)
-        self.assertEqual(cache.load_local_snapshot(self.date, "18"), previous)
+        saved = cache.load_local_snapshot(self.date, "18")
+        courses = {result["site_name"]: result for result in saved["results"]}
+        self.assertEqual(courses["Araluen"]["decorated_rows"], fresh["decorated_rows"])
+        self.assertTrue(courses["Araluen"].get("checked_at"))
+        self.assertEqual(courses["Maylands"], dict(previous["results"][0], checked_at=None))
         self.assertEqual(self.window.last_results, [fresh])
         self.assertEqual(self.headline(), "1 matching time")
         self.assertEqual(self.window.header_status.text(), "LIVE RESULTS / UPDATED NOW")
+        self.assertEqual(previous, original)
+        self.assertEqual(fresh, original_fresh)
+        self.window.context["sites"].append(next(site for site in self.window.sites if site.name == "Maylands"))
+        saved_bytes = self.path.read_bytes()
+        with patch.object(self.window, "search_live", side_effect=AssertionError("Saved observations remain usable")):
+            self.window.cache_finished({self.date: None})
+        cards = {card.result["site_name"]: card for card in self.window.results_body.findChildren(ui.ResultCard)}
+        self.assertEqual([row["minutes"] for row in cards["Araluen"].rows], [540])
+        self.assertEqual([row["minutes"] for row in cards["Maylands"].rows], [480])
+        self.assertIn("Last checked less than a minute ago", [label.text() for label in cards["Araluen"].findChildren(QLabel)])
+        self.assertIn("Snapshot time unavailable", [label.text() for label in cards["Maylands"].findChildren(QLabel)])
+        self.assertEqual(self.headline(), "2 matching times")
+        self.assertEqual(self.window.header_status.text(), "SAVED CACHE / SAVED EARLIER")
+        self.assertEqual(self.path.read_bytes(), saved_bytes)
 
     def test_current_live_empty_result_does_not_revive_future_rows_on_offline_reload(self):
         now = datetime.now(timezone.utc)

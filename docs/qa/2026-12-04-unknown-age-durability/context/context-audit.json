@@ -1,0 +1,297 @@
+{
+  "schema_version": 1,
+  "status": "complete",
+  "recorded_at_utc": "2026-12-04T00:41:16.534865+00:00",
+  "scope": "Read-only current GitHub branch/draft/issue and updater release metadata, immutable-source comparison and known-path preservation. No tests, runtime import, provider/cache health audit, CI polling or mutation. Local work began after parent confirmed executor ready.",
+  "source_observation_start_utc": "2026-12-04T00:38:54.706Z",
+  "source_observation_end_utc": "2026-12-04T00:38:55.927Z",
+  "main": "25de15b65af6f9dcad4a4d13788fb87ab976df31",
+  "branch_count": 44,
+  "non_data_source_ref_count": 42,
+  "open_PR_count": 37,
+  "open_drafts": 37,
+  "draft_numbers": [
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21,
+    22,
+    23,
+    24,
+    25,
+    26,
+    27,
+    28,
+    29,
+    30,
+    31,
+    32,
+    33,
+    34,
+    35,
+    36,
+    37,
+    38,
+    39
+  ],
+  "open_non_PR_issues": 0,
+  "PR39": {
+    "number": 39,
+    "head": "ee36f4413338b01c43fc357c00f77c37422c027d",
+    "head_ref": "fix/desktop-cache-coverage-20261203",
+    "base": "76fc9fa666e50c76e2f1c14b3318de6f896b2090",
+    "base_ref": "fix/desktop-future-observation-20261202",
+    "draft": true,
+    "state": "open",
+    "merged": false,
+    "merge_commit_sha": "536d9cf271c4d81e080656a98a0270f199a174c9",
+    "title": "Clarify missing course coverage in cached desktop searches",
+    "url": "https://github.com/Jarryd22/golfhub-perth/pull/39"
+  },
+  "correct_next_base": "ee36f4413338b01c43fc357c00f77c37422c027d",
+  "comparison_to_Dec3_initial_inventory": {
+    "new_branches": [
+      {
+        "name": "fix/desktop-cache-coverage-20261203",
+        "sha": "ee36f4413338b01c43fc357c00f77c37422c027d"
+      }
+    ],
+    "removed_branches": [],
+    "changed_existing_branches": [
+      {
+        "name": "news",
+        "before": "863b0e5ead443453da8a87c7809ab13234943dfd",
+        "after": "492573ddb0af9443e2e9ecc696d30a4b93efd9af"
+      },
+      {
+        "name": "cache",
+        "before": "0ceb35ad54e1918d9a1c145aaa8a7a2ffd040c4d",
+        "after": "9b22e7b8a22dd92514f479176fab190e70e90ab6"
+      }
+    ],
+    "unchanged_existing_source_ref_count": 41,
+    "new_PRs": [
+      {
+        "number": 39,
+        "title": "Clarify missing course coverage in cached desktop searches",
+        "url": "https://github.com/Jarryd22/golfhub-perth/pull/39",
+        "state": "open",
+        "draft": true,
+        "head": "ee36f4413338b01c43fc357c00f77c37422c027d",
+        "head_ref": "fix/desktop-cache-coverage-20261203",
+        "base": "76fc9fa666e50c76e2f1c14b3318de6f896b2090",
+        "base_ref": "fix/desktop-future-observation-20261202",
+        "updated_at": "2026-12-03T01:00:02Z"
+      }
+    ],
+    "changed_existing_PRs": [],
+    "unchanged_existing_PRs": 36,
+    "comparison_note": "Prior metadata uses head/base objects; current compact metadata uses SHA strings. Comparisons normalize both to SHA values."
+  },
+  "comparison_to_Dec3_final_publication": {
+    "PR39_head_matches": true,
+    "main_unchanged": true,
+    "newer_competing_branch_or_PR": false
+  },
+  "candidate_scope": "No newer competing branch or PR. All 41 prior non-data source heads are unchanged. Expected new PR39 changes only Qt coverage presentation and leaves shared_cache byte-identical to PR38. Existing PR37 subset merge and PR38 future-prior filtering retain fail-closed rejection of falsy checked_at; PR39 coverage wording does not change save durability. The distinct confirmed prior gap is failure to persist newly successful A when carried B has wholly unknown age, not loss of B.",
+  "candidate_source_record": {
+    "path": "unknown-age-durability-source.json",
+    "sha256": "62e1d3fceaec4ae0442693e60588ac553dd784150e02a8fcc1c6da2ae46dbb01"
+  },
+  "prior_report_references": [
+    {
+      "path": "/workspace/golfhub-20261203/docs/QA_CHECKLIST.md",
+      "sha256": "359264c56932224c6ff766fddb996d1698fa24d8c39f12b81f021687b0c0a1a2",
+      "relevant_lines": [
+        {
+          "line": 25,
+          "text": "| Freshness | Distinguish publication time from each course's observation time. Cached cards use explicit check versus snapshot-update wording, unknown/future times and existing saved-result markers; direct links make no observation claim. Stale fallback remains marked stale after republication. A selected-course live refresh preserves other saved courses. Failed refresh retains usable data with a warning. A valid shared download remains usable if saving locally raises OSError; label it shared data, preserve existing saved bytes and do not imply offline durability. |"
+        },
+        {
+          "line": 26,
+          "text": "| Empty/error/offline | Distinguish no matching times, provider error, unreleased calendar, missing date cache and network outage. Official links and recovery guidance remain usable. Check saved-cache offline and no-cache offline separately. Missing/non-string course identities must be rejected before rendering or saving; invalid shared data preserves usable saved bytes. Optional unknown age metadata must not hide valid rows or prevent the scheduled refresh; preserve bytes and show an unknown-age label. Inject cache-executor setup/submission/iteration failures: emit completion once, retain collected snapshots, and reach existing saved/single/multi-date recovery. Do not equate exception handling with a hung-future timeout fix. |"
+        },
+        {
+          "line": 75,
+          "text": "See the [cached-course coverage report](qa/2026-12-03-cache-coverage/REPORT.md). The primary unknown-age B hypothesis passes **130/130 assertions before and after**, four cases/eight real app processes each: omitted B survives normal close/offline restart with its original row and unknown age. Fresh A remains non-durable in the existing conservative-save edge; no timestamp redesign was made. Following the requested fallback, a cold A-only save then offline B search reproduces an unqualified zero despite missing B observations. A cache-only coverage count now qualifies single/multi-date summaries and lazy bodies without synthesizing data or altering save/merge/BOOK behavior."
+        },
+        {
+          "line": 81,
+          "text": "**Still open:** unknown-age new-subset durability, age for observed courses without cards, idle aging, non-exact clock ordering, multi-process writes, canonical integration and historical Windows cache_close. Original dirty14 and six prior clean worktrees remain preserved. No docs-only publication retry."
+        },
+        {
+          "line": 91,
+          "text": "**Still open:** unknown-age subset durability, non-exact/future-incoming ordering, missing/no-card coverage, idle aging, multi-process writes, canonical integration and historical Windows cache_close. Future means relative to the desktop clock, not proof of data corruption. Original dirty14 and five prior clean worktrees are preserved. No denied route or docs-only publication retry."
+        },
+        {
+          "line": 99,
+          "text": "**Explicit limits:** falsy unknown carried age declines the save and preserves old bytes; the fresh live subset is not durable in that edge case. Existing future-prior ordering can retain a future-dated row over a current checked-empty result; its future label remains. Missing/no-card coverage, idle aging, multi-process writers, canonical integration and historical Windows cache_close remain open. No per-course circuit-skip shape exists in inspected desktop source; omission/whole-scan cancellation/failure are the tested controls, not real service execution."
+        },
+        {
+          "line": 113,
+          "text": "See the [course-identity report](qa/2026-11-29-course-identity/REPORT.md). Exact PR34 accepts list/object course names that interrupt real initial rendering or allow a malformed download to overwrite usable saved bytes. Reusing the runtime contract's string-identity guard at the desktop validation boundary restores existing startup/saved recovery. Missing/null rows, nested-row guards, save-failure handling and unknown-age labels remain intact; no bundle wholesale replacement or public DTO conversion is made."
+        },
+        {
+          "line": 129,
+          "text": "**Retained failures/uncertainty:** baseline metadata errors; an intermediate new-test range-context expectation failed once (19 pass/one fail) and was corrected to the existing full-range plus per-day URL contract. The early lazy-handler interception correction preceded repaired execution. Recovery-journey JSON/log is complete, but its launcher exit-status field was not retained; this is not an unqualified process-exit claim. **Inspection only:** 36 source refs/25 preserved files show no competing formatter fix; metadata/releases/workflows unchanged. **Not performed:** installed devices, natural corruption incidence, live provider/cache/weather/booking/hold/delivery, updater/signatures, clipboard/native accessibility/performance. Unknown age is not freshness proof; naive-timezone interpretation, historical Windows cache_close, modal focus and canonical integration remain unresolved. No denied route or docs-only publication retried."
+        },
+        {
+          "line": 279,
+          "text": "See the [missing-date cache-state report](qa/2026-10-27-cache-availability/REPORT.md). Recovered October 22 partial work is preserved and completed on a new draft stacked on unchanged #15. Test a partial multi-date search separately from fully cached empty results: a missing date must say **Availability not checked**, provide retry/single-date Refresh Live guidance and retain its state when expanded after pending filters change. Summary/status match counts cover **loaded days**. Saved-device fallback is loaded; absent snapshots remain unknown. Keep official links deduplicated, and preserve loaded provider-error/unreleased-calendar cards and all-missing recovery."
+        }
+      ]
+    },
+    {
+      "path": "/workspace/golfhub-20261203/docs/IMPROVEMENT_BACKLOG.md",
+      "sha256": "3fc602cc51cd9c7c8e34ab1edcc957d00818f051b457b281db630cc664932cb3",
+      "relevant_lines": [
+        {
+          "line": 3,
+          "text": "Updated 3 December 2026: [cached-course coverage](qa/2026-12-03-cache-coverage/REPORT.md). The primary unknown-age B restart hypothesis passes 130/130 before/after; fresh A non-durability remains a separate known limitation. A distinct cold A-only save \u2192 offline unobserved B search falsely reports zero; a cache-only presentation count now distinguishes absent selected integrated courses from explicit empty/error results, preserving raw data, save/merge, age and BOOK context. Thirteen new regressions and 438 aggregate tests pass. Missing identities are addressed; observed no-card age, idle aging, unknown-age durability, canonical integration and historical Windows diagnosis remain open."
+        },
+        {
+          "line": 5,
+          "text": "Updated 2 December 2026: [desktop clock-skew recovery](qa/2026-12-02-clock-skew/REPORT.md). The documented PR37 future-prior edge is confirmed through two actual app live saves with a controlled clock correction: a current empty result resurrects the earlier BOOK row offline. A 19-line desktop-only eligibility/time filter before the unchanged merge repairs it; frozen main assertions improve 152/186 to 186/186 and 425 aggregate tests pass. Failure/omission, valid newer prior history, per-course versus publication time, independent date/round files and raw context remain protected. Non-exact/global/shared ordering, unknown-age durability, missing/no-card/idle coverage, canonical integration and historical Windows timeout remain open."
+        },
+        {
+          "line": 7,
+          "text": "Updated 1 December 2026: [live subset persistence](qa/2026-12-01-subset-cache/REPORT.md). The known overwrite is reverified on exact PR36 and repaired by a narrow compatible live-save adapter using the exact preserved merge function. Frozen real-main assertions improve 139/174 to 174/174; 17 pure and two new Qt methods yield 416 aggregate passes. Unqueried observations retain their rows/time/dated links; checked-empty, error fallback and cancellation remain distinct. Unknown carried age conservatively preserves the old file rather than inventing freshness; future-prior ordering remains unchanged. Hidden/no-card coverage, idle aging, multi-process coordination, canonical integration and historical Windows timeout remain unresolved."
+        },
+        {
+          "line": 9,
+          "text": "Updated 30 November 2026: [course observation-age presentation](qa/2026-11-30-course-observation-age/REPORT.md). The known carried-course age gap is reverified on exact PR35 and repaired with a narrow display adapter using preserved timestamp helpers. Four actual-main age failures become 86/86 passing assertions; seven added Qt and 13 pure methods yield 397 aggregate passes. Explicit checks, publication-only times, stale markers and unknown/future times are distinguished without changing raw results, BOOK context, counts or saving. Subset overwrite, no-card coverage, idle aging, canonical integration and historical Windows timeout remain open."
+        },
+        {
+          "line": 15,
+          "text": "Updated 21 November 2026: [cache-age metadata recovery](qa/2026-11-21-cache-age/REPORT.md). Exact PR33 accepts valid-row snapshots whose non-string age metadata then aborts startup rendering and refresh scheduling. A one-line guard preserves usable rows with existing unknown-age wording. Five added regressions, 20 focused/366 aggregate passes and seven recovered startup cases; separate mixed-state recovery records 43 assertions. An incorrect range-context test expectation and its failed run are preserved. Natural corruption incidence, native devices, historical Windows timeout, modal focus and canonical integration remain unverified/unresolved."
+        },
+        {
+          "line": 25,
+          "text": "Updated 13 November 2026: [cache-persistence report](qa/2026-11-13-cache-persistence/REPORT.md). Exact PR29 discards valid downloaded snapshots after local-save OSError, producing previous-data/live/missing-date fallback. A save-only guard preserves validated in-memory shared data; six new regressions, 21 focused and 330 aggregate tests pass. Existing saved bytes and invalid/transport handling remain intact. No offline durability, actual disk failure, native behavior or historical Windows diagnosis is claimed; canonical integration remains pending."
+        },
+        {
+          "line": 65,
+          "text": "| P2 | Keep usable cache rows when optional age metadata is malformed | Exact PR33 actual JSON/initial-timer probe: int/bool/list/object age values cause four AttributeError callbacks, no saved summary and no shared-refresh scheduling; 61 audited formatter copies lack a type guard. | Saved/offline results and automatic recovery remain usable while age is honestly unknown. | **Repair prepared November 21, based on #33**, with one guard, five regressions and 366 aggregate passes. Valid/invalid-string/naive timestamp behavior and payload bytes preserved. No natural producer incident claimed; native/canonical integration and broader freshness policy remain separate. Small. |"
+        },
+        {
+          "line": 67,
+          "text": "| P1 | Reject malformed cache course identities before render/save | Exact PR34 list/object identities cause four actual-main callback TypeErrors, interrupt shared startup or overwrite usable saved bytes; duplicate audit finds no desktop guard. | Recover startup and retain offline data after invalid downloads. | **Repaired in 29 November draft stacked on PR34** by reusing the existing archived string guard, preserving desktop row contracts. Ten pure plus one Qt regression methods; 377 aggregate passes and 35/35 main assertions. Non-string/missing names reject the whole payload; unknown/empty strings remain supported. Native/canonical integration still pending. Small. |"
+        },
+        {
+          "line": 83,
+          "text": "| P1 | Reconcile per-course freshness and subset-cache preservation | Nov27 real-main checks confirm subset overwrite; Nov28 verified archived helpers; Nov30 repaired card-age presentation. Dec1 exact PR36 again loses saved B after A-only live refresh; frozen probe 139/174 assertions passes before repair. | Retain offline results and show their original age after refreshing a subset. | **Display repaired in PR36; live-save subset adapter repaired in the December 1 draft stacked on PR36.** Exact helper reuse, 174/174 entrypoint assertions and 416 aggregate tests pass. Current validation, shared-download replacement and live error/BOOK behavior remain. Unknown carried age declines saving the new subset; global future-prior ordering is preserved; the December 2 draft adds a narrow desktop exception for current successful exact responses replacing matched prior observations ahead of the desktop clock (186/186 main assertions, 425 aggregate passes). The December 3 draft separately qualifies missing selected-course identities in cached views (438 aggregate passes); unknown-age B survives restart honestly (130/130), while fresh A durability remains limited. Review metadata/durability edges, observed no-card age and idle aging separately; no runtime schema transplant or whole-stack integration. Medium. |"
+        }
+      ]
+    },
+    {
+      "path": "/workspace/golfhub-20261203/docs/qa/2026-12-03-cache-coverage/REPORT.md",
+      "sha256": "cbcef6099e58b14c75adf487bcd6003e3ef382d49e5f5a60753a26ca6db0b91a",
+      "relevant_lines": [
+        {
+          "line": 3,
+          "text": "The primary unknown-age restart hypothesis did **not** reproduce on exact PR38 (`76fc9fa666e50c76e2f1c14b3318de6f896b2090`). Four cases, each using a writer and independent reader through `app.qt_golfhub_app.main()`, passed 130/130 assertions. Unknown-age B retains its saved row and \u201cSnapshot time unavailable\u201d label after an A-only successful refresh, normal window close and offline restart. The existing conservative guard declines the complete write, so fresh A is usable immediately but not durable in that case. This known limitation is not a new B-loss or false-freshness defect. Known-age and truthy malformed-age B controls persist fresh A; cancellation preserves the old file. The same frozen probe passes 130/130 after this change."
+        },
+        {
+          "line": 11,
+          "text": "The change is confined to desktop presentation. Raw results, date/round/group/time/BOOK context, observation labels, save/merge/validation behavior, archive, provider/weather source and workflows are unchanged. Direct-link providers are excluded from integrated-coverage counts; direct render callers without cache metadata keep their existing contract. No hidden/idle age behavior or unknown-time representation redesign is included."
+        },
+        {
+          "line": 17,
+          "text": "| Unknown-age restart, four cases/eight processes | 130/130 | 130/130 |"
+        },
+        {
+          "line": 49,
+          "text": "No installed Windows/Android UI, native focus/scaling/accessibility/resume, real browser association, live provider/booking/forecast correctness, notification delivery, updater/assets or performance benchmark was tested. The offscreen screenshots assess only the rendered Linux source fixture. Unknown-age fresh-subset durability, idle aging, age for existing observations without a card, non-exact clock ordering, multi-process writes, canonical release integration and historical Windows lifecycle diagnosis remain open. No merge, deploy, release, manual/production dispatch, security/credential change, spending, third-party contact or denied-route retry occurred."
+        }
+      ]
+    },
+    {
+      "path": "/workspace/golfhub-20261203/docs/qa/2026-12-03-cache-coverage/restart/NAMED-FINAL.md",
+      "sha256": "15ffe0be43f5700935412be4452956c367a48050b345ab54dfbc8ca9e9c12c99",
+      "relevant_lines": [
+        {
+          "line": 5,
+          "text": "Unknown B still survives normal close and a separate offline application process with its dated saved row and unavailable-age label. Fresh A still does not persist when B has no usable time, preserving the known conservative-save limitation. Known-age and truthy malformed-age controls still permit A persistence, while cancellation preserves prior bytes. All dated URL, captured date/round/group/time and accessibility assertions pass without executing BOOK."
+        }
+      ]
+    }
+  ],
+  "update_repositories": {
+    "record": "update-repos.json",
+    "sha256": "2ee23ceb0e6415a93a630b3e951e34b1e34cacb520893f60061508f22148235b",
+    "observed_summary": "Both default heads, README-only trees/blob identities and selected repository/latest/list release metadata unchanged. Windows designatedlatest v5.1.17; Android designatedlatest android-v0.1.19, older0.1.8 first-listed only. Metadata-only; no asset fetch or updater/device execution."
+  },
+  "preservation": {
+    "record": "local-preservation.json",
+    "sha256": "32d81f5a86db8a78c6d0cea65e320e33957a12a42da6e5bfa14cb80fc0b907f2",
+    "original_HEAD_status_14files_unchanged": true,
+    "prior7clean_exact": true,
+    "five_workflows_unchanged": true,
+    "archive_sha256": "63d7b944607ff8ce29f293adb64d647cbb6636f227da63971c0c1a181cfdaf30",
+    "archive_members": 16
+  },
+  "instructions": {
+    "command": [
+      "rg",
+      "--files",
+      "--hidden",
+      "--no-ignore",
+      "-g",
+      "AGENTS.md",
+      "-g",
+      "SKILL.md",
+      "/workspace/golfhub-20261203",
+      "/workspace/.agents",
+      "/workspace/.codex"
+    ],
+    "exit_code": 1,
+    "matches": [],
+    "stderr": "",
+    "workspace_AGENTS_exists": false,
+    "resolved_named_guides": "Parent explicitly resolved missing guide prerequisite on November27; not reopened."
+  },
+  "workflow_scope": "All five bytes unchanged from PR38/PR39. Prior-reviewed normal fix/desktop-* branch runs desktop push+PR/cachePR only; production main-push/schedule/manual triggers unchanged. No trigger executed here.",
+  "prior_evidence_not_rerun": "PR39 438-test aggregate and real-main coverage232 plus restart130 are previous records. Restart diagnostics deliberately preserve fail-closed unknown-age behavior and do not prove freshA durability. No current native, booking, notification, production or CI execution claim.",
+  "remaining_limits": [
+    "Fresh successful A is not durably saved when merged carried B checked_at is falsy; B remains stored and available offline with unknown age. No repair selected or implemented by this auditor.",
+    "Historical Windows cache_close timeout remains unresolved.",
+    "Canonical desktop/mobile/runtime/release integration remains pending.",
+    "Current metadata is not installed Windows/Android updater or live-service verification."
+  ],
+  "pagination": {
+    "per_page": 100,
+    "branches_complete": true,
+    "open_prs_complete": true,
+    "open_issues_complete": true
+  },
+  "restrictions_respected": [
+    "No denied production workflow-history endpoint retry or reroute",
+    "No restricted manifest asset or restricted temporary-directory reads",
+    "No docs-only PR retry",
+    "No encoded branch-endpoint retries",
+    "No provider, cache-watch, notification or live-booking calls",
+    "No tests, app imports, source edits, remote writes, merge, deployment, release, dispatch, security/credential changes, force push, spending or outreach"
+  ],
+  "failed_actions": [],
+  "denials": [],
+  "blockers": [],
+  "audit_notes": [
+    "Comparison normalized prior nested head/base objects to SHA strings before final comparison; no remote change was implied by that schema difference.",
+    "Initial large console outputs truncated display only; source evidence remained saved, with no refetch needed."
+  ]
+}

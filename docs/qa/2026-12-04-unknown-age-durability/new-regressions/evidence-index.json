@@ -1,0 +1,69 @@
+{
+  "stages": {
+    "baseline": {
+      "source_head": "ee36f4413338b01c43fc357c00f77c37422c027d",
+      "test_sha256": "e69da23f1fc643539979861a5347d191c90851822fa278b980a7fcd5782fb7da",
+      "source_shared_cache_sha256": "f06a0fcaec318dd223013de7bee6d9328d0df3131899a82f9b5b15bf707652ac",
+      "run": 10,
+      "passed_methods": 4,
+      "assertion_failures": 0,
+      "errors": 14,
+      "skipped": 0,
+      "subtests_executed": 23,
+      "passed_subtests": 13,
+      "exit_code": 1,
+      "summary_sha256": "d75ba71bfdda241791dc6e02d6ecfca668c759bb092d7e2351130cad1008ed6e",
+      "source_files_changed": [],
+      "test_unchanged": true
+    },
+    "repaired": {
+      "source_head": "ee36f4413338b01c43fc357c00f77c37422c027d",
+      "test_sha256": "e69da23f1fc643539979861a5347d191c90851822fa278b980a7fcd5782fb7da",
+      "source_shared_cache_sha256": "def5f584ac488c9bfac06509502692d301ee36d91b21db59307e1e3cc71eb483",
+      "run": 10,
+      "passed_methods": 10,
+      "assertion_failures": 0,
+      "errors": 0,
+      "skipped": 0,
+      "subtests_executed": 25,
+      "passed_subtests": 25,
+      "exit_code": 0,
+      "summary_sha256": "e9ac80707ce1b29026738075b39a1ca64c7978711834f2e3a88a9448c7a37963",
+      "source_files_changed": [],
+      "test_unchanged": true
+    },
+    "baseline-final": {
+      "source_head": "ee36f4413338b01c43fc357c00f77c37422c027d",
+      "test_sha256": "f45e72870cdb5eb1fa749f31619ea180de56458681c28edf676183812934ea66",
+      "source_shared_cache_sha256": "f06a0fcaec318dd223013de7bee6d9328d0df3131899a82f9b5b15bf707652ac",
+      "run": 10,
+      "passed_methods": 4,
+      "assertion_failures": 0,
+      "errors": 14,
+      "skipped": 0,
+      "subtests_executed": 23,
+      "passed_subtests": 13,
+      "exit_code": 1,
+      "summary_sha256": "3a069f8f5362779c0529f80ffc391e3a5a6b231b85e23f098afc82b26aeb6eae",
+      "source_files_changed": [],
+      "test_unchanged": true
+    },
+    "repaired-final": {
+      "source_head": "ee36f4413338b01c43fc357c00f77c37422c027d",
+      "test_sha256": "f45e72870cdb5eb1fa749f31619ea180de56458681c28edf676183812934ea66",
+      "source_shared_cache_sha256": "def5f584ac488c9bfac06509502692d301ee36d91b21db59307e1e3cc71eb483",
+      "run": 10,
+      "passed_methods": 10,
+      "assertion_failures": 0,
+      "errors": 0,
+      "skipped": 0,
+      "subtests_executed": 25,
+      "passed_subtests": 25,
+      "exit_code": 0,
+      "summary_sha256": "dfc8902b754c5076c50b91bffb2fcce0e3f29b6d6b1aedb700570caabfa68bba",
+      "source_files_changed": [],
+      "test_unchanged": true
+    }
+  },
+  "workspace_test_equals_scratch": true
+}

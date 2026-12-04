@@ -1,0 +1,39 @@
+{
+  "new_branches": [
+    {
+      "name": "fix/desktop-cache-coverage-20261203",
+      "sha": "ee36f4413338b01c43fc357c00f77c37422c027d"
+    }
+  ],
+  "removed_branches": [],
+  "changed_existing_branches": [
+    {
+      "name": "news",
+      "before": "863b0e5ead443453da8a87c7809ab13234943dfd",
+      "after": "492573ddb0af9443e2e9ecc696d30a4b93efd9af"
+    },
+    {
+      "name": "cache",
+      "before": "0ceb35ad54e1918d9a1c145aaa8a7a2ffd040c4d",
+      "after": "9b22e7b8a22dd92514f479176fab190e70e90ab6"
+    }
+  ],
+  "unchanged_existing_source_ref_count": 41,
+  "new_PRs": [
+    {
+      "number": 39,
+      "title": "Clarify missing course coverage in cached desktop searches",
+      "url": "https://github.com/Jarryd22/golfhub-perth/pull/39",
+      "state": "open",
+      "draft": true,
+      "head": "ee36f4413338b01c43fc357c00f77c37422c027d",
+      "head_ref": "fix/desktop-cache-coverage-20261203",
+      "base": "76fc9fa666e50c76e2f1c14b3318de6f896b2090",
+      "base_ref": "fix/desktop-future-observation-20261202",
+      "updated_at": "2026-12-03T01:00:02Z"
+    }
+  ],
+  "changed_existing_PRs": [],
+  "unchanged_existing_PRs": 36,
+  "comparison_note": "Prior metadata uses head/base objects; current compact metadata uses SHA strings. Comparisons normalize both to SHA values."
+}

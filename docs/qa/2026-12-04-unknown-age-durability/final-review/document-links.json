@@ -1,0 +1,102 @@
+[
+  {
+    "source": "REPORT.md",
+    "target": "entrypoint/REPORT.md",
+    "exists": true
+  },
+  {
+    "source": "REPORT.md",
+    "target": "entrypoint/counts.json",
+    "exists": true
+  },
+  {
+    "source": "REPORT.md",
+    "target": "entrypoint/raw-text-evidence.zip",
+    "exists": true
+  },
+  {
+    "source": "REPORT.md",
+    "target": "entrypoint/archive-manifest.json",
+    "exists": true
+  },
+  {
+    "source": "REPORT.md",
+    "target": "new-regressions/REPORT.md",
+    "exists": true
+  },
+  {
+    "source": "REPORT.md",
+    "target": "validation/final-aggregate.json",
+    "exists": true
+  },
+  {
+    "source": "REPORT.md",
+    "target": "validation/final-aggregate-logs.zip",
+    "exists": true
+  },
+  {
+    "source": "REPORT.md",
+    "target": "validation/smoke-report.json",
+    "exists": true
+  },
+  {
+    "source": "REPORT.md",
+    "target": "source-review/REVIEW.md",
+    "exists": true
+  },
+  {
+    "source": "REPORT.md",
+    "target": "design/RECOMMENDATION.md",
+    "exists": true
+  },
+  {
+    "source": "REPORT.md",
+    "target": "context/context-audit.json",
+    "exists": true
+  },
+  {
+    "source": "REPORT.md",
+    "target": "entrypoint/baseline-fresh-a.png",
+    "exists": true
+  },
+  {
+    "source": "REPORT.md",
+    "target": "entrypoint/repaired-fresh-a.png",
+    "exists": true
+  },
+  {
+    "source": "REPORT.md",
+    "target": "entrypoint/repaired-unknown-b.png",
+    "exists": true
+  },
+  {
+    "source": "REPORT.md",
+    "target": "validation/run-aggregate.py",
+    "exists": true
+  },
+  {
+    "source": "REPORT.md",
+    "target": "validation/existing-regression-evidence.zip",
+    "exists": true
+  },
+  {
+    "source": "REPORT.md",
+    "target": "validation/smoke-text-evidence.zip",
+    "exists": true
+  },
+  {
+    "source": "REPORT.md",
+    "target": "../2026-10-21-midnight/ci-followup/REPORT.md",
+    "exists": true
+  },
+  {
+    "source": "design/RECOMMENDATION.md",
+    "target": "metadata.json",
+    "exists": true
+  },
+  {
+    "source": "source-review/REVIEW.md",
+    "target": "metadata.json",
+    "exists": true
+  }
+]

@@ -1,0 +1,670 @@
+{
+  "schema_version": 1,
+  "reads": [
+    {
+      "url": "https://api.github.com/repos/Jarryd22/golfhub-perth/branches?per_page=100",
+      "observed_at_utc": "2026-12-04T00:38:54.706Z",
+      "isError": false
+    },
+    {
+      "url": "https://api.github.com/repos/Jarryd22/golfhub-perth/pulls?state=open&per_page=100",
+      "observed_at_utc": "2026-12-04T00:38:55.927Z",
+      "isError": false
+    },
+    {
+      "url": "https://api.github.com/repos/Jarryd22/golfhub-perth/issues?state=open&per_page=100",
+      "observed_at_utc": "2026-12-04T00:38:55.737Z",
+      "isError": false
+    },
+    {
+      "url": "https://api.github.com/repos/Jarryd22/golfhub-perth/pulls/39",
+      "observed_at_utc": "2026-12-04T00:38:54.735Z",
+      "isError": false
+    }
+  ],
+  "branches": [
+    {
+      "name": "agent/golfhub-v5-final-20260729",
+      "sha": "da17f97bb41a362dfd6f3c27d8d4f6b05dc5d356"
+    },
+    {
+      "name": "cache",
+      "sha": "9b22e7b8a22dd92514f479176fab190e70e90ab6"
+    },
+    {
+      "name": "docs/qa-20261114",
+      "sha": "78e49768652d59b9ff64b69728c28a4d5e9a6edc"
+    },
+    {
+      "name": "fix/alerts-runtime-integrity-20261026",
+      "sha": "4ce2be23255edc9d7579d8529ef2f7e366c304ca"
+    },
+    {
+      "name": "fix/cache-refresh-heartbeat",
+      "sha": "2942c98afcde252a69dc99d8945ff2a02fec742a"
+    },
+    {
+      "name": "fix/cache-refresh-incomplete-weather",
+      "sha": "cd70fd63bad89bed73b12a60d7c5d14c30c29da6"
+    },
+    {
+      "name": "fix/cache-refresh-provider-circuit",
+      "sha": "cb901e9c601fa4f001ed8110215340a25bd594ec"
+    },
+    {
+      "name": "fix/cache-refresh-resilience",
+      "sha": "f97ef6634b7bd948826baf18358d54aed7e4f10f"
+    },
+    {
+      "name": "fix/cache-refresh-weather-cooldown",
+      "sha": "e84985a713d008301cdef96db7582c420b712d61"
+    },
+    {
+      "name": "fix/cache-refresh-weather-timeouts",
+      "sha": "a5555824cfc5123efcfcc3ca1eae7860855f1d66"
+    },
+    {
+      "name": "fix/cache-refresh-wembley-fallback",
+      "sha": "982c243b7e2645a87ecccedef4d50c93b1ebfc16"
+    },
+    {
+      "name": "fix/cache-refresh-wembley-rendered",
+      "sha": "f1e0eb01170e70eda14cbf7b9030b25de751365d"
+    },
+    {
+      "name": "fix/desktop-booking-context-20261020",
+      "sha": "93d4763451358be608bff06fd0013936af36764c"
+    },
+    {
+      "name": "fix/desktop-browser-handoff-20261120",
+      "sha": "4fe841359f1d0b3e4a261649c286f04d0bfbac54"
+    },
+    {
+      "name": "fix/desktop-cache-age-metadata-20261121",
+      "sha": "0966d186d70a70313697293174010ebb58eff789"
+    },
+    {
+      "name": "fix/desktop-cache-completion-20261112",
+      "sha": "8dff803ebc6e61b1a309d7c17c5277909392f5d2"
+    },
+    {
+      "name": "fix/desktop-cache-course-identity-20261129",
+      "sha": "8198afad08f4cf6297c2a143d37484d44387d09f"
+    },
+    {
+      "name": "fix/desktop-cache-coverage-20261203",
+      "sha": "ee36f4413338b01c43fc357c00f77c37422c027d"
+    },
+    {
+      "name": "fix/desktop-cache-live-handoff-20261117",
+      "sha": "23defe0efec9cd98e31c65af3744d5730a1391d2"
+    },
+    {
+      "name": "fix/desktop-cache-persistence-20261113",
+      "sha": "a3e522b5e2d79856f994fb342a7c6b1253a1143d"
+    },
+    {
+      "name": "fix/desktop-cache-shape-20261030",
+      "sha": "ba1faeae0dc9cf3314e8dc884f79b13e2520d22c"
+    },
+    {
+      "name": "fix/desktop-cache-thread-lifecycle-20261020",
+      "sha": "8b01866f3783d9ef021e114c81c139dede1facc1"
+    },
+    {
+      "name": "fix/desktop-calendar-mouse-20261102",
+      "sha": "bddf4ff537c4e2e5d6d18ab061fa6011cba5430d"
+    },
+    {
+      "name": "fix/desktop-course-controls-20261019",
+      "sha": "6d60354a90d7a32807a3f7867cb9180d449433ce"
+    },
+    {
+      "name": "fix/desktop-course-count-20261108",
+      "sha": "4616694b65bf50d481dfd985b94e0fc213c38f0a"
+    },
+    {
+      "name": "fix/desktop-course-observation-age-20261130",
+      "sha": "305523bffe8d92cb74258269757b8c59e48fc091"
+    },
+    {
+      "name": "fix/desktop-empty-link-guidance-20261106",
+      "sha": "2fa359011391f5307aeb60c0f18ba9370190d77f"
+    },
+    {
+      "name": "fix/desktop-future-observation-20261202",
+      "sha": "76fc9fa666e50c76e2f1c14b3318de6f896b2090"
+    },
+    {
+      "name": "fix/desktop-keyboard-date-selection",
+      "sha": "99057788e335fa8d50e0e353c2ca5613917bf600"
+    },
+    {
+      "name": "fix/desktop-live-button-state-20261105",
+      "sha": "0d09ee3dbbb16b8a2a53851b532e6e59b7c16269"
+    },
+    {
+      "name": "fix/desktop-live-recovery-20261104",
+      "sha": "53cbfd463af717b3e1e7670af1911e0cd11c4714"
+    },
+    {
+      "name": "fix/desktop-matching-course-count-20261028",
+      "sha": "d7da8b8b02f58b319a5db1178a49839ec2a009bd"
+    },
+    {
+      "name": "fix/desktop-missing-cache-20261027",
+      "sha": "62d1b1c569e3a47004ef85eb6de9133054f354d2"
+    },
+    {
+      "name": "fix/desktop-offline-course-links-20261103",
+      "sha": "50ae64a00b4372d1f8c33dd787c2d5406510da2e"
+    },
+    {
+      "name": "fix/desktop-perth-midnight-20261021",
+      "sha": "55579cb135f360b114f7705516d3b21bbd8e1632"
+    },
+    {
+      "name": "fix/desktop-provider-error-wording-20261029",
+      "sha": "eb6697c76a38e4e5c2117ed4444ef1f61cc619d3"
+    },
+    {
+      "name": "fix/desktop-provider-exception-20261101",
+      "sha": "9aa16f733458db871c2452a18a247536ab348498"
+    },
+    {
+      "name": "fix/desktop-responsive-grid-20261107",
+      "sha": "405cbec95ed5b9fc84e23dba9fb64a7df98a29bf"
+    },
+    {
+      "name": "fix/desktop-retained-search-context-20261031",
+      "sha": "63c910556c4f4dc210e41c3e6db665845436a8f0"
+    },
+    {
+      "name": "fix/desktop-search-dates-and-times",
+      "sha": "6da0074de11999a5382d00822ee9cacfc1def0a4"
+    },
+    {
+      "name": "fix/desktop-startup-search-20261119",
+      "sha": "66eaf00f76e748cf6f76ef6a758574a3d996360c"
+    },
+    {
+      "name": "fix/desktop-subset-cache-20261201",
+      "sha": "b800958434d72f4c0107b4750fdda0eda5382ce8"
+    },
+    {
+      "name": "main",
+      "sha": "25de15b65af6f9dcad4a4d13788fb87ab976df31"
+    },
+    {
+      "name": "news",
+      "sha": "492573ddb0af9443e2e9ecc696d30a4b93efd9af"
+    }
+  ],
+  "pull_requests": [
+    {
+      "number": 39,
+      "title": "Clarify missing course coverage in cached desktop searches",
+      "url": "https://github.com/Jarryd22/golfhub-perth/pull/39",
+      "state": "open",
+      "draft": true,
+      "head": "ee36f4413338b01c43fc357c00f77c37422c027d",
+      "head_ref": "fix/desktop-cache-coverage-20261203",
+      "base": "76fc9fa666e50c76e2f1c14b3318de6f896b2090",
+      "base_ref": "fix/desktop-future-observation-20261202",
+      "updated_at": "2026-12-03T01:00:02Z"
+    },
+    {
+      "number": 38,
+      "title": "Preserve current desktop results after a clock correction",
+      "url": "https://github.com/Jarryd22/golfhub-perth/pull/38",
+      "state": "open",
+      "draft": true,
+      "head": "76fc9fa666e50c76e2f1c14b3318de6f896b2090",
+      "head_ref": "fix/desktop-future-observation-20261202",
+      "base": "b800958434d72f4c0107b4750fdda0eda5382ce8",
+      "base_ref": "fix/desktop-subset-cache-20261201",
+      "updated_at": "2026-12-02T00:32:19Z"
+    },
+    {
+      "number": 37,
+      "title": "Preserve saved courses after a desktop subset refresh",
+      "url": "https://github.com/Jarryd22/golfhub-perth/pull/37",
+      "state": "open",
+      "draft": true,
+      "head": "b800958434d72f4c0107b4750fdda0eda5382ce8",
+      "head_ref": "fix/desktop-subset-cache-20261201",
+      "base": "305523bffe8d92cb74258269757b8c59e48fc091",
+      "base_ref": "fix/desktop-course-observation-age-20261130",
+      "updated_at": "2026-12-01T00:43:33Z"
+    },
+    {
+      "number": 36,
+      "title": "Show each cached course’s recorded observation age",
+      "url": "https://github.com/Jarryd22/golfhub-perth/pull/36",
+      "state": "open",
+      "draft": true,
+      "head": "305523bffe8d92cb74258269757b8c59e48fc091",
+      "head_ref": "fix/desktop-course-observation-age-20261130",
+      "base": "8198afad08f4cf6297c2a143d37484d44387d09f",
+      "base_ref": "fix/desktop-cache-course-identity-20261129",
+      "updated_at": "2026-11-30T00:27:30Z"
+    },
+    {
+      "number": 35,
+      "title": "Reject malformed cache course identities before startup and saving",
+      "url": "https://github.com/Jarryd22/golfhub-perth/pull/35",
+      "state": "open",
+      "draft": true,
+      "head": "8198afad08f4cf6297c2a143d37484d44387d09f",
+      "head_ref": "fix/desktop-cache-course-identity-20261129",
+      "base": "0966d186d70a70313697293174010ebb58eff789",
+      "base_ref": "fix/desktop-cache-age-metadata-20261121",
+      "updated_at": "2026-11-29T00:38:05Z"
+    },
+    {
+      "number": 34,
+      "title": "Keep cached results usable with malformed age metadata",
+      "url": "https://github.com/Jarryd22/golfhub-perth/pull/34",
+      "state": "open",
+      "draft": true,
+      "head": "0966d186d70a70313697293174010ebb58eff789",
+      "head_ref": "fix/desktop-cache-age-metadata-20261121",
+      "base": "4fe841359f1d0b3e4a261649c286f04d0bfbac54",
+      "base_ref": "fix/desktop-browser-handoff-20261120",
+      "updated_at": "2026-11-21T00:35:47Z"
+    },
+    {
+      "number": 33,
+      "title": "Fix desktop browser handoff failure feedback",
+      "url": "https://github.com/Jarryd22/golfhub-perth/pull/33",
+      "state": "open",
+      "draft": true,
+      "head": "4fe841359f1d0b3e4a261649c286f04d0bfbac54",
+      "head_ref": "fix/desktop-browser-handoff-20261120",
+      "base": "66eaf00f76e748cf6f76ef6a758574a3d996360c",
+      "base_ref": "fix/desktop-startup-search-20261119",
+      "updated_at": "2026-11-20T01:11:51Z"
+    },
+    {
+      "number": 32,
+      "title": "Cancel deferred startup refresh after explicit searches",
+      "url": "https://github.com/Jarryd22/golfhub-perth/pull/32",
+      "state": "open",
+      "draft": true,
+      "head": "66eaf00f76e748cf6f76ef6a758574a3d996360c",
+      "head_ref": "fix/desktop-startup-search-20261119",
+      "base": "23defe0efec9cd98e31c65af3744d5730a1391d2",
+      "base_ref": "fix/desktop-cache-live-handoff-20261117",
+      "updated_at": "2026-11-19T01:04:35Z"
+    },
+    {
+      "number": 31,
+      "title": "Resume live fallback after repeated searches",
+      "url": "https://github.com/Jarryd22/golfhub-perth/pull/31",
+      "state": "open",
+      "draft": true,
+      "head": "23defe0efec9cd98e31c65af3744d5730a1391d2",
+      "head_ref": "fix/desktop-cache-live-handoff-20261117",
+      "base": "a3e522b5e2d79856f994fb342a7c6b1253a1143d",
+      "base_ref": "fix/desktop-cache-persistence-20261113",
+      "updated_at": "2026-11-17T00:34:45Z"
+    },
+    {
+      "number": 30,
+      "title": "Keep valid shared data when local saving fails",
+      "url": "https://github.com/Jarryd22/golfhub-perth/pull/30",
+      "state": "open",
+      "draft": true,
+      "head": "a3e522b5e2d79856f994fb342a7c6b1253a1143d",
+      "head_ref": "fix/desktop-cache-persistence-20261113",
+      "base": "8dff803ebc6e61b1a309d7c17c5277909392f5d2",
+      "base_ref": "fix/desktop-cache-completion-20261112",
+      "updated_at": "2026-11-13T00:33:55Z"
+    },
+    {
+      "number": 29,
+      "title": "Complete cache searches after executor failures",
+      "url": "https://github.com/Jarryd22/golfhub-perth/pull/29",
+      "state": "open",
+      "draft": true,
+      "head": "8dff803ebc6e61b1a309d7c17c5277909392f5d2",
+      "head_ref": "fix/desktop-cache-completion-20261112",
+      "base": "4616694b65bf50d481dfd985b94e0fc213c38f0a",
+      "base_ref": "fix/desktop-course-count-20261108",
+      "updated_at": "2026-11-12T01:08:24Z"
+    },
+    {
+      "number": 28,
+      "title": "Keep course counts visible after closing the picker",
+      "url": "https://github.com/Jarryd22/golfhub-perth/pull/28",
+      "state": "open",
+      "draft": true,
+      "head": "4616694b65bf50d481dfd985b94e0fc213c38f0a",
+      "head_ref": "fix/desktop-course-count-20261108",
+      "base": "405cbec95ed5b9fc84e23dba9fb64a7df98a29bf",
+      "base_ref": "fix/desktop-responsive-grid-20261107",
+      "updated_at": "2026-11-08T01:02:58Z"
+    },
+    {
+      "number": 27,
+      "title": "Reclaim unused responsive grid columns after narrowing",
+      "url": "https://github.com/Jarryd22/golfhub-perth/pull/27",
+      "state": "open",
+      "draft": true,
+      "head": "405cbec95ed5b9fc84e23dba9fb64a7df98a29bf",
+      "head_ref": "fix/desktop-responsive-grid-20261107",
+      "base": "2fa359011391f5307aeb60c0f18ba9370190d77f",
+      "base_ref": "fix/desktop-empty-link-guidance-20261106",
+      "updated_at": "2026-11-07T00:39:49Z"
+    },
+    {
+      "number": 26,
+      "title": "Keep empty-result guidance consistent with available course links",
+      "url": "https://github.com/Jarryd22/golfhub-perth/pull/26",
+      "state": "open",
+      "draft": true,
+      "head": "2fa359011391f5307aeb60c0f18ba9370190d77f",
+      "head_ref": "fix/desktop-empty-link-guidance-20261106",
+      "base": "0d09ee3dbbb16b8a2a53851b532e6e59b7c16269",
+      "base_ref": "fix/desktop-live-button-state-20261105",
+      "updated_at": "2026-11-06T01:10:27Z"
+    },
+    {
+      "number": 25,
+      "title": "Align live refresh availability and disabled appearance",
+      "url": "https://github.com/Jarryd22/golfhub-perth/pull/25",
+      "state": "open",
+      "draft": true,
+      "head": "0d09ee3dbbb16b8a2a53851b532e6e59b7c16269",
+      "head_ref": "fix/desktop-live-button-state-20261105",
+      "base": "53cbfd463af717b3e1e7670af1911e0cd11c4714",
+      "base_ref": "fix/desktop-live-recovery-20261104",
+      "updated_at": "2026-11-05T00:27:14Z"
+    },
+    {
+      "number": 24,
+      "title": "Show accurate recovery after live refresh failure or stop",
+      "url": "https://github.com/Jarryd22/golfhub-perth/pull/24",
+      "state": "open",
+      "draft": true,
+      "head": "53cbfd463af717b3e1e7670af1911e0cd11c4714",
+      "head_ref": "fix/desktop-live-recovery-20261104",
+      "base": "50ae64a00b4372d1f8c33dd787c2d5406510da2e",
+      "base_ref": "fix/desktop-offline-course-links-20261103",
+      "updated_at": "2026-11-04T01:05:44Z"
+    },
+    {
+      "number": 23,
+      "title": "Retain official course links when multi-date cache is unavailable",
+      "url": "https://github.com/Jarryd22/golfhub-perth/pull/23",
+      "state": "open",
+      "draft": true,
+      "head": "50ae64a00b4372d1f8c33dd787c2d5406510da2e",
+      "head_ref": "fix/desktop-offline-course-links-20261103",
+      "base": "bddf4ff537c4e2e5d6d18ab061fa6011cba5430d",
+      "base_ref": "fix/desktop-calendar-mouse-20261102",
+      "updated_at": "2026-11-03T00:40:44Z"
+    },
+    {
+      "number": 22,
+      "title": "Fix calendar mouse selection for months starting Monday",
+      "url": "https://github.com/Jarryd22/golfhub-perth/pull/22",
+      "state": "open",
+      "draft": true,
+      "head": "bddf4ff537c4e2e5d6d18ab061fa6011cba5430d",
+      "head_ref": "fix/desktop-calendar-mouse-20261102",
+      "base": "9aa16f733458db871c2452a18a247536ab348498",
+      "base_ref": "fix/desktop-provider-exception-20261101",
+      "updated_at": "2026-11-02T01:00:38Z"
+    },
+    {
+      "number": 21,
+      "title": "Preserve failures for message-less provider exceptions",
+      "url": "https://github.com/Jarryd22/golfhub-perth/pull/21",
+      "state": "open",
+      "draft": true,
+      "head": "9aa16f733458db871c2452a18a247536ab348498",
+      "head_ref": "fix/desktop-provider-exception-20261101",
+      "base": "63c910556c4f4dc210e41c3e6db665845436a8f0",
+      "base_ref": "fix/desktop-retained-search-context-20261031",
+      "updated_at": "2026-11-01T00:28:13Z"
+    },
+    {
+      "number": 20,
+      "title": "Preserve displayed search context during live refresh",
+      "url": "https://github.com/Jarryd22/golfhub-perth/pull/20",
+      "state": "open",
+      "draft": true,
+      "head": "63c910556c4f4dc210e41c3e6db665845436a8f0",
+      "head_ref": "fix/desktop-retained-search-context-20261031",
+      "base": "ba1faeae0dc9cf3314e8dc884f79b13e2520d22c",
+      "base_ref": "fix/desktop-cache-shape-20261030",
+      "updated_at": "2026-10-31T00:27:45Z"
+    },
+    {
+      "number": 19,
+      "title": "Reject malformed cache records before saving or rendering",
+      "url": "https://github.com/Jarryd22/golfhub-perth/pull/19",
+      "state": "open",
+      "draft": true,
+      "head": "ba1faeae0dc9cf3314e8dc884f79b13e2520d22c",
+      "head_ref": "fix/desktop-cache-shape-20261030",
+      "base": "eb6697c76a38e4e5c2117ed4444ef1f61cc619d3",
+      "base_ref": "fix/desktop-provider-error-wording-20261029",
+      "updated_at": "2026-10-30T00:44:33Z"
+    },
+    {
+      "number": 18,
+      "title": "Distinguish provider failures from empty tee-time results",
+      "url": "https://github.com/Jarryd22/golfhub-perth/pull/18",
+      "state": "open",
+      "draft": true,
+      "head": "eb6697c76a38e4e5c2117ed4444ef1f61cc619d3",
+      "head_ref": "fix/desktop-provider-error-wording-20261029",
+      "base": "d7da8b8b02f58b319a5db1178a49839ec2a009bd",
+      "base_ref": "fix/desktop-matching-course-count-20261028",
+      "updated_at": "2026-10-29T00:19:46Z"
+    },
+    {
+      "number": 17,
+      "title": "Count only courses with matching exact tee times",
+      "url": "https://github.com/Jarryd22/golfhub-perth/pull/17",
+      "state": "open",
+      "draft": true,
+      "head": "d7da8b8b02f58b319a5db1178a49839ec2a009bd",
+      "head_ref": "fix/desktop-matching-course-count-20261028",
+      "base": "62d1b1c569e3a47004ef85eb6de9133054f354d2",
+      "base_ref": "fix/desktop-missing-cache-20261027",
+      "updated_at": "2026-10-28T00:15:54Z"
+    },
+    {
+      "number": 16,
+      "title": "Distinguish missing date cache from empty tee times",
+      "url": "https://github.com/Jarryd22/golfhub-perth/pull/16",
+      "state": "open",
+      "draft": true,
+      "head": "62d1b1c569e3a47004ef85eb6de9133054f354d2",
+      "head_ref": "fix/desktop-missing-cache-20261027",
+      "base": "4ce2be23255edc9d7579d8529ef2f7e366c304ca",
+      "base_ref": "fix/alerts-runtime-integrity-20261026",
+      "updated_at": "2026-10-27T00:33:07Z"
+    },
+    {
+      "number": 15,
+      "title": "Validate alert runtime ZIP integrity without executing it",
+      "url": "https://github.com/Jarryd22/golfhub-perth/pull/15",
+      "state": "open",
+      "draft": true,
+      "head": "4ce2be23255edc9d7579d8529ef2f7e366c304ca",
+      "head_ref": "fix/alerts-runtime-integrity-20261026",
+      "base": "55579cb135f360b114f7705516d3b21bbd8e1632",
+      "base_ref": "fix/desktop-perth-midnight-20261021",
+      "updated_at": "2026-10-26T00:57:34Z"
+    },
+    {
+      "number": 14,
+      "title": "Refresh desktop booking dates across Perth midnight",
+      "url": "https://github.com/Jarryd22/golfhub-perth/pull/14",
+      "state": "open",
+      "draft": true,
+      "head": "55579cb135f360b114f7705516d3b21bbd8e1632",
+      "head_ref": "fix/desktop-perth-midnight-20261021",
+      "base": "8b01866f3783d9ef021e114c81c139dede1facc1",
+      "base_ref": "fix/desktop-cache-thread-lifecycle-20261020",
+      "updated_at": "2026-10-21T01:16:03Z"
+    },
+    {
+      "number": 13,
+      "title": "Retain desktop workers until native thread cleanup completes",
+      "url": "https://github.com/Jarryd22/golfhub-perth/pull/13",
+      "state": "open",
+      "draft": true,
+      "head": "8b01866f3783d9ef021e114c81c139dede1facc1",
+      "head_ref": "fix/desktop-cache-thread-lifecycle-20261020",
+      "base": "93d4763451358be608bff06fd0013936af36764c",
+      "base_ref": "fix/desktop-booking-context-20261020",
+      "updated_at": "2026-10-20T00:31:20Z"
+    },
+    {
+      "number": 12,
+      "title": "Identify booking actions and label custom time controls",
+      "url": "https://github.com/Jarryd22/golfhub-perth/pull/12",
+      "state": "open",
+      "draft": true,
+      "head": "93d4763451358be608bff06fd0013936af36764c",
+      "head_ref": "fix/desktop-booking-context-20261020",
+      "base": "6d60354a90d7a32807a3f7867cb9180d449433ce",
+      "base_ref": "fix/desktop-course-controls-20261019",
+      "updated_at": "2026-10-20T00:14:31Z"
+    },
+    {
+      "number": 11,
+      "title": "Fix course selection counts and label desktop filters",
+      "url": "https://github.com/Jarryd22/golfhub-perth/pull/11",
+      "state": "open",
+      "draft": true,
+      "head": "6d60354a90d7a32807a3f7867cb9180d449433ce",
+      "head_ref": "fix/desktop-course-controls-20261019",
+      "base": "99057788e335fa8d50e0e353c2ca5613917bf600",
+      "base_ref": "fix/desktop-keyboard-date-selection",
+      "updated_at": "2026-10-19T00:29:25Z"
+    },
+    {
+      "number": 10,
+      "title": "Enable keyboard date selection and cover desktop search in CI",
+      "url": "https://github.com/Jarryd22/golfhub-perth/pull/10",
+      "state": "open",
+      "draft": true,
+      "head": "99057788e335fa8d50e0e353c2ca5613917bf600",
+      "head_ref": "fix/desktop-keyboard-date-selection",
+      "base": "6da0074de11999a5382d00822ee9cacfc1def0a4",
+      "base_ref": "fix/desktop-search-dates-and-times",
+      "updated_at": "2026-10-18T01:08:03Z"
+    },
+    {
+      "number": 9,
+      "title": "Use Perth booking dates and reject reversed search times",
+      "url": "https://github.com/Jarryd22/golfhub-perth/pull/9",
+      "state": "open",
+      "draft": true,
+      "head": "6da0074de11999a5382d00822ee9cacfc1def0a4",
+      "head_ref": "fix/desktop-search-dates-and-times",
+      "base": "25de15b65af6f9dcad4a4d13788fb87ab976df31",
+      "base_ref": "main",
+      "updated_at": "2026-10-16T23:32:04Z"
+    },
+    {
+      "number": 8,
+      "title": "Keep incomplete weather forecasts unavailable instead of clear and zero",
+      "url": "https://github.com/Jarryd22/golfhub-perth/pull/8",
+      "state": "open",
+      "draft": true,
+      "head": "cd70fd63bad89bed73b12a60d7c5d14c30c29da6",
+      "head_ref": "fix/cache-refresh-incomplete-weather",
+      "base": "e84985a713d008301cdef96db7582c420b712d61",
+      "base_ref": "fix/cache-refresh-weather-cooldown",
+      "updated_at": "2026-10-09T16:46:54Z"
+    },
+    {
+      "number": 7,
+      "title": "Collect rendered Wembley tee times with bounded calendar fallback",
+      "url": "https://github.com/Jarryd22/golfhub-perth/pull/7",
+      "state": "open",
+      "draft": true,
+      "head": "f1e0eb01170e70eda14cbf7b9030b25de751365d",
+      "head_ref": "fix/cache-refresh-wembley-rendered",
+      "base": "982c243b7e2645a87ecccedef4d50c93b1ebfc16",
+      "base_ref": "fix/cache-refresh-wembley-fallback",
+      "updated_at": "2026-10-07T08:28:10Z"
+    },
+    {
+      "number": 6,
+      "title": "Persist bounded forecasts and respect weather rate-limit cooldown",
+      "url": "https://github.com/Jarryd22/golfhub-perth/pull/6",
+      "state": "open",
+      "draft": true,
+      "head": "e84985a713d008301cdef96db7582c420b712d61",
+      "head_ref": "fix/cache-refresh-weather-cooldown",
+      "base": "a5555824cfc5123efcfcc3ca1eae7860855f1d66",
+      "base_ref": "fix/cache-refresh-weather-timeouts",
+      "updated_at": "2026-10-07T04:35:09Z"
+    },
+    {
+      "number": 5,
+      "title": "Keep missing Wembley products unknown and expire stale fallback",
+      "url": "https://github.com/Jarryd22/golfhub-perth/pull/5",
+      "state": "open",
+      "draft": true,
+      "head": "982c243b7e2645a87ecccedef4d50c93b1ebfc16",
+      "head_ref": "fix/cache-refresh-wembley-fallback",
+      "base": "25de15b65af6f9dcad4a4d13788fb87ab976df31",
+      "base_ref": "main",
+      "updated_at": "2026-10-07T04:22:00Z"
+    },
+    {
+      "number": 4,
+      "title": "Bound weather timeout retries within shared preparation",
+      "url": "https://github.com/Jarryd22/golfhub-perth/pull/4",
+      "state": "open",
+      "draft": true,
+      "head": "a5555824cfc5123efcfcc3ca1eae7860855f1d66",
+      "head_ref": "fix/cache-refresh-weather-timeouts",
+      "base": "25de15b65af6f9dcad4a4d13788fb87ab976df31",
+      "base_ref": "main",
+      "updated_at": "2026-10-06T23:02:02Z"
+    },
+    {
+      "number": 3,
+      "title": "Bound repeated Quick18 failures across each cache shard",
+      "url": "https://github.com/Jarryd22/golfhub-perth/pull/3",
+      "state": "open",
+      "draft": true,
+      "head": "cb901e9c601fa4f001ed8110215340a25bd594ec",
+      "head_ref": "fix/cache-refresh-provider-circuit",
+      "base": "25de15b65af6f9dcad4a4d13788fb87ab976df31",
+      "base_ref": "main",
+      "updated_at": "2026-10-04T09:44:25Z"
+    }
+  ],
+  "non_pr_issues": [],
+  "pr39": {
+    "number": 39,
+    "head": "ee36f4413338b01c43fc357c00f77c37422c027d",
+    "head_ref": "fix/desktop-cache-coverage-20261203",
+    "base": "76fc9fa666e50c76e2f1c14b3318de6f896b2090",
+    "base_ref": "fix/desktop-future-observation-20261202",
+    "draft": true,
+    "state": "open",
+    "merged": false,
+    "merge_commit_sha": "536d9cf271c4d81e080656a98a0270f199a174c9",
+    "title": "Clarify missing course coverage in cached desktop searches",
+    "url": "https://github.com/Jarryd22/golfhub-perth/pull/39"
+  },
+  "pagination": {
+    "per_page": 100,
+    "branches_complete": true,
+    "open_prs_complete": true,
+    "open_issues_complete": true
+  },
+  "scope": "Read-only GitHub connector metadata. No source mutation, provider/cache health read, assets, workflow history or CI polling."
+}

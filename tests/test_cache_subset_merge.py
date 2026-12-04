@@ -136,14 +136,26 @@ class LiveSubsetSnapshotTests(unittest.TestCase):
         self.assertEqual(merged, cache.make_snapshot(self.date, self.holes, fresh))
         self.assertEqual(self.path.read_bytes(), before)
 
-    def test_unknown_carried_age_fails_closed_without_relabelling_rows_as_fresh(self):
+    def test_unknown_carried_age_saves_fresh_rows_without_relabelling_history(self):
         for unknown in (None, False, 0, "", [], {}):
             with self.subTest(unknown=unknown):
-                self.previous(self.result("Maylands"), generated_at=unknown)
+                previous = self.previous(self.result("Maylands"), generated_at=unknown)
                 before = self.path.read_bytes()
-                with self.assertRaises(ValueError):
-                    cache.save_local_snapshot(self.merge([self.result()]))
-                self.assertEqual(self.path.read_bytes(), before)
+                fresh = self.result()
+                original = deepcopy(fresh)
+                merged = self.merge([fresh])
+                self.assertEqual(self.path.read_bytes(), before, "Building a merge must not write it")
+                cache.save_local_snapshot(merged)
+                saved = cache.load_local_snapshot(self.date, self.holes)
+                courses = self.indexed(saved)
+                self.assertEqual(courses["Araluen"], dict(fresh, checked_at=self.now.isoformat(timespec="seconds")))
+                self.assertEqual(courses["Maylands"], dict(previous["results"][0], checked_at=unknown))
+                labels = {r["site_name"]: observation_label(r, now=self.now) for r in snapshot_results(saved)}
+                self.assertEqual(labels["Araluen"], "Last checked less than a minute ago")
+                self.assertEqual(labels["Maylands"], "Snapshot time unavailable")
+                self.assertEqual(cache.cache_age_label(saved.get("generated_at")), "saved earlier")
+                self.assertEqual(fresh, original)
+                self.assertEqual(saved, merged)
                 self.assertFalse(self.path.with_suffix(".tmp").exists())
 
     def test_truthy_invalid_carried_time_remains_unknown_instead_of_new_envelope_age(self):
