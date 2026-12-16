@@ -43,6 +43,18 @@ def validate_daily(data: dict) -> None:
     for day in days:
         if not isinstance(day, str) or date.fromisoformat(day).isoformat() != day:
             raise ValueError("Invalid forecast date")
+    # PR8's core parser omits incomplete days individually. Validate the
+    # complete rows here without rejecting their neighbouring good days.
+    # Keep the original response intact so dates never shift in the parser.
+    if all(isinstance(daily.get(key), list) and len(daily[key]) == len(days)
+           for key in DAILY_FIELDS):
+        complete = [i for i in range(len(days))
+                    if all(daily[key][i] is not None for key in DAILY_FIELDS)]
+        if not complete:
+            raise ValueError("No complete forecast days")
+        daily = {key: [daily[key][i] for i in complete]
+                 for key in ("time", *DAILY_FIELDS)}
+        days = daily["time"]
     for key in DAILY_FIELDS:
         values = daily.get(key)
         if (not isinstance(values, list) or len(values) != len(days)

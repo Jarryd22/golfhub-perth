@@ -1,0 +1,192 @@
+test_health_gate_requires_strict_live_provider_majority (test_cache_pipeline.CachePipelineTests.test_health_gate_requires_strict_live_provider_majority) ... ok
+test_matrix_offsets_cover_exactly_28_days (test_cache_pipeline.CachePipelineTests.test_matrix_offsets_cover_exactly_28_days) ... ok
+test_prior_good_live_result_is_reused_and_marked_stale (test_cache_pipeline.CachePipelineTests.test_prior_good_live_result_is_reused_and_marked_stale) ... ok
+test_strict_index_accepts_only_complete_28_day_snapshot (test_cache_pipeline.CachePipelineTests.test_strict_index_accepts_only_complete_28_day_snapshot) ... ok
+test_strict_index_rejects_wrong_course_count (test_cache_pipeline.CachePipelineTests.test_strict_index_rejects_wrong_course_count) ... ok
+test_empty_weather_forecasts_are_retried_sequentially (test_cache_pipeline.WeatherCacheTests.test_empty_weather_forecasts_are_retried_sequentially) ... WARNING:root:Retrying 1 empty weather forecasts after 0.0s
+ok
+test_one_forecast_response_serves_multiple_dates (test_cache_pipeline.WeatherCacheTests.test_one_forecast_response_serves_multiple_dates) ... ok
+test_preloaded_empty_forecast_prevents_shard_network_retry (test_cache_pipeline.WeatherCacheTests.test_preloaded_empty_forecast_prevents_shard_network_retry) ... ok
+test_weather_exception_does_not_suppress_tee_time_result (test_cache_pipeline.WeatherCacheTests.test_weather_exception_does_not_suppress_tee_time_result) ... WARNING:root:Weather lookup failed for Araluen: weather offline
+ok
+test_calendar_parser_distinguishes_available_full_and_unreleased (test_cache_pipeline.WembleyCalendarTests.test_calendar_parser_distinguishes_available_full_and_unreleased) ... ok
+test_calendar_reports_public_captcha_setting_without_a_token (test_cache_pipeline.WembleyCalendarTests.test_calendar_reports_public_captcha_setting_without_a_token) ... ok
+test_protected_wembley_result_uses_honest_calendar_fallback (test_cache_pipeline.WembleyCalendarTests.test_protected_wembley_result_uses_honest_calendar_fallback) ... ok
+test_timesheet_parser_reads_times_courses_spots_and_booking_metadata (test_cache_pipeline.WembleyCalendarTests.test_timesheet_parser_reads_times_courses_spots_and_booking_metadata) ... ok
+test_unprotected_wembley_flow_returns_real_rows_and_safe_product_urls (test_cache_pipeline.WembleyCalendarTests.test_unprotected_wembley_flow_returns_real_rows_and_safe_product_urls) ... ok
+test_cli_writes_action_output_and_freshness_summary (test_cache_refresh_status.CacheRefreshStatusTests.test_cli_writes_action_output_and_freshness_summary) ... ok
+test_five_minute_boundary_and_next_heartbeat_refresh (test_cache_refresh_status.CacheRefreshStatusTests.test_five_minute_boundary_and_next_heartbeat_refresh) ... ok
+test_invalid_naive_future_or_missing_timestamp_cannot_suppress_refresh (test_cache_refresh_status.CacheRefreshStatusTests.test_invalid_naive_future_or_missing_timestamp_cannot_suppress_refresh) ... ok
+test_manual_and_source_change_triggers_always_refresh (test_cache_refresh_status.CacheRefreshStatusTests.test_manual_and_source_change_triggers_always_refresh) ... ok
+test_missing_snapshot_refreshes_even_when_index_is_recent (test_cache_refresh_status.CacheRefreshStatusTests.test_missing_snapshot_refreshes_even_when_index_is_recent) ... ok
+test_missing_unreadable_or_wrong_shape_index_refreshes (test_cache_refresh_status.CacheRefreshStatusTests.test_missing_unreadable_or_wrong_shape_index_refreshes) ... ok
+test_nearby_automatic_triggers_skip_without_rewriting_timestamp (test_cache_refresh_status.CacheRefreshStatusTests.test_nearby_automatic_triggers_skip_without_rewriting_timestamp) ... ok
+test_perth_midnight_refreshes_recent_previous_day_window (test_cache_refresh_status.CacheRefreshStatusTests.test_perth_midnight_refreshes_recent_previous_day_window) ... ok
+test_stale_cache_age_is_reported (test_cache_refresh_status.CacheRefreshStatusTests.test_stale_cache_age_is_reported) ... ok
+test_utc_z_and_perth_offset_timestamps_are_supported (test_cache_refresh_status.CacheRefreshStatusTests.test_utc_z_and_perth_offset_timestamps_are_supported) ... ok
+test_wrong_schema_range_or_hole_coverage_refreshes (test_cache_refresh_status.CacheRefreshStatusTests.test_wrong_schema_range_or_hole_coverage_refreshes) ... ok
+test_does_not_retry_http_certificate_parser_or_mixed_errors (test_cache_transient_retry.TransientRetryTests.test_does_not_retry_http_certificate_parser_or_mixed_errors) ... ok
+test_does_not_retry_successes_direct_or_other_providers (test_cache_transient_retry.TransientRetryTests.test_does_not_retry_successes_direct_or_other_providers) ... ok
+test_domain_is_only_retried_once_across_dates_and_rounds (test_cache_transient_retry.TransientRetryTests.test_domain_is_only_retried_once_across_dates_and_rounds) ... ok
+test_main_publishes_recovery_and_preserves_shard_wide_budget (test_cache_transient_retry.TransientRetryTests.test_main_publishes_recovery_and_preserves_shard_wide_budget) ... ok
+test_majority_gate_still_rejects_outage_before_prior_fallback (test_cache_transient_retry.TransientRetryTests.test_majority_gate_still_rejects_outage_before_prior_fallback) ... ok
+test_persistent_failure_keeps_latest_error_and_original_stale_since (test_cache_transient_retry.TransientRetryTests.test_persistent_failure_keeps_latest_error_and_original_stale_since) ... ok
+test_rate_limit_is_not_retried (test_cache_transient_retry.TransientRetryTests.test_rate_limit_is_not_retried) ... ok
+test_recognizes_confirmed_transport_error_formats (test_cache_transient_retry.TransientRetryTests.test_recognizes_confirmed_transport_error_formats) ... ok
+test_recovery_replaces_failed_result_with_current_data (test_cache_transient_retry.TransientRetryTests.test_recovery_replaces_failed_result_with_current_data) ... ok
+test_shard_budget_is_capped_at_three_domains_even_after_recovery (test_cache_transient_retry.TransientRetryTests.test_shard_budget_is_capped_at_three_domains_even_after_recovery) ... ok
+test_unexpected_retry_exception_remains_visible (test_cache_transient_retry.TransientRetryTests.test_unexpected_retry_exception_remains_visible) ... ok
+test_empty_forecasts_are_not_retried_by_default (test_cache_weather_budget.WeatherBudgetTests.test_empty_forecasts_are_not_retried_by_default) ... ok
+test_failed_worker_still_produces_complete_negative_cache (test_cache_weather_budget.WeatherBudgetTests.test_failed_worker_still_produces_complete_negative_cache) ... Validated and indexed 28 complete cached days
+Delayed cache retry for Hamersley 2026-10-04 18 holes after transport failure: timed out
+Delayed cache retry failed for Hamersley: timed out
+Delayed cache retry for Hamersley 2026-10-04 18 holes after transport failure: timed out
+Delayed cache retry recovered Hamersley 2026-10-04 18 holes
+Wrote /tmp/tmp2tl_41k5/2026-10-04/18.json (3 courses, 3/3 fresh live, 0 stale fallbacks)
+Wrote /tmp/tmp2tl_41k5/2026-10-04/9.json (3 courses, 2/3 fresh live, 0 stale fallbacks)
+Delayed cache retry for Hamersley 2026-10-04 18 holes after transport failure: timed out
+Delayed cache retry failed for Hamersley: timed out
+Delayed cache retry for Hamersley 2026-10-04 18 holes after transport failure: timed out
+Delayed cache retry failed for Hamersley: [Errno 104] Connection reset by peer
+Delayed cache retry for Hamersley 2026-10-04 18 holes after transport failure: timed out
+Delayed cache retry recovered Hamersley 2026-10-04 18 holes
+Delayed cache retry for course0 2026-10-04 18 holes after transport failure: timed out
+Delayed cache retry recovered course0 2026-10-04 18 holes
+Delayed cache retry for course1 2026-10-04 18 holes after transport failure: timed out
+Delayed cache retry recovered course1 2026-10-04 18 holes
+Delayed cache retry for course2 2026-10-04 18 holes after transport failure: timed out
+Delayed cache retry recovered course2 2026-10-04 18 holes
+Delayed cache retry for Hamersley 2026-10-04 18 holes after transport failure: timed out
+Delayed cache retry failed for Hamersley: parse failure
+::warning::Weather preparation worker_failed: 0/2 locations available; network budget 1s. 0 locations reused with original source timestamps. Cooldown until: none. Unavailable weather will not be fetched again by tee-time shards.
+ok
+test_hung_real_worker_is_killed_and_shards_do_not_refetch (test_cache_weather_budget.WeatherBudgetTests.test_hung_real_worker_is_killed_and_shards_do_not_refetch) ... ::warning::Weather preparation timed_out: 0/2 locations available; network budget 1s. 0 locations reused with original source timestamps. Cooldown until: none. Unavailable weather will not be fetched again by tee-time shards.
+ok
+test_malformed_or_wrong_date_checkpoint_is_discarded (test_cache_weather_budget.WeatherBudgetTests.test_malformed_or_wrong_date_checkpoint_is_discarded) ... ::warning::Weather preparation invalid_checkpoint: 0/2 locations available; network budget 1s. 0 locations reused with original source timestamps. Cooldown until: none. Unavailable weather will not be fetched again by tee-time shards.
+::warning::Weather preparation invalid_checkpoint: 0/2 locations available; network budget 1s. 0 locations reused with original source timestamps. Cooldown until: none. Unavailable weather will not be fetched again by tee-time shards.
+::warning::Weather preparation invalid_checkpoint: 0/2 locations available; network budget 1s. 0 locations reused with original source timestamps. Cooldown until: none. Unavailable weather will not be fetched again by tee-time shards.
+::warning::Weather preparation invalid_checkpoint: 0/2 locations available; network budget 1s. 0 locations reused with original source timestamps. Cooldown until: none. Unavailable weather will not be fetched again by tee-time shards.
+ok
+test_successful_worker_reports_weather_availability (test_cache_weather_budget.WeatherBudgetTests.test_successful_worker_reports_weather_availability) ... Weather preparation complete: 2/2 locations available; network budget 1s. 0 locations reused with original source timestamps. Cooldown until: none. Unavailable weather will not be fetched again by tee-time shards.
+ok
+test_timeout_preserves_completed_checkpoint_and_completes_missing_keys (test_cache_weather_budget.WeatherBudgetTests.test_timeout_preserves_completed_checkpoint_and_completes_missing_keys) ... ::warning::Weather preparation timed_out: 1/2 locations available; network budget 1s. 0 locations reused with original source timestamps. Cooldown until: none. Unavailable weather will not be fetched again by tee-time shards.
+ok
+test_worker_checkpoints_each_completed_location (test_cache_weather_budget.WeatherBudgetTests.test_worker_checkpoints_each_completed_location) ... ok
+test_aware_offsets_and_zulu_timestamps_use_the_same_instant (test_cache_weather_consumer.WeatherConsumerTests.test_aware_offsets_and_zulu_timestamps_use_the_same_instant) ... ok
+test_default_desktop_lookup_remains_unstamped_and_keeps_existing_cache_behavior (test_cache_weather_consumer.WeatherConsumerTests.test_default_desktop_lookup_remains_unstamped_and_keeps_existing_cache_behavior) ... ok
+test_missing_forecasts_and_invalid_or_naive_timestamps_are_unusable (test_cache_weather_consumer.WeatherConsumerTests.test_missing_forecasts_and_invalid_or_naive_timestamps_are_unusable) ... ok
+test_new_shared_forecast_is_stamped_once_and_keeps_fresh_metadata (test_cache_weather_consumer.WeatherConsumerTests.test_new_shared_forecast_is_stamped_once_and_keeps_fresh_metadata) ... ok
+test_preloaded_expired_or_future_weather_never_refetches (test_cache_weather_consumer.WeatherConsumerTests.test_preloaded_expired_or_future_weather_never_refetches) ... ok
+test_reused_shared_weather_keeps_source_metadata_through_lookup_and_snapshot (test_cache_weather_consumer.WeatherConsumerTests.test_reused_shared_weather_keeps_source_metadata_through_lookup_and_snapshot) ... ok
+test_tee_time_fallback_uses_current_weather_including_missing_or_none (test_cache_weather_consumer.WeatherConsumerTests.test_tee_time_fallback_uses_current_weather_including_missing_or_none) ... ok
+test_timestamped_weather_obeys_exact_age_boundary (test_cache_weather_consumer.WeatherConsumerTests.test_timestamped_weather_obeys_exact_age_boundary) ... ok
+test_absent_or_malformed_daily_and_time_containers_remain_unavailable (test_cache_weather_incomplete.IncompleteWeatherTests.test_absent_or_malformed_daily_and_time_containers_remain_unavailable) ... ok
+test_all_null_october_25_fixture_never_becomes_clear_and_zero (test_cache_weather_incomplete.IncompleteWeatherTests.test_all_null_october_25_fixture_never_becomes_clear_and_zero) ... ok
+test_bad_middle_row_does_not_discard_later_complete_days (test_cache_weather_incomplete.IncompleteWeatherTests.test_bad_middle_row_does_not_discard_later_complete_days) ... ok
+test_each_incomplete_field_omits_day_in_direct_and_retry_enabled_lookups (test_cache_weather_incomplete.IncompleteWeatherTests.test_each_incomplete_field_omits_day_in_direct_and_retry_enabled_lookups) ... ok
+test_genuine_numeric_zero_remains_a_valid_forecast (test_cache_weather_incomplete.IncompleteWeatherTests.test_genuine_numeric_zero_remains_a_valid_forecast) ... ok
+test_incomplete_policy_response_is_negative_cached_through_artifact_and_shard (test_cache_weather_incomplete.IncompleteWeatherTests.test_incomplete_policy_response_is_negative_cached_through_artifact_and_shard) ... ::warning::Weather preparation partial: 0/1 locations available; network budget 90s. 0 locations reused with original source timestamps. Cooldown until: none. Unavailable weather will not be fetched again by tee-time shards.
+ok
+test_invalid_middle_row_does_not_hide_complete_neighboring_days (test_cache_weather_incomplete.IncompleteWeatherTests.test_invalid_middle_row_does_not_hide_complete_neighboring_days) ... ok
+test_short_arrays_keep_complete_days_without_fabricating_the_tail (test_cache_weather_incomplete.IncompleteWeatherTests.test_short_arrays_keep_complete_days_without_fabricating_the_tail) ... ok
+test_zero_forecast_survives_prepare_checkpoints_reuse_and_shard_loading (test_cache_weather_incomplete.IncompleteWeatherTests.test_zero_forecast_survives_prepare_checkpoints_reuse_and_shard_loading) ... Weather preparation complete: 1/1 locations available; network budget 90s. 0 locations reused with original source timestamps. Cooldown until: none. Unavailable weather will not be fetched again by tee-time shards.
+Weather preparation complete: 1/1 locations available; network budget 90s. 1 locations reused with original source timestamps. Cooldown until: none. Unavailable weather will not be fetched again by tee-time shards.
+ok
+test_all_incomplete_remains_rejected (test_cache_weather_partial_policy.PartialPolicyTests.test_all_incomplete_remains_rejected) ... ok
+test_malformed_array_shape_remains_rejected (test_cache_weather_partial_policy.PartialPolicyTests.test_malformed_array_shape_remains_rejected) ... ok
+test_partial_policy_keeps_good_days_and_true_zero_without_mutating_response (test_cache_weather_partial_policy.PartialPolicyTests.test_partial_policy_keeps_good_days_and_true_zero_without_mutating_response) ... WARNING:root:Weather forecast omitted 1 incomplete/invalid days for fixture
+WARNING:root:Weather forecast omitted 1 incomplete/invalid days for fixture
+WARNING:root:Weather forecast omitted 1 incomplete/invalid days for fixture
+WARNING:root:Weather forecast omitted 1 incomplete/invalid days for fixture
+WARNING:root:Weather forecast omitted 1 incomplete/invalid days for fixture
+WARNING:root:Weather forecast omitted 1 incomplete/invalid days for fixture
+ok
+test_next_run_reuses_forecast_without_network_or_timestamp_renewal (test_cache_weather_persistence.WeatherPersistenceTests.test_next_run_reuses_forecast_without_network_or_timestamp_renewal) ... Weather preparation complete: 1/1 locations available; network budget 90s. 0 locations reused with original source timestamps. Cooldown until: none. Unavailable weather will not be fetched again by tee-time shards.
+Weather preparation complete: 1/1 locations available; network budget 90s. 1 locations reused with original source timestamps. Cooldown until: none. Unavailable weather will not be fetched again by tee-time shards.
+ok
+test_parent_drops_forecast_that_expires_during_worker (test_cache_weather_persistence.WeatherPersistenceTests.test_parent_drops_forecast_that_expires_during_worker) ... ::warning::Weather preparation partial: 0/1 locations available; network budget 90s. 0 locations reused with original source timestamps. Cooldown until: none. Unavailable weather will not be fetched again by tee-time shards.
+ok
+test_rate_limit_survives_next_run_without_forecasts_or_sliding_deadline (test_cache_weather_persistence.WeatherPersistenceTests.test_rate_limit_survives_next_run_without_forecasts_or_sliding_deadline) ... WARNING:root:Weather forecast unavailable for coords:-31.95,115.86: HTTP Error 429: Limited
+::warning::Weather preparation partial: 0/1 locations available; network budget 90s. 0 locations reused with original source timestamps. Cooldown until: 2026-10-07T01:10:00+00:00. Unavailable weather will not be fetched again by tee-time shards.
+WARNING:root:Weather forecast unavailable for coords:-31.95,115.86: Weather requests paused after provider rate limit
+::warning::Weather preparation partial: 0/1 locations available; network budget 90s. 0 locations reused with original source timestamps. Cooldown until: 2026-10-07T01:10:00+00:00. Unavailable weather will not be fetched again by tee-time shards.
+ok
+test_real_hung_worker_retains_forecast_and_429_checkpoint (test_cache_weather_persistence.WeatherPersistenceTests.test_real_hung_worker_retains_forecast_and_429_checkpoint) ... WARNING:root:Weather forecast unavailable for coords:-32.0,115.0: HTTP Error 429: Limited
+::warning::Weather preparation timed_out: 1/3 locations available; network budget 2s. 0 locations reused with original source timestamps. Cooldown until: 2026-12-16T02:24:21.620417+00:00. Unavailable weather will not be fetched again by tee-time shards.
+ok
+test_restore_failure_skips_network_worker_and_reports_state_unavailable (test_cache_weather_persistence.WeatherPersistenceTests.test_restore_failure_skips_network_worker_and_reports_state_unavailable) ... ::warning::Weather preparation state_unavailable: 0/1 locations available; network budget 90s. 0 locations reused with original source timestamps. Cooldown until: none. Unavailable weather will not be fetched again by tee-time shards.
+ok
+test_reuse_requires_the_requested_day_even_with_recent_other_days (test_cache_weather_persistence.WeatherPersistenceTests.test_reuse_requires_the_requested_day_even_with_recent_other_days) ... ok
+test_concurrent_preparation_caps_extra_requests_and_resets_next_run (test_cache_weather_retry.WeatherRetryTests.test_concurrent_preparation_caps_extra_requests_and_resets_next_run) ... WARNING:root:Retrying weather forecast once after transport timeout: <urlopen error handshake timed out>
+WARNING:root:Retrying weather forecast once after transport timeout: <urlopen error handshake timed out>
+WARNING:root:Retrying weather forecast once after transport timeout: <urlopen error handshake timed out>
+WARNING:root:Retrying weather forecast once after transport timeout: <urlopen error handshake timed out>
+WARNING:root:Weather forecast unavailable for coords:-31.2,115.86: <urlopen error handshake timed out>
+WARNING:root:Weather forecast unavailable for coords:-31.3,115.86: <urlopen error handshake timed out>
+WARNING:root:Retrying weather forecast once after transport timeout: <urlopen error handshake timed out>
+WARNING:root:Retrying weather forecast once after transport timeout: <urlopen error handshake timed out>
+WARNING:root:Retrying weather forecast once after transport timeout: <urlopen error handshake timed out>
+WARNING:root:Retrying weather forecast once after transport timeout: <urlopen error handshake timed out>
+WARNING:root:Weather forecast unavailable for coords:-31.0,115.86: <urlopen error handshake timed out>
+WARNING:root:Weather forecast unavailable for coords:-31.1,115.86: <urlopen error handshake timed out>
+ok
+test_concurrent_same_location_shares_one_retry_sequence (test_cache_weather_retry.WeatherRetryTests.test_concurrent_same_location_shares_one_retry_sequence) ... WARNING:root:Retrying weather forecast once after transport timeout: <urlopen error handshake timed out>
+ok
+test_default_lookup_does_not_enable_retries (test_cache_weather_retry.WeatherRetryTests.test_default_lookup_does_not_enable_retries) ... WARNING:root:Weather forecast unavailable for coords:-31.95,115.86: <urlopen error handshake timed out>
+ok
+test_direct_and_wrapped_timeouts_recover_once (test_cache_weather_retry.WeatherRetryTests.test_direct_and_wrapped_timeouts_recover_once) ... WARNING:root:Retrying weather forecast once after transport timeout: timed out
+WARNING:root:Retrying weather forecast once after transport timeout: <urlopen error _ssl.c:989: The handshake operation timed out>
+ok
+test_failed_retry_stops_and_is_negative_cached (test_cache_weather_retry.WeatherRetryTests.test_failed_retry_stops_and_is_negative_cached) ... WARNING:root:Retrying weather forecast once after transport timeout: first timeout
+WARNING:root:Weather forecast unavailable for coords:-31.95,115.86: second timeout
+WARNING:root:Retrying weather forecast once after transport timeout: first timeout
+WARNING:root:Weather forecast unavailable for coords:-31.95,115.86: HTTP Error 429: Too Many Requests
+WARNING:root:Retrying weather forecast once after transport timeout: first timeout
+WARNING:root:Weather forecast unavailable for coords:-31.95,115.86: <urlopen error certificate verify failed>
+ok
+test_geocode_timeout_does_not_gain_a_retry (test_cache_weather_retry.WeatherRetryTests.test_geocode_timeout_does_not_gain_a_retry) ... WARNING:root:Weather forecast unavailable for Perth: <urlopen error timed out>
+ok
+test_http_certificate_and_unconfirmed_failures_are_not_retried (test_cache_weather_retry.WeatherRetryTests.test_http_certificate_and_unconfirmed_failures_are_not_retried) ... ok
+test_preloaded_empty_forecast_prevents_even_opted_in_retry (test_cache_weather_retry.WeatherRetryTests.test_preloaded_empty_forecast_prevents_even_opted_in_retry) ... ok
+test_real_fetch_path_preserves_verified_tls_on_retry (test_cache_weather_retry.WeatherRetryTests.test_real_fetch_path_preserves_verified_tls_on_retry) ... WARNING:root:Retrying weather forecast once after transport timeout: <urlopen error handshake timed out>
+ok
+test_recovery_caches_actual_forecast_for_later_consumers (test_cache_weather_retry.WeatherRetryTests.test_recovery_caches_actual_forecast_for_later_consumers) ... WARNING:root:Retrying weather forecast once after transport timeout: <urlopen error handshake timed out>
+ok
+test_success_uses_one_request_without_delay (test_cache_weather_retry.WeatherRetryTests.test_success_uses_one_request_without_delay) ... ok
+test_absent_invalid_zero_negative_or_past_retry_after_gets_default_cooldown (test_cache_weather_state.RateLimitStateTests.test_absent_invalid_zero_negative_or_past_retry_after_gets_default_cooldown) ... ok
+test_active_rate_limit_round_trips_without_extending_deadline (test_cache_weather_state.RateLimitStateTests.test_active_rate_limit_round_trips_without_extending_deadline) ... ok
+test_expired_future_observation_and_malformed_cooldowns_are_discarded (test_cache_weather_state.RateLimitStateTests.test_expired_future_observation_and_malformed_cooldowns_are_discarded) ... ok
+test_valid_positive_delta_and_http_date_are_honoured_exactly (test_cache_weather_state.RateLimitStateTests.test_valid_positive_delta_and_http_date_are_honoured_exactly) ... ok
+test_expiry_future_naive_and_invalid_fetch_timestamps_are_rejected (test_cache_weather_state.ReusableForecastTests.test_expiry_future_naive_and_invalid_fetch_timestamps_are_rejected) ... ok
+test_forecast_just_inside_maximum_age_is_reused (test_cache_weather_state.ReusableForecastTests.test_forecast_just_inside_maximum_age_is_reused) ... ok
+test_inconsistent_day_timestamps_discard_the_whole_location (test_cache_weather_state.ReusableForecastTests.test_inconsistent_day_timestamps_discard_the_whole_location) ... ok
+test_malformed_artifact_shapes_and_empty_locations_are_not_reused (test_cache_weather_state.ReusableForecastTests.test_malformed_artifact_shapes_and_empty_locations_are_not_reused) ... ok
+test_missing_or_malformed_forecast_fields_discard_the_whole_location (test_cache_weather_state.ReusableForecastTests.test_missing_or_malformed_forecast_fields_discard_the_whole_location) ... ok
+test_only_requested_locations_are_reused (test_cache_weather_state.ReusableForecastTests.test_only_requested_locations_are_reused) ... ok
+test_recent_forecast_survives_midnight_without_resetting_fetch_time (test_cache_weather_state.ReusableForecastTests.test_recent_forecast_survives_midnight_without_resetting_fetch_time) ... ok
+test_429_cancels_an_already_waiting_transport_retry (test_cache_weather_state.WeatherRequestPolicyTests.test_429_cancels_an_already_waiting_transport_retry) ... WARNING:root:Retrying weather forecast once after transport timeout: handshake timed out
+ok
+test_429_checkpoints_cooldown_before_any_new_request_is_allowed (test_cache_weather_state.WeatherRequestPolicyTests.test_429_checkpoints_cooldown_before_any_new_request_is_allowed) ... ok
+test_active_seed_cooldown_blocks_network (test_cache_weather_state.WeatherRequestPolicyTests.test_active_seed_cooldown_blocks_network) ... ok
+test_concurrent_429s_stop_queued_requests_and_keep_longest_cooldown (test_cache_weather_state.WeatherRequestPolicyTests.test_concurrent_429s_stop_queued_requests_and_keep_longest_cooldown) ... WARNING:root:Weather forecast unavailable for coords:-31.3,115.86: HTTP Error 429: Too Many Requests
+WARNING:root:Weather forecast unavailable for coords:-31.0,115.86: HTTP Error 429: Too Many Requests
+WARNING:root:Weather forecast unavailable for coords:-31.2,115.86: HTTP Error 429: Too Many Requests
+WARNING:root:Weather forecast unavailable for coords:-31.1,115.86: HTTP Error 429: Too Many Requests
+WARNING:root:Weather forecast unavailable for coords:-31.4,115.86: Weather requests paused after provider rate limit
+WARNING:root:Weather forecast unavailable for coords:-31.5,115.86: Weather requests paused after provider rate limit
+WARNING:root:Weather forecast unavailable for coords:-31.6,115.86: Weather requests paused after provider rate limit
+WARNING:root:Weather forecast unavailable for coords:-31.7,115.86: Weather requests paused after provider rate limit
+WARNING:root:Weather forecast unavailable for coords:-31.8,115.86: Weather requests paused after provider rate limit
+WARNING:root:Weather forecast unavailable for coords:-31.9,115.86: Weather requests paused after provider rate limit
+WARNING:root:Weather forecast unavailable for coords:-31.10,115.86: Weather requests paused after provider rate limit
+WARNING:root:Weather forecast unavailable for coords:-31.11,115.86: Weather requests paused after provider rate limit
+ok
+test_current_run_stays_stopped_even_after_short_cooldown_expires (test_cache_weather_state.WeatherRequestPolicyTests.test_current_run_stays_stopped_even_after_short_cooldown_expires) ... ok
+test_expired_seed_cooldown_allows_new_fetch (test_cache_weather_state.WeatherRequestPolicyTests.test_expired_seed_cooldown_allows_new_fetch) ... ok
+test_live_malformed_daily_payloads_are_rejected_before_caching (test_cache_weather_state.WeatherRequestPolicyTests.test_live_malformed_daily_payloads_are_rejected_before_caching) ... ok
+test_non429_http_errors_do_not_create_cooldown (test_cache_weather_state.WeatherRequestPolicyTests.test_non429_http_errors_do_not_create_cooldown) ... ok
+
+----------------------------------------------------------------------
+Ran 99 tests in 3.245s
+
+OK

@@ -1,0 +1,14 @@
+test_all_incomplete_remains_rejected (test_cache_weather_partial_policy.PartialPolicyTests.test_all_incomplete_remains_rejected) ... ok
+test_malformed_array_shape_remains_rejected (test_cache_weather_partial_policy.PartialPolicyTests.test_malformed_array_shape_remains_rejected) ... ok
+test_partial_policy_keeps_good_days_and_true_zero_without_mutating_response (test_cache_weather_partial_policy.PartialPolicyTests.test_partial_policy_keeps_good_days_and_true_zero_without_mutating_response) ... WARNING:root:Weather forecast omitted 1 incomplete/invalid days for fixture
+WARNING:root:Weather forecast omitted 1 incomplete/invalid days for fixture
+WARNING:root:Weather forecast omitted 1 incomplete/invalid days for fixture
+WARNING:root:Weather forecast omitted 1 incomplete/invalid days for fixture
+WARNING:root:Weather forecast omitted 1 incomplete/invalid days for fixture
+WARNING:root:Weather forecast omitted 1 incomplete/invalid days for fixture
+ok
+
+----------------------------------------------------------------------
+Ran 3 tests in 0.004s
+
+OK
