@@ -1,0 +1,74 @@
+test_all_incomplete_remains_rejected (test_cache_weather_partial_policy.PartialPolicyTests.test_all_incomplete_remains_rejected) ... ok
+test_malformed_array_shape_remains_rejected (test_cache_weather_partial_policy.PartialPolicyTests.test_malformed_array_shape_remains_rejected) ... ok
+test_partial_policy_keeps_good_days_and_true_zero_without_mutating_response (test_cache_weather_partial_policy.PartialPolicyTests.test_partial_policy_keeps_good_days_and_true_zero_without_mutating_response) ... WARNING:root:Weather forecast unavailable for fixture: Incomplete forecast field: weather_code
+
+  test_partial_policy_keeps_good_days_and_true_zero_without_mutating_response (test_cache_weather_partial_policy.PartialPolicyTests.test_partial_policy_keeps_good_days_and_true_zero_without_mutating_response) (field='weather_code') ... ERROR
+WARNING:root:Weather forecast unavailable for fixture: Incomplete forecast field: temperature_2m_max
+  test_partial_policy_keeps_good_days_and_true_zero_without_mutating_response (test_cache_weather_partial_policy.PartialPolicyTests.test_partial_policy_keeps_good_days_and_true_zero_without_mutating_response) (field='temperature_2m_max') ... ERROR
+WARNING:root:Weather forecast unavailable for fixture: Incomplete forecast field: temperature_2m_min
+  test_partial_policy_keeps_good_days_and_true_zero_without_mutating_response (test_cache_weather_partial_policy.PartialPolicyTests.test_partial_policy_keeps_good_days_and_true_zero_without_mutating_response) (field='temperature_2m_min') ... ERROR
+WARNING:root:Weather forecast unavailable for fixture: Incomplete forecast field: precipitation_probability_max
+  test_partial_policy_keeps_good_days_and_true_zero_without_mutating_response (test_cache_weather_partial_policy.PartialPolicyTests.test_partial_policy_keeps_good_days_and_true_zero_without_mutating_response) (field='precipitation_probability_max') ... ERROR
+WARNING:root:Weather forecast unavailable for fixture: Incomplete forecast field: precipitation_sum
+  test_partial_policy_keeps_good_days_and_true_zero_without_mutating_response (test_cache_weather_partial_policy.PartialPolicyTests.test_partial_policy_keeps_good_days_and_true_zero_without_mutating_response) (field='precipitation_sum') ... ERROR
+WARNING:root:Weather forecast unavailable for fixture: Incomplete forecast field: wind_speed_10m_max
+  test_partial_policy_keeps_good_days_and_true_zero_without_mutating_response (test_cache_weather_partial_policy.PartialPolicyTests.test_partial_policy_keeps_good_days_and_true_zero_without_mutating_response) (field='wind_speed_10m_max') ... ERROR
+
+======================================================================
+ERROR: test_partial_policy_keeps_good_days_and_true_zero_without_mutating_response (test_cache_weather_partial_policy.PartialPolicyTests.test_partial_policy_keeps_good_days_and_true_zero_without_mutating_response) (field='weather_code')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/workspace/golfhub-20261216-repair/tests/test_cache_weather_partial_policy.py", line 34, in test_partial_policy_keeps_good_days_and_true_zero_without_mutating_response
+    self.assertEqual(valid['tmax'], 20)
+                     ~~~~~^^^^^^^^
+TypeError: 'NoneType' object is not subscriptable
+
+======================================================================
+ERROR: test_partial_policy_keeps_good_days_and_true_zero_without_mutating_response (test_cache_weather_partial_policy.PartialPolicyTests.test_partial_policy_keeps_good_days_and_true_zero_without_mutating_response) (field='temperature_2m_max')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/workspace/golfhub-20261216-repair/tests/test_cache_weather_partial_policy.py", line 34, in test_partial_policy_keeps_good_days_and_true_zero_without_mutating_response
+    self.assertEqual(valid['tmax'], 20)
+                     ~~~~~^^^^^^^^
+TypeError: 'NoneType' object is not subscriptable
+
+======================================================================
+ERROR: test_partial_policy_keeps_good_days_and_true_zero_without_mutating_response (test_cache_weather_partial_policy.PartialPolicyTests.test_partial_policy_keeps_good_days_and_true_zero_without_mutating_response) (field='temperature_2m_min')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/workspace/golfhub-20261216-repair/tests/test_cache_weather_partial_policy.py", line 34, in test_partial_policy_keeps_good_days_and_true_zero_without_mutating_response
+    self.assertEqual(valid['tmax'], 20)
+                     ~~~~~^^^^^^^^
+TypeError: 'NoneType' object is not subscriptable
+
+======================================================================
+ERROR: test_partial_policy_keeps_good_days_and_true_zero_without_mutating_response (test_cache_weather_partial_policy.PartialPolicyTests.test_partial_policy_keeps_good_days_and_true_zero_without_mutating_response) (field='precipitation_probability_max')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/workspace/golfhub-20261216-repair/tests/test_cache_weather_partial_policy.py", line 34, in test_partial_policy_keeps_good_days_and_true_zero_without_mutating_response
+    self.assertEqual(valid['tmax'], 20)
+                     ~~~~~^^^^^^^^
+TypeError: 'NoneType' object is not subscriptable
+
+======================================================================
+ERROR: test_partial_policy_keeps_good_days_and_true_zero_without_mutating_response (test_cache_weather_partial_policy.PartialPolicyTests.test_partial_policy_keeps_good_days_and_true_zero_without_mutating_response) (field='precipitation_sum')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/workspace/golfhub-20261216-repair/tests/test_cache_weather_partial_policy.py", line 34, in test_partial_policy_keeps_good_days_and_true_zero_without_mutating_response
+    self.assertEqual(valid['tmax'], 20)
+                     ~~~~~^^^^^^^^
+TypeError: 'NoneType' object is not subscriptable
+
+======================================================================
+ERROR: test_partial_policy_keeps_good_days_and_true_zero_without_mutating_response (test_cache_weather_partial_policy.PartialPolicyTests.test_partial_policy_keeps_good_days_and_true_zero_without_mutating_response) (field='wind_speed_10m_max')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/workspace/golfhub-20261216-repair/tests/test_cache_weather_partial_policy.py", line 34, in test_partial_policy_keeps_good_days_and_true_zero_without_mutating_response
+    self.assertEqual(valid['tmax'], 20)
+                     ~~~~~^^^^^^^^
+TypeError: 'NoneType' object is not subscriptable
+
+----------------------------------------------------------------------
+Ran 3 tests in 0.004s
+
+FAILED (errors=6)
