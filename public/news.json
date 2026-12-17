@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated_at": "2026-12-16T09:30:58.054919+00:00",
+  "generated_at": "2026-12-17T01:49:32.552671+00:00",
   "items": [
     {
       "id": "0a23040d9577d7ccc39f",
@@ -358,28 +358,6 @@
       "category": "Course news"
     },
     {
-      "id": "d07e39e2d78372164ef7",
-      "course_id": "the-vines",
-      "title": "Pixar Quiz Night",
-      "summary": "To Infinity and Beyond for our next family friendly quiz night! The post Pixar",
-      "url": "https://www.vines.com.au/quiz/",
-      "image": null,
-      "images": [],
-      "published_at": "2026-11-14T03:38:02+00:00",
-      "category": "Course news"
-    },
-    {
-      "id": "94a90bbce9c7a10c8ee1",
-      "course_id": "the-vines",
-      "title": "Dinner & Show – Music of Billy Joel & Adele",
-      "summary": "Spend an evening under the stars with our first dinner & show of 2027.",
-      "url": "https://www.vines.com.au/dinnershow/",
-      "image": null,
-      "images": [],
-      "published_at": "2026-11-13T02:16:05+00:00",
-      "category": "Course news"
-    },
-    {
       "id": "136fd854a9a07e360824",
       "course_id": "collier-park",
       "title": "DRIVING RANGE HOURS | NOVEMBER",
@@ -558,7 +536,7 @@
     },
     {
       "course_id": "marri-park",
-      "status": "unavailable"
+      "status": "no_feed"
     },
     {
       "course_id": "maylands",
@@ -626,7 +604,7 @@
     },
     {
       "course_id": "the-vines",
-      "status": "checked"
+      "status": "unavailable"
     },
     {
       "course_id": "wanneroo-golf-club",
