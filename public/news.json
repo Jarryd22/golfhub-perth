@@ -1,7 +1,31 @@
 {
   "schema": 1,
-  "generated_at": "2026-12-17T01:49:32.552671+00:00",
+  "generated_at": "2026-12-18T00:47:12.755541+00:00",
   "items": [
+    {
+      "id": "73cd437c0b91326c5d36",
+      "course_id": "sun-city",
+      "title": "Halfway House, Member On-Course Pricing & No BYO Reminder",
+      "summary": "Dear Members, We have some good news to share regarding our Halfway House and",
+      "url": "https://www.suncitycountryclub.com.au/cms/2026/12/20109/",
+      "image": null,
+      "images": [],
+      "published_at": "2026-12-17T09:33:35+00:00",
+      "category": "Course news"
+    },
+    {
+      "id": "01a617ca839c62c61927",
+      "course_id": "wembley",
+      "title": "The 2027 Australian Golf Foundation Junior Girls Scholarship",
+      "summary": "Applications are now open for the 2027 Australian Golf Foundation Junior Girls Scholarship at",
+      "url": "https://www.wembleygolf.com.au/cms/2026/12/the-2027-australian-golf-foundation-junior-girls-scholarship/",
+      "image": "https://www.wembleygolf.com.au/cms/wp-content/uploads/2026/02/e-news-AGF-Scholarship-2026.jpg",
+      "images": [
+        "https://www.wembleygolf.com.au/cms/wp-content/uploads/2026/02/e-news-AGF-Scholarship-2026.jpg"
+      ],
+      "published_at": "2026-12-17T01:53:05+00:00",
+      "category": "Course news"
+    },
     {
       "id": "0a23040d9577d7ccc39f",
       "course_id": "gosnells-golf-club",
@@ -232,19 +256,6 @@
       "category": "Course news"
     },
     {
-      "id": "f0e0227cfcd0fc348297",
-      "course_id": "sun-city",
-      "title": "Cancer Council Charity Day",
-      "summary": "Following months of planning the Cancer Council fundraising event will take place this Sunday.",
-      "url": "https://www.suncitycountryclub.com.au/cms/2026/11/cancer-council-charity-day/",
-      "image": "https://www.suncitycountryclub.com.au/cms/wp-content/uploads/2026/11/Hole_Challenges_Sponsors_v4.png",
-      "images": [
-        "https://www.suncitycountryclub.com.au/cms/wp-content/uploads/2026/11/Hole_Challenges_Sponsors_v4.png"
-      ],
-      "published_at": "2026-11-30T11:39:23+00:00",
-      "category": "Course news"
-    },
-    {
       "id": "307b6b6bd5bbd7cb8d54",
       "course_id": "the-vines",
       "title": "Festival of Golf 2027",
@@ -329,19 +340,6 @@
         "https://www.wembleygolf.com.au/cms/wp-content/uploads/2026/11/m-long-article-pics-dec-26-3.png"
       ],
       "published_at": "2026-11-24T07:54:38+00:00",
-      "category": "Course news"
-    },
-    {
-      "id": "afc026bd2740f76a8e32",
-      "course_id": "wembley",
-      "title": "Junior Girls’ Golf at Wembley",
-      "summary": "Looking to start your daughter's golf journey? Discover the coaching, scholarships and on-course opportunities",
-      "url": "https://www.wembleygolf.com.au/cms/2026/11/junior-girls-golf-at-wembley/",
-      "image": "https://www.wembleygolf.com.au/cms/wp-content/uploads/2026/11/Untitled-Design-32.png",
-      "images": [
-        "https://www.wembleygolf.com.au/cms/wp-content/uploads/2026/11/Untitled-Design-32.png"
-      ],
-      "published_at": "2026-11-24T01:09:00+00:00",
       "category": "Course news"
     },
     {
@@ -468,11 +466,11 @@
     },
     {
       "course_id": "araluen",
-      "status": "checked"
+      "status": "unavailable"
     },
     {
       "course_id": "boddington-golf-club",
-      "status": "no_feed"
+      "status": "unavailable"
     },
     {
       "course_id": "carramar",
@@ -568,7 +566,7 @@
     },
     {
       "course_id": "preston-beach",
-      "status": "no_feed"
+      "status": "unavailable"
     },
     {
       "course_id": "rockingham",
@@ -608,7 +606,7 @@
     },
     {
       "course_id": "wanneroo-golf-club",
-      "status": "checked"
+      "status": "unavailable"
     },
     {
       "course_id": "waroona-golf-club",
