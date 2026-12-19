@@ -1,7 +1,31 @@
 {
   "schema": 1,
-  "generated_at": "2026-12-18T00:47:12.755541+00:00",
+  "generated_at": "2026-12-19T00:41:15.371643+00:00",
   "items": [
+    {
+      "id": "03d3ce302f13abdd61ba",
+      "course_id": "hartfield",
+      "title": "Joondalup Junior Open",
+      "summary": "The post Joondalup Junior Open appeared first on Hartfield Country Club .",
+      "url": "https://www.hartfieldgolf.com.au/cms/2026/12/joondalup-junior-open/",
+      "image": "https://www.hartfieldgolf.com.au/cms/wp-content/uploads/2026/12/joon.png",
+      "images": [
+        "https://www.hartfieldgolf.com.au/cms/wp-content/uploads/2026/12/joon.png"
+      ],
+      "published_at": "2026-12-19T00:09:06+00:00",
+      "category": "Course news"
+    },
+    {
+      "id": "d65173c933d0188c570f",
+      "course_id": "wembley",
+      "title": "Golf Etiquette & Pace of Play",
+      "summary": "Discover golf etiquette tips at Wembley Golf Course. Learn how to improve pace of",
+      "url": "https://www.wembleygolf.com.au/cms/2026/12/golf-etiquette-pace-of-play/",
+      "image": null,
+      "images": [],
+      "published_at": "2026-12-18T03:15:54+00:00",
+      "category": "Course news"
+    },
     {
       "id": "73cd437c0b91326c5d36",
       "course_id": "sun-city",
@@ -12,6 +36,17 @@
       "images": [],
       "published_at": "2026-12-17T09:33:35+00:00",
       "category": "Course news"
+    },
+    {
+      "id": "0bd843d7414c10627ac1",
+      "course_id": "the-vines",
+      "title": "Twilight Wedding Expo",
+      "summary": "Calling all engaged couples... Experience the Vines at twilight! The post Twilight Wedding Expo",
+      "url": "https://www.vines.com.au/uncategorized/twilight-wedding-expo-2/",
+      "image": null,
+      "images": [],
+      "published_at": "2026-12-17T06:07:39+00:00",
+      "category": "Offers"
     },
     {
       "id": "01a617ca839c62c61927",
@@ -119,19 +154,6 @@
         "https://www.hartfieldgolf.com.au/cms/wp-content/uploads/2026/12/Hartfield-SummerCup-TC-Final.png"
       ],
       "published_at": "2026-12-10T01:34:44+00:00",
-      "category": "Course news"
-    },
-    {
-      "id": "b1fed8b041a73c3d80fc",
-      "course_id": "hartfield",
-      "title": "$25 Friday Night Dinner December 18th",
-      "summary": "The post $25 Friday Night Dinner December 18th appeared first on Hartfield Country Club",
-      "url": "https://www.hartfieldgolf.com.au/cms/2026/12/25-friday-night-dinner-december-18th/",
-      "image": "https://www.hartfieldgolf.com.au/cms/wp-content/uploads/2026/12/Dec-1-1.png",
-      "images": [
-        "https://www.hartfieldgolf.com.au/cms/wp-content/uploads/2026/12/Dec-1-1.png"
-      ],
-      "published_at": "2026-12-10T00:16:04+00:00",
       "category": "Course news"
     },
     {
@@ -327,22 +349,6 @@
       "category": "Course news"
     },
     {
-      "id": "5e5714ae53f3f5e51d11",
-      "course_id": "wembley",
-      "title": "Why Golf Seems Easier After a Break",
-      "summary": "Forced into an unexpected break by illness and injury, Michael Long shares why time",
-      "url": "https://www.wembleygolf.com.au/cms/2026/11/why-golf-seems-easier-after-a-break/",
-      "image": "https://www.wembleygolf.com.au/cms/wp-content/uploads/2026/11/m-long-article-pics-dec-26.png",
-      "images": [
-        "https://www.wembleygolf.com.au/cms/wp-content/uploads/2026/11/m-long-article-pics-dec-26.png",
-        "https://www.wembleygolf.com.au/cms/wp-content/uploads/2026/11/m-long-article-pics-dec-26-2.png",
-        "https://www.wembleygolf.com.au/cms/wp-content/uploads/2026/11/m-long-article-pics-dec-26-1.png",
-        "https://www.wembleygolf.com.au/cms/wp-content/uploads/2026/11/m-long-article-pics-dec-26-3.png"
-      ],
-      "published_at": "2026-11-24T07:54:38+00:00",
-      "category": "Course news"
-    },
-    {
       "id": "9857ac5a4e4f51a6f021",
       "course_id": "gosnells-golf-club",
       "title": "Vale Notice – William “Billy” Rankin (1945–2026)",
@@ -353,6 +359,17 @@
         "https://www.gosnellsgc.com.au/cms/wp-content/uploads/2026/11/Gosnells-Golf-Club-Memorial-Tribute.png"
       ],
       "published_at": "2026-11-23T00:48:09+00:00",
+      "category": "Course news"
+    },
+    {
+      "id": "d07e39e2d78372164ef7",
+      "course_id": "the-vines",
+      "title": "Pixar Quiz Night",
+      "summary": "To Infinity and Beyond for our next family friendly quiz night! The post Pixar",
+      "url": "https://www.vines.com.au/quiz/",
+      "image": null,
+      "images": [],
+      "published_at": "2026-11-14T03:38:02+00:00",
       "category": "Course news"
     },
     {
@@ -466,11 +483,11 @@
     },
     {
       "course_id": "araluen",
-      "status": "unavailable"
+      "status": "checked"
     },
     {
       "course_id": "boddington-golf-club",
-      "status": "unavailable"
+      "status": "no_feed"
     },
     {
       "course_id": "carramar",
@@ -566,7 +583,7 @@
     },
     {
       "course_id": "preston-beach",
-      "status": "unavailable"
+      "status": "no_feed"
     },
     {
       "course_id": "rockingham",
@@ -602,11 +619,11 @@
     },
     {
       "course_id": "the-vines",
-      "status": "unavailable"
+      "status": "checked"
     },
     {
       "course_id": "wanneroo-golf-club",
-      "status": "unavailable"
+      "status": "checked"
     },
     {
       "course_id": "waroona-golf-club",
