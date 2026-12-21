@@ -1,7 +1,18 @@
 {
   "schema": 1,
-  "generated_at": "2026-12-19T23:55:31.606375+00:00",
+  "generated_at": "2026-12-21T00:30:32.304996+00:00",
   "items": [
+    {
+      "id": "b8382ac6b10402eeb52b",
+      "course_id": "mosman-park",
+      "title": "Golf Australia Cyber Issue – Handicapping Restrictions",
+      "summary": "Important notice to GOLF Members ⛳️ As a precaution, Golf Australia has temporarily disconnected",
+      "url": "https://www.mosmanparkgolfclub.com.au/cms/2026/12/golf-australia-cyber-issue-handicapping-restrictions/",
+      "image": null,
+      "images": [],
+      "published_at": "2026-12-20T10:07:17+00:00",
+      "category": "Course news"
+    },
     {
       "id": "03d3ce302f13abdd61ba",
       "course_id": "hartfield",
@@ -362,6 +373,17 @@
       "category": "Course news"
     },
     {
+      "id": "d07e39e2d78372164ef7",
+      "course_id": "the-vines",
+      "title": "Pixar Quiz Night",
+      "summary": "To Infinity and Beyond for our next family friendly quiz night! The post Pixar",
+      "url": "https://www.vines.com.au/quiz/",
+      "image": null,
+      "images": [],
+      "published_at": "2026-11-14T03:38:02+00:00",
+      "category": "Course news"
+    },
+    {
       "id": "136fd854a9a07e360824",
       "course_id": "collier-park",
       "title": "DRIVING RANGE HOURS | NOVEMBER",
@@ -389,19 +411,6 @@
       ],
       "published_at": "2026-11-04T08:08:12+00:00",
       "category": "Course news"
-    },
-    {
-      "id": "2f2dcbc750fc914d54b1",
-      "course_id": "mosman-park",
-      "title": "Ladies Christmas Lunch, Thursday December 3",
-      "summary": "The post Ladies Christmas Lunch, Thursday December 3 appeared first on Mosman Park Golf",
-      "url": "https://www.mosmanparkgolfclub.com.au/cms/2026/10/ladies-christmas-lunch-thursday-december-3/",
-      "image": "https://www.mosmanparkgolfclub.com.au/cms/wp-content/uploads/2026/10/Ladies-Christmas-Lunch-2026.jpg",
-      "images": [
-        "https://www.mosmanparkgolfclub.com.au/cms/wp-content/uploads/2026/10/Ladies-Christmas-Lunch-2026.jpg"
-      ],
-      "published_at": "2026-10-30T03:20:32+00:00",
-      "category": "Events"
     },
     {
       "id": "d69c06be4287d3be431b",
@@ -441,17 +450,6 @@
       "category": "Course news"
     },
     {
-      "id": "92f702db4a7262e67069",
-      "course_id": "mosman-park",
-      "title": "Demo MGI Electric Buggies at the Pro Shop",
-      "summary": "The Pro Shop is now stocking MGI Electric Golf Buggies. We current have four",
-      "url": "https://www.mosmanparkgolfclub.com.au/cms/2026/10/demo-mgi-electric-buggies-at-the-pro-shop/",
-      "image": null,
-      "images": [],
-      "published_at": "2026-10-02T02:36:25+00:00",
-      "category": "Course news"
-    },
-    {
       "id": "25f973ca6ada33a94379",
       "course_id": "pinjarra",
       "title": "CONGRATULATIONS JULIE REID!",
@@ -476,7 +474,7 @@
     },
     {
       "course_id": "boddington-golf-club",
-      "status": "unavailable"
+      "status": "no_feed"
     },
     {
       "course_id": "carramar",
@@ -504,7 +502,7 @@
     },
     {
       "course_id": "hamersley",
-      "status": "no_feed"
+      "status": "unavailable"
     },
     {
       "course_id": "hartfield",
@@ -540,7 +538,7 @@
     },
     {
       "course_id": "marri-park",
-      "status": "no_feed"
+      "status": "unavailable"
     },
     {
       "course_id": "maylands",
@@ -572,7 +570,7 @@
     },
     {
       "course_id": "preston-beach",
-      "status": "unavailable"
+      "status": "no_feed"
     },
     {
       "course_id": "rockingham",
@@ -608,7 +606,7 @@
     },
     {
       "course_id": "the-vines",
-      "status": "unavailable"
+      "status": "checked"
     },
     {
       "course_id": "wanneroo-golf-club",
