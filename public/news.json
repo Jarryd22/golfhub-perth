@@ -1,7 +1,80 @@
 {
   "schema": 1,
-  "generated_at": "2026-12-21T00:30:32.304996+00:00",
+  "generated_at": "2026-12-22T02:44:57.380112+00:00",
   "items": [
+    {
+      "id": "8415be34b6843951f000",
+      "course_id": "sun-city",
+      "title": "Little Bit of Christmas Cheer",
+      "summary": "A heartfelt thank you to everyone who helped make this week so special! It’s",
+      "url": "https://www.suncitycountryclub.com.au/cms/2026/12/little-bit-of-christmas-cheer/",
+      "image": "https://www.suncitycountryclub.com.au/cms/wp-content/uploads/2026/12/1.jpg",
+      "images": [
+        "https://www.suncitycountryclub.com.au/cms/wp-content/uploads/2026/12/1.jpg",
+        "https://www.suncitycountryclub.com.au/cms/wp-content/uploads/2026/12/2.jpg",
+        "https://www.suncitycountryclub.com.au/cms/wp-content/uploads/2026/12/3.jpg",
+        "https://www.suncitycountryclub.com.au/cms/wp-content/uploads/2026/12/4.jpg"
+      ],
+      "published_at": "2026-12-21T10:01:04+00:00",
+      "category": "Events"
+    },
+    {
+      "id": "66d75721f78b43703259",
+      "course_id": "sun-city",
+      "title": "Christmas Opening Hours",
+      "summary": "The festive season is almost here! We’ve put together our Christmas and New Year",
+      "url": "https://www.suncitycountryclub.com.au/cms/2026/12/christmas-opening-hours/",
+      "image": null,
+      "images": [],
+      "published_at": "2026-12-21T09:54:42+00:00",
+      "category": "Events"
+    },
+    {
+      "id": "07efd8837e010ddfd340",
+      "course_id": "rockingham",
+      "title": "Summer Cup 2027",
+      "summary": "SUMMER CUP 2027 Saturday, 13 February 2027 Join us at Rockingham Golf Club for",
+      "url": "https://www.rockinghamgolfclub.com.au/cms/2026/12/summer-cup-2027/",
+      "image": null,
+      "images": [],
+      "published_at": "2026-12-21T07:11:44+00:00",
+      "category": "Course news"
+    },
+    {
+      "id": "c59b187068b2492114d5",
+      "course_id": "nedlands-golf-club",
+      "title": "2026 Festive Trading Hours",
+      "summary": "The post 2026 Festive Trading Hours appeared first on Nedlands Golf Club .",
+      "url": "https://www.nedlandsgolfclub.com.au/cms/2026/12/2026-festive-trading-hours/",
+      "image": "https://www.nedlandsgolfclub.com.au/cms/wp-content/uploads/2026/12/2026-Festive-Trading-Hours-.jpg",
+      "images": [
+        "https://www.nedlandsgolfclub.com.au/cms/wp-content/uploads/2026/12/2026-Festive-Trading-Hours-.jpg"
+      ],
+      "published_at": "2026-12-21T06:42:32+00:00",
+      "category": "Course news"
+    },
+    {
+      "id": "d4594090c36b6f3da2fa",
+      "course_id": "rockingham",
+      "title": "Dave Sinclair Memorial – Australia Day",
+      "summary": "AUSTRALIA DAY 2027 Dave Sinclair Memorial Join us at Rockingham Golf Club on Tuesday,",
+      "url": "https://www.rockinghamgolfclub.com.au/cms/2026/12/dave-sinclair-memorial-australia-day/",
+      "image": null,
+      "images": [],
+      "published_at": "2026-12-21T06:18:03+00:00",
+      "category": "Course news"
+    },
+    {
+      "id": "bf33765c6a428496de42",
+      "course_id": "sun-city",
+      "title": "Golf Australia Connect – Handicaps",
+      "summary": "Following a security breach Golf Australia have temporarily suspended Golf Connect activity. This means",
+      "url": "https://www.suncitycountryclub.com.au/cms/2026/12/golf-australia-connect-handicaps/",
+      "image": null,
+      "images": [],
+      "published_at": "2026-12-21T02:09:13+00:00",
+      "category": "Course news"
+    },
     {
       "id": "b8382ac6b10402eeb52b",
       "course_id": "mosman-park",
@@ -86,17 +159,6 @@
       "category": "Course news"
     },
     {
-      "id": "4c95e47748043350e79e",
-      "course_id": "sun-city",
-      "title": "Friday 18th December Christmas Buffet – Fully Booked",
-      "summary": "🎄CHRISTMAS BUFFET DINNER – THIS FRIDAY!🎄 If you have made a booking, we are",
-      "url": "https://www.suncitycountryclub.com.au/cms/2026/12/friday-18th-december-christmas-buffet-fully-booked/",
-      "image": null,
-      "images": [],
-      "published_at": "2026-12-15T08:51:14+00:00",
-      "category": "Events"
-    },
-    {
       "id": "97215941dd05d6e1b2d0",
       "course_id": "rockingham",
       "title": "Christmas Members’ Draw",
@@ -128,19 +190,6 @@
       "images": [],
       "published_at": "2026-12-14T00:46:20+00:00",
       "category": "Course news"
-    },
-    {
-      "id": "e5275a415d2540820de6",
-      "course_id": "rockingham",
-      "title": "Christmas Trading Hours 2026",
-      "summary": "The post Christmas Trading Hours 2026 appeared first on Rockingham Golf Club .",
-      "url": "https://www.rockinghamgolfclub.com.au/cms/2026/12/christmas-trading-hours-2026/",
-      "image": "https://www.rockinghamgolfclub.com.au/cms/wp-content/uploads/2026/12/2026-1.png",
-      "images": [
-        "https://www.rockinghamgolfclub.com.au/cms/wp-content/uploads/2026/12/2026-1.png"
-      ],
-      "published_at": "2026-12-10T07:23:26+00:00",
-      "category": "Events"
     },
     {
       "id": "d05d8cbff533371774cf",
@@ -192,17 +241,6 @@
       "category": "Course news"
     },
     {
-      "id": "0feb82e39235981837f2",
-      "course_id": "sun-city",
-      "title": "COURSE UPDATE – ONGOING BIRD DAMAGE",
-      "summary": "Dear Members, We wish to advise members that the ongoing bird damage across the",
-      "url": "https://www.suncitycountryclub.com.au/cms/2026/12/course-update-ongoing-bird-damage/",
-      "image": null,
-      "images": [],
-      "published_at": "2026-12-09T02:01:32+00:00",
-      "category": "Course news"
-    },
-    {
       "id": "1b47da25503616ea2fc0",
       "course_id": "hartfield",
       "title": "Capel Junior open 2027",
@@ -213,17 +251,6 @@
         "https://www.hartfieldgolf.com.au/cms/wp-content/uploads/2026/12/caple-junior.png"
       ],
       "published_at": "2026-12-08T23:19:37+00:00",
-      "category": "Course news"
-    },
-    {
-      "id": "47ec038b60ff26723916",
-      "course_id": "rockingham",
-      "title": "Kitchen – Saturday 12th December 2026",
-      "summary": "Dear Members, Please be advised that due to a private function, the kitchen will",
-      "url": "https://www.rockinghamgolfclub.com.au/cms/2026/12/kitchen-saturday-12th-december-2026/",
-      "image": null,
-      "images": [],
-      "published_at": "2026-12-08T07:42:16+00:00",
       "category": "Course news"
     },
     {
@@ -253,28 +280,6 @@
         "https://collierparkgolf.com.au/wp-content/uploads/2026/12/Driving-Range-Hours-November-1-scaled.png"
       ],
       "published_at": "2026-12-04T01:23:07+00:00",
-      "category": "Course news"
-    },
-    {
-      "id": "1ff4fe7c87b6e3aaeee0",
-      "course_id": "sun-city",
-      "title": "Join the Sod Squad",
-      "summary": "We’re inviting members to join the Sod Squad, our volunteer course working group coordinated",
-      "url": "https://www.suncitycountryclub.com.au/cms/2026/12/join-the-sod-squad/",
-      "image": null,
-      "images": [],
-      "published_at": "2026-12-03T09:47:23+00:00",
-      "category": "Course news"
-    },
-    {
-      "id": "4e19b4577b3d0d93bb02",
-      "course_id": "nedlands-golf-club",
-      "title": "2026 AGM & 25/26 Annual Report",
-      "summary": "The 2026 Annual General Meeting is on Tuesday 8th December at 7pm in the",
-      "url": "https://www.nedlandsgolfclub.com.au/cms/2026/12/2026-agm-25-26-annual-report/",
-      "image": null,
-      "images": [],
-      "published_at": "2026-12-01T07:00:25+00:00",
       "category": "Course news"
     },
     {
@@ -373,17 +378,6 @@
       "category": "Course news"
     },
     {
-      "id": "d07e39e2d78372164ef7",
-      "course_id": "the-vines",
-      "title": "Pixar Quiz Night",
-      "summary": "To Infinity and Beyond for our next family friendly quiz night! The post Pixar",
-      "url": "https://www.vines.com.au/quiz/",
-      "image": null,
-      "images": [],
-      "published_at": "2026-11-14T03:38:02+00:00",
-      "category": "Course news"
-    },
-    {
       "id": "136fd854a9a07e360824",
       "course_id": "collier-park",
       "title": "DRIVING RANGE HOURS | NOVEMBER",
@@ -448,19 +442,6 @@
       "images": [],
       "published_at": "2026-10-07T00:35:46+00:00",
       "category": "Course news"
-    },
-    {
-      "id": "25f973ca6ada33a94379",
-      "course_id": "pinjarra",
-      "title": "CONGRATULATIONS JULIE REID!",
-      "summary": "Julie Reid has taken home overall silver nett winner in Country Week! Congratulations Julie,",
-      "url": "https://www.pinjarragolf.com.au/cms/2026/09/congratulations-julie-reid/",
-      "image": "https://www.pinjarragolf.com.au/cms/wp-content/uploads/2026/09/Julie-Winner.jpg",
-      "images": [
-        "https://www.pinjarragolf.com.au/cms/wp-content/uploads/2026/09/Julie-Winner.jpg"
-      ],
-      "published_at": "2026-09-22T02:20:39+00:00",
-      "category": "Course news"
     }
   ],
   "sources": [
@@ -470,7 +451,7 @@
     },
     {
       "course_id": "araluen",
-      "status": "checked"
+      "status": "unavailable"
     },
     {
       "course_id": "boddington-golf-club",
@@ -490,7 +471,7 @@
     },
     {
       "course_id": "embleton",
-      "status": "no_feed"
+      "status": "unavailable"
     },
     {
       "course_id": "fremantle",
@@ -502,7 +483,7 @@
     },
     {
       "course_id": "hamersley",
-      "status": "unavailable"
+      "status": "no_feed"
     },
     {
       "course_id": "hartfield",
@@ -538,7 +519,7 @@
     },
     {
       "course_id": "marri-park",
-      "status": "unavailable"
+      "status": "no_feed"
     },
     {
       "course_id": "maylands",
@@ -582,7 +563,7 @@
     },
     {
       "course_id": "sea-view",
-      "status": "checked"
+      "status": "unavailable"
     },
     {
       "course_id": "secret-harbour",
@@ -606,15 +587,15 @@
     },
     {
       "course_id": "the-vines",
-      "status": "checked"
+      "status": "unavailable"
     },
     {
       "course_id": "wanneroo-golf-club",
-      "status": "checked"
+      "status": "unavailable"
     },
     {
       "course_id": "waroona-golf-club",
-      "status": "checked"
+      "status": "unavailable"
     },
     {
       "course_id": "wembley",
