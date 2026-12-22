@@ -160,6 +160,28 @@ def retry_transient_results(
     return attempts, recovered
 
 
+def gate_diagnostics(sites, by_name):
+    """Emit only fixed labels/counts, never provider error strings or URLs."""
+    counts = {}
+    for site in sites:
+        error = by_name[site.name].get("error")
+        if not error:
+            category = "success"
+        else:
+            text = error.lower() if isinstance(error, str) else ""
+            match = re.search(r"http error ([1-5][0-9]{2})\b", text)
+            category = ("http_" + match.group(1) if match else
+                        "timeout" if "timed out" in text or "timeout" in text else
+                        "tls" if "ssl" in text or "certificate" in text else
+                        "dns" if "name resolution" in text or "getaddrinfo" in text else
+                        "connection" if "connection reset" in text or "connection refused" in text else
+                        "other")
+        provider = site.provider if site.provider in ("miclub", "quick18", "wembley", "collier") else "other"
+        key = provider + ":" + category
+        counts[key] = counts.get(key, 0) + 1
+    return json.dumps(counts, sort_keys=True)
+
+
 def main() -> int:
     parser = argparse.ArgumentParser()
     parser.add_argument("--start-offset", type=int, required=True)
@@ -208,6 +230,7 @@ def main() -> int:
             fresh_live_successes = sum(not by_name[site.name].get("error") for site in live_sites)
             required = minimum_live_successes(len(live_sites))
             if fresh_live_successes < required:
+                print("Health gate diagnostics: " + gate_diagnostics(live_sites, by_name), flush=True)
                 raise RuntimeError(
                     f"Health gate failed for {date_str} {hole_type} holes: "
                     f"{fresh_live_successes}/{len(live_sites)} live providers succeeded; {required} required"

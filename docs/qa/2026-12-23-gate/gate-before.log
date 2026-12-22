@@ -1,0 +1,22 @@
+F.F
+======================================================================
+FAIL: test_failure_diagnostics_are_sanitized_and_gate_still_blocks (test_cache_gate_diagnostics.GateDiagnosticsTests.test_failure_diagnostics_are_sanitized_and_gate_still_blocks)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/workspace/golfhub-incident-20261223/tests/test_cache_gate_diagnostics.py", line 22, in test_failure_diagnostics_are_sanitized_and_gate_still_blocks
+    self.assertIn('Health gate diagnostics:',text)
+AssertionError: 'Health gate diagnostics:' not found in ''
+
+======================================================================
+FAIL: test_unknown_errors_are_not_echoed (test_cache_gate_diagnostics.GateDiagnosticsTests.test_unknown_errors_are_not_echoed)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/workspace/golfhub-incident-20261223/tests/test_cache_gate_diagnostics.py", line 36, in test_unknown_errors_are_not_echoed
+    self.assertIn('other',text);self.assertNotIn('PRIVATE',text);self.assertNotIn('arbitrary',text)
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: 'other' not found in ''
+
+----------------------------------------------------------------------
+Ran 3 tests in 0.012s
+
+FAILED (failures=2)

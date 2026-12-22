@@ -1,0 +1,37 @@
+........WARNING:root:Retrying 1 empty weather forecasts after 0.0s
+...WARNING:root:Weather lookup failed for Araluen: weather offline
+.....................Validated and indexed 28 complete cached days
+Delayed cache retry for Hamersley 2026-10-04 18 holes after transport failure: timed out
+Delayed cache retry failed for Hamersley: timed out
+Delayed cache retry for Hamersley 2026-10-04 18 holes after transport failure: timed out
+Delayed cache retry recovered Hamersley 2026-10-04 18 holes
+Wrote /tmp/tmpwma8d4i4/2026-10-04/18.json (3 courses, 3/3 fresh live, 0 stale fallbacks)
+Wrote /tmp/tmpwma8d4i4/2026-10-04/9.json (3 courses, 2/3 fresh live, 0 stale fallbacks)
+Delayed cache retry for Hamersley 2026-10-04 18 holes after transport failure: timed out
+Delayed cache retry failed for Hamersley: timed out
+Health gate diagnostics: {"miclub:timeout": 2, "quick18:timeout": 1}
+........Delayed cache retry for Hamersley 2026-10-04 18 holes after transport failure: timed out
+Delayed cache retry failed for Hamersley: [Errno 104] Connection reset by peer
+Delayed cache retry for Hamersley 2026-10-04 18 holes after transport failure: timed out
+Delayed cache retry recovered Hamersley 2026-10-04 18 holes
+Delayed cache retry for course0 2026-10-04 18 holes after transport failure: timed out
+Delayed cache retry recovered course0 2026-10-04 18 holes
+Delayed cache retry for course1 2026-10-04 18 holes after transport failure: timed out
+Delayed cache retry recovered course1 2026-10-04 18 holes
+Delayed cache retry for course2 2026-10-04 18 holes after transport failure: timed out
+Delayed cache retry recovered course2 2026-10-04 18 holes
+Delayed cache retry for Hamersley 2026-10-04 18 holes after transport failure: timed out
+Delayed cache retry failed for Hamersley: parse failure
+::warning::Weather preparation worker_failed: 0/2 locations available; network budget 1s. Unavailable weather will not be fetched again by tee-time shards.
+.::warning::Weather preparation timed_out: 0/2 locations available; network budget 1s. Unavailable weather will not be fetched again by tee-time shards.
+.::warning::Weather preparation invalid_checkpoint: 0/2 locations available; network budget 1s. Unavailable weather will not be fetched again by tee-time shards.
+::warning::Weather preparation invalid_checkpoint: 0/2 locations available; network budget 1s. Unavailable weather will not be fetched again by tee-time shards.
+::warning::Weather preparation invalid_checkpoint: 0/2 locations available; network budget 1s. Unavailable weather will not be fetched again by tee-time shards.
+::warning::Weather preparation invalid_checkpoint: 0/2 locations available; network budget 1s. Unavailable weather will not be fetched again by tee-time shards.
+.Weather preparation complete: 2/2 locations available; network budget 1s. Unavailable weather will not be fetched again by tee-time shards.
+.::warning::Weather preparation timed_out: 1/2 locations available; network budget 1s. Unavailable weather will not be fetched again by tee-time shards.
+..
+----------------------------------------------------------------------
+Ran 46 tests in 1.205s
+
+OK
