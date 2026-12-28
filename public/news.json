@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated_at": "2026-12-27T00:56:08.173892+00:00",
+  "generated_at": "2026-12-28T01:21:58.024071+00:00",
   "items": [
     {
       "id": "edf7e77a4ac04335c7b3",
@@ -316,28 +316,6 @@
       "category": "Course news"
     },
     {
-      "id": "a0ea5cd304b23160d0ac",
-      "course_id": "the-vines",
-      "title": "Heineken Classic",
-      "summary": "Tee off with our annual Heineken Classic in January 2027. The post Heineken Classic",
-      "url": "https://www.vines.com.au/heinekenclassic/",
-      "image": null,
-      "images": [],
-      "published_at": "2026-11-25T03:34:10+00:00",
-      "category": "Course news"
-    },
-    {
-      "id": "d07e39e2d78372164ef7",
-      "course_id": "the-vines",
-      "title": "Pixar Quiz Night",
-      "summary": "To Infinity and Beyond for our next family friendly quiz night! The post Pixar",
-      "url": "https://www.vines.com.au/quiz/",
-      "image": null,
-      "images": [],
-      "published_at": "2026-11-14T03:38:02+00:00",
-      "category": "Course news"
-    },
-    {
       "id": "136fd854a9a07e360824",
       "course_id": "collier-park",
       "title": "DRIVING RANGE HOURS | NOVEMBER",
@@ -384,7 +362,7 @@
     },
     {
       "course_id": "araluen",
-      "status": "checked"
+      "status": "unavailable"
     },
     {
       "course_id": "boddington-golf-club",
@@ -452,7 +430,7 @@
     },
     {
       "course_id": "marri-park",
-      "status": "unavailable"
+      "status": "no_feed"
     },
     {
       "course_id": "maylands",
@@ -496,7 +474,7 @@
     },
     {
       "course_id": "sea-view",
-      "status": "checked"
+      "status": "unavailable"
     },
     {
       "course_id": "secret-harbour",
@@ -520,15 +498,15 @@
     },
     {
       "course_id": "the-vines",
-      "status": "checked"
+      "status": "unavailable"
     },
     {
       "course_id": "wanneroo-golf-club",
-      "status": "checked"
+      "status": "unavailable"
     },
     {
       "course_id": "waroona-golf-club",
-      "status": "checked"
+      "status": "unavailable"
     },
     {
       "course_id": "wembley",
