@@ -294,10 +294,29 @@ def _browser_headers(referer: str | None = None) -> dict:
     return headers
 
 
-def fetch_text(url: str, timeout: int = 25) -> str:
+def _read_miclub_public_page(response) -> str:
+    """Reject clear access gates without retaining their URL or page contents."""
+    charset = response.headers.get_content_charset() or "utf-8"
+    page = response.read().decode(charset, errors="replace")
+    host = (urllib.parse.urlparse(response.geturl()).hostname or "").lower()
+    title = re.search(r"<title\b[^>]*>(.*?)</title>", page, re.IGNORECASE | re.DOTALL)
+    title_text = " ".join(unescape(title.group(1)).lower().split()) if title else ""
+    visible_text = " ".join(html_to_text(page).lower().split())
+    if (
+        host == "cloudflareaccess.com" or host.endswith(".cloudflareaccess.com")
+        or ("sign in" in title_text and "cloudflare access" in title_text)
+        or "this miclub site is not open to the public yet" in visible_text
+    ):
+        raise RuntimeError("MiClub public availability is inaccessible (access gate)")
+    return page
+
+
+def fetch_text(url: str, timeout: int = 25, *, check_miclub_access: bool = False) -> str:
     request = urllib.request.Request(url, headers=_browser_headers())
     context = ssl.create_default_context()
     with urllib.request.urlopen(request, timeout=timeout, context=context) as response:
+        if check_miclub_access:
+            return _read_miclub_public_page(response)
         charset = response.headers.get_content_charset() or "utf-8"
         return response.read().decode(charset, errors="replace")
 
@@ -324,7 +343,7 @@ def fetch_site_text(site: Site, url: str, timeout: int = 25) -> str:
                 if not isinstance(reason, (ConnectionError, TimeoutError)):
                     raise
                 time.sleep(1)
-        return fetch_text(url, timeout=timeout)
+        return fetch_text(url, timeout=timeout, check_miclub_access=site.provider.lower() == "miclub")
 
     context = ssl.create_default_context()
     cookie_jar = http.cookiejar.CookieJar()
@@ -345,13 +364,12 @@ def fetch_site_text(site: Site, url: str, timeout: int = 25) -> str:
     # Prime cookies/session from the main booking page.
     calendar_request = urllib.request.Request(calendar_url, headers=_browser_headers())
     with opener.open(calendar_request, timeout=timeout) as response:
-        response.read()
+        _read_miclub_public_page(response)
 
     # Then fetch the actual timesheet with the calendar as referer.
     page_request = urllib.request.Request(url, headers=_browser_headers(referer=calendar_url))
     with opener.open(page_request, timeout=timeout) as response:
-        charset = response.headers.get_content_charset() or "utf-8"
-        return response.read().decode(charset, errors="replace")
+        return _read_miclub_public_page(response)
 
 
 
@@ -1491,7 +1509,7 @@ def fetch_site_result(
     if "wembleygolf.com.au" in site.domain.lower():
         url = wembley_calendar_url(site, date_str)
         try:
-            calendar_html = fetch_text(url)
+            calendar_html = fetch_text(url, check_miclub_access=True)
             wembley_fallback = fetch_wembley_calendar_result(
                 site,
                 date_str,

@@ -1,0 +1,90 @@
+test_200_access_gates_are_errors_without_raw_page_or_redirect (test_cache_miclub_access.MiClubAccessTests.test_200_access_gates_are_errors_without_raw_page_or_redirect) ... 
+  test_200_access_gates_are_errors_without_raw_page_or_redirect (test_cache_miclub_access.MiClubAccessTests.test_200_access_gates_are_errors_without_raw_page_or_redirect) (body='<html><title>Si', redirected=True) ... FAIL
+  test_200_access_gates_are_errors_without_raw_page_or_redirect (test_cache_miclub_access.MiClubAccessTests.test_200_access_gates_are_errors_without_raw_page_or_redirect) (body='<html><title>Si', redirected=False) ... FAIL
+  test_200_access_gates_are_errors_without_raw_page_or_redirect (test_cache_miclub_access.MiClubAccessTests.test_200_access_gates_are_errors_without_raw_page_or_redirect) (body='<title>Sign in ', redirected=False) ... FAIL
+  test_200_access_gates_are_errors_without_raw_page_or_redirect (test_cache_miclub_access.MiClubAccessTests.test_200_access_gates_are_errors_without_raw_page_or_redirect) (body='<p>This MiClub ', redirected=False) ... FAIL
+  test_200_access_gates_are_errors_without_raw_page_or_redirect (test_cache_miclub_access.MiClubAccessTests.test_200_access_gates_are_errors_without_raw_page_or_redirect) (body='<p>Access</p>', redirected=True) ... FAIL
+test_all_gated_still_blocks_publication (test_cache_miclub_access.MiClubAccessTests.test_all_gated_still_blocks_publication) ... FAIL
+test_http_error_remains_error_without_retry (test_cache_miclub_access.MiClubAccessTests.test_http_error_remains_error_without_retry) ... ok
+test_public_populated_empty_and_benign_redirect_remain_successful (test_cache_miclub_access.MiClubAccessTests.test_public_populated_empty_and_benign_redirect_remain_successful) ... ok
+test_quick18_fetch_path_is_not_reclassified (test_cache_miclub_access.MiClubAccessTests.test_quick18_fetch_path_is_not_reclassified) ... ok
+test_shard_gate_preserves_prior_good_rows_as_stale (test_cache_miclub_access.MiClubAccessTests.test_shard_gate_preserves_prior_good_rows_as_stale) ... FAIL
+test_shard_genuine_empty_clears_prior_row (test_cache_miclub_access.MiClubAccessTests.test_shard_genuine_empty_clears_prior_row) ... ok
+test_wembley_calendar_gate_is_not_debug_saved (test_cache_miclub_access.MiClubAccessTests.test_wembley_calendar_gate_is_not_debug_saved) ... FAIL
+
+======================================================================
+FAIL: test_200_access_gates_are_errors_without_raw_page_or_redirect (test_cache_miclub_access.MiClubAccessTests.test_200_access_gates_are_errors_without_raw_page_or_redirect) (body='<html><title>Si', redirected=True)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/workspace/golfhub-gate-20261231/tests/test_cache_miclub_access.py", line 48, in test_200_access_gates_are_errors_without_raw_page_or_redirect
+    self.assertEqual(result['error'], ERROR)
+AssertionError: None != 'MiClub public availability is inaccessible (access gate)'
+
+======================================================================
+FAIL: test_200_access_gates_are_errors_without_raw_page_or_redirect (test_cache_miclub_access.MiClubAccessTests.test_200_access_gates_are_errors_without_raw_page_or_redirect) (body='<html><title>Si', redirected=False)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/workspace/golfhub-gate-20261231/tests/test_cache_miclub_access.py", line 48, in test_200_access_gates_are_errors_without_raw_page_or_redirect
+    self.assertEqual(result['error'], ERROR)
+AssertionError: None != 'MiClub public availability is inaccessible (access gate)'
+
+======================================================================
+FAIL: test_200_access_gates_are_errors_without_raw_page_or_redirect (test_cache_miclub_access.MiClubAccessTests.test_200_access_gates_are_errors_without_raw_page_or_redirect) (body='<title>Sign in ', redirected=False)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/workspace/golfhub-gate-20261231/tests/test_cache_miclub_access.py", line 48, in test_200_access_gates_are_errors_without_raw_page_or_redirect
+    self.assertEqual(result['error'], ERROR)
+AssertionError: None != 'MiClub public availability is inaccessible (access gate)'
+
+======================================================================
+FAIL: test_200_access_gates_are_errors_without_raw_page_or_redirect (test_cache_miclub_access.MiClubAccessTests.test_200_access_gates_are_errors_without_raw_page_or_redirect) (body='<p>This MiClub ', redirected=False)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/workspace/golfhub-gate-20261231/tests/test_cache_miclub_access.py", line 48, in test_200_access_gates_are_errors_without_raw_page_or_redirect
+    self.assertEqual(result['error'], ERROR)
+AssertionError: None != 'MiClub public availability is inaccessible (access gate)'
+
+======================================================================
+FAIL: test_200_access_gates_are_errors_without_raw_page_or_redirect (test_cache_miclub_access.MiClubAccessTests.test_200_access_gates_are_errors_without_raw_page_or_redirect) (body='<p>Access</p>', redirected=True)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/workspace/golfhub-gate-20261231/tests/test_cache_miclub_access.py", line 48, in test_200_access_gates_are_errors_without_raw_page_or_redirect
+    self.assertEqual(result['error'], ERROR)
+AssertionError: None != 'MiClub public availability is inaccessible (access gate)'
+
+======================================================================
+FAIL: test_all_gated_still_blocks_publication (test_cache_miclub_access.MiClubAccessTests.test_all_gated_still_blocks_publication)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/workspace/golfhub-gate-20261231/tests/test_cache_miclub_access.py", line 117, in test_all_gated_still_blocks_publication
+    self.run_shard(GATE, all_gated=True)
+  File "/workspace/golfhub-gate-20261231/tests/test_cache_miclub_access.py", line 87, in run_shard
+    with self.assertRaisesRegex(RuntimeError, 'Health gate failed'):
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: RuntimeError not raised
+
+======================================================================
+FAIL: test_shard_gate_preserves_prior_good_rows_as_stale (test_cache_miclub_access.MiClubAccessTests.test_shard_gate_preserves_prior_good_rows_as_stale)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/workspace/golfhub-gate-20261231/tests/test_cache_miclub_access.py", line 100, in test_shard_gate_preserves_prior_good_rows_as_stale
+    self.assertTrue(target.get('stale')); self.assertEqual(target['stale_reason'], ERROR)
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: None is not true
+
+======================================================================
+FAIL: test_wembley_calendar_gate_is_not_debug_saved (test_cache_miclub_access.MiClubAccessTests.test_wembley_calendar_gate_is_not_debug_saved)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/workspace/golfhub-gate-20261231/tests/test_cache_miclub_access.py", line 73, in test_wembley_calendar_gate_is_not_debug_saved
+    self.assertEqual(result['error'], ERROR); debug.assert_not_called()
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: 'Wembley calendar response did not contain the configured booking products' != 'MiClub public availability is inaccessible (access gate)'
+- Wembley calendar response did not contain the configured booking products
++ MiClub public availability is inaccessible (access gate)
+
+
+----------------------------------------------------------------------
+Ran 8 tests in 0.191s
+
+FAILED (failures=8)

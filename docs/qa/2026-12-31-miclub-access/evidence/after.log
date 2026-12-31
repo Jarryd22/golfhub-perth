@@ -1,0 +1,13 @@
+test_200_access_gates_are_errors_without_raw_page_or_redirect (test_cache_miclub_access.MiClubAccessTests.test_200_access_gates_are_errors_without_raw_page_or_redirect) ... ok
+test_all_gated_still_blocks_publication (test_cache_miclub_access.MiClubAccessTests.test_all_gated_still_blocks_publication) ... ok
+test_http_error_remains_error_without_retry (test_cache_miclub_access.MiClubAccessTests.test_http_error_remains_error_without_retry) ... ok
+test_public_populated_empty_and_benign_redirect_remain_successful (test_cache_miclub_access.MiClubAccessTests.test_public_populated_empty_and_benign_redirect_remain_successful) ... ok
+test_quick18_fetch_path_is_not_reclassified (test_cache_miclub_access.MiClubAccessTests.test_quick18_fetch_path_is_not_reclassified) ... ok
+test_shard_gate_preserves_prior_good_rows_as_stale (test_cache_miclub_access.MiClubAccessTests.test_shard_gate_preserves_prior_good_rows_as_stale) ... ok
+test_shard_genuine_empty_clears_prior_row (test_cache_miclub_access.MiClubAccessTests.test_shard_genuine_empty_clears_prior_row) ... ok
+test_wembley_calendar_gate_is_not_debug_saved (test_cache_miclub_access.MiClubAccessTests.test_wembley_calendar_gate_is_not_debug_saved) ... ok
+
+----------------------------------------------------------------------
+Ran 8 tests in 0.171s
+
+OK
