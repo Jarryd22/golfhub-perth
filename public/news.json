@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated_at": "2026-12-31T01:46:04.044500+00:00",
+  "generated_at": "2027-01-01T01:56:50.922623+00:00",
   "items": [
     {
       "id": "edf7e77a4ac04335c7b3",
@@ -73,19 +73,6 @@
       "image": null,
       "images": [],
       "published_at": "2026-12-21T07:11:44+00:00",
-      "category": "Course news"
-    },
-    {
-      "id": "c59b187068b2492114d5",
-      "course_id": "nedlands-golf-club",
-      "title": "2026 Festive Trading Hours",
-      "summary": "The post 2026 Festive Trading Hours appeared first on Nedlands Golf Club .",
-      "url": "https://www.nedlandsgolfclub.com.au/cms/2026/12/2026-festive-trading-hours/",
-      "image": "https://www.nedlandsgolfclub.com.au/cms/wp-content/uploads/2026/12/2026-Festive-Trading-Hours-.jpg",
-      "images": [
-        "https://www.nedlandsgolfclub.com.au/cms/wp-content/uploads/2026/12/2026-Festive-Trading-Hours-.jpg"
-      ],
-      "published_at": "2026-12-21T06:42:32+00:00",
       "category": "Course news"
     },
     {
@@ -241,46 +228,6 @@
       "category": "Course news"
     },
     {
-      "id": "b2ed0e28454ab6f52b0e",
-      "course_id": "nedlands-golf-club",
-      "title": "2026 Annual General Meeting",
-      "summary": "The AGM was held on Tuesday, 8th December with eighty-five members signing the attendance",
-      "url": "https://www.nedlandsgolfclub.com.au/cms/2026/12/2026-annual-general-meeting-2/",
-      "image": null,
-      "images": [],
-      "published_at": "2026-12-09T07:17:01+00:00",
-      "category": "Course news"
-    },
-    {
-      "id": "280d2aba5e9c8cf64b5a",
-      "course_id": "nedlands-golf-club",
-      "title": "Bruce Cullam awarded MSA",
-      "summary": "Nedlands Golf Club is pleased to recognise Bruce Cullam as the recipient of the",
-      "url": "https://www.nedlandsgolfclub.com.au/cms/2026/12/bruce-cullam-awarded-msa/",
-      "image": "https://www.nedlandsgolfclub.com.au/cms/wp-content/uploads/2026/12/IMG_4483-1536x2048.jpg",
-      "images": [
-        "https://www.nedlandsgolfclub.com.au/cms/wp-content/uploads/2026/12/IMG_4483-1536x2048.jpg"
-      ],
-      "published_at": "2026-12-09T06:01:01+00:00",
-      "category": "Course news"
-    },
-    {
-      "id": "b9d7f1eb5087113c441c",
-      "course_id": "nedlands-golf-club",
-      "title": "PROJECT TO MODERATE FEATURES ON GREENS 4, 5, AND 9",
-      "summary": "Executive summary The Committee has approved a project, scheduled to commence in February 2027,",
-      "url": "https://www.nedlandsgolfclub.com.au/cms/2026/12/project-to-moderate-features-on-greens-4-5-and-9-2/",
-      "image": "https://www.nedlandsgolfclub.com.au/cms/wp-content/uploads/2026/12/4th.jpg",
-      "images": [
-        "https://www.nedlandsgolfclub.com.au/cms/wp-content/uploads/2026/12/4th.jpg",
-        "https://www.nedlandsgolfclub.com.au/cms/wp-content/uploads/2026/12/4th-new.png",
-        "https://www.nedlandsgolfclub.com.au/cms/wp-content/uploads/2026/12/5th.jpg",
-        "https://www.nedlandsgolfclub.com.au/cms/wp-content/uploads/2026/12/5th-new.png"
-      ],
-      "published_at": "2026-12-04T01:56:34+00:00",
-      "category": "Course news"
-    },
-    {
       "id": "ebb378f52a966d1410fe",
       "course_id": "collier-park",
       "title": "DRIVING RANGE HOURS | DECEMBER",
@@ -291,17 +238,6 @@
         "https://collierparkgolf.com.au/wp-content/uploads/2026/12/Driving-Range-Hours-November-1-scaled.png"
       ],
       "published_at": "2026-12-04T01:23:07+00:00",
-      "category": "Course news"
-    },
-    {
-      "id": "c1b1e4369fe857988bad",
-      "course_id": "mosman-park",
-      "title": "2027 Annual General Meeting",
-      "summary": "Notice is hereby given that the 67th Annual General Meeting of the Mosman Park",
-      "url": "https://www.mosmanparkgolfclub.com.au/cms/2026/12/2027-annual-general-meeting/",
-      "image": null,
-      "images": [],
-      "published_at": "2026-12-01T05:25:47+00:00",
       "category": "Course news"
     },
     {
@@ -468,7 +404,7 @@
     },
     {
       "course_id": "nedlands-golf-club",
-      "status": "unavailable"
+      "status": "no_feed"
     },
     {
       "course_id": "pickering-brook",
